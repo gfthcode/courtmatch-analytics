@@ -1,8 +1,59 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-11-28T17:32:06.940522+00:00",
+  "updatedAt": "2026-11-28T23:40:20.626095+00:00",
   "articles": [
+    {
+      "id": "50619298",
+      "title": "Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+      "summary": "The Sixers will be significantly short-handed against the Rockets with Joel Embiid, LeBron James and Jaylen Brown all out.",
+      "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets",
+      "publishedAt": "2026-11-28T21:07:48+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1018/r1732542_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "LeBron James",
+        "Joel Embiid",
+        "Jaylen Brown",
+        "news",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50619012",
+      "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
+      "summary": "LeBron James scored 21 points for his fifth straight 20-point game and led the Sixers to a 111-87 NBA Cup win over the Pacers on Friday night.",
+      "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
+      "publishedAt": "2026-11-28T20:41:28+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752346_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "LeBron James",
+        "news",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50619152",
+      "title": "Mike Brown wants more consistency on offense after Knicks lose close one to Heat",
+      "summary": "Knicks coach Mike Brown knows his team has been \"playing with fire\" by falling behind early and coming back to win late, but after Friday's defeat to the Heat, he acknowledged that isn't sustainable and wants more consistency on offense.",
+      "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
+      "publishedAt": "2026-11-28T18:00:22+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752349_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "news",
+        "NBA",
+        "New York Knicks",
+        "Jalen Brunson",
+        "Karl-Anthony Towns",
+        "Vincent Goodwill"
+      ]
+    },
     {
       "id": "50621894",
       "title": "Fantasy basketball adds, NBA bets: Who to turn to Saturday on undermanned 76ers",
@@ -23,40 +74,6 @@
         "Kenrich Williams",
         "Tre Jones",
         "Jim McCormick"
-      ]
-    },
-    {
-      "id": "50619298",
-      "title": "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
-      "summary": "The Sixers will be significantly short-handed against the Rockets with Joel Embiid, LeBron James and Jaylen Brown all out, a source told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets",
-      "publishedAt": "2026-11-28T16:42:33+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1018/r1732542_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "NBA",
-        "Philadelphia 76ers",
-        "LeBron James",
-        "Joel Embiid",
-        "Jaylen Brown",
-        "news",
-        "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50619012",
-      "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
-      "summary": "LeBron James scored 21 points for his fifth straight 20-point game and led the Sixers to a 111-87 NBA Cup win over the Pacers on Friday night.",
-      "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
-      "publishedAt": "2026-11-28T16:11:00+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752346_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "NBA",
-        "Philadelphia 76ers",
-        "LeBron James",
-        "news",
-        "Kris Rhim"
       ]
     },
     {
@@ -158,23 +175,6 @@
         "Philadelphia 76ers",
         "Portland Trail Blazers",
         "San Antonio Spurs"
-      ]
-    },
-    {
-      "id": "50619152",
-      "title": "Mike Brown wants more consistency on offense after Knicks lose close one to Heat",
-      "summary": "Knicks coach Mike Brown knows his team has been \"playing with fire\" with its habit of falling behind early and coming back to win late, but after Friday's defeat to the Heat, he acknowledged that isn't sustainable and wants more consistency on offense.",
-      "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
-      "publishedAt": "2026-11-28T06:53:00+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752349_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "news",
-        "NBA",
-        "New York Knicks",
-        "Jalen Brunson",
-        "Karl-Anthony Towns",
-        "Vincent Goodwill"
       ]
     },
     {
