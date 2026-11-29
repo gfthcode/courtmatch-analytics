@@ -1,14 +1,14 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-11-29T07:26:21.830246+00:00",
+  "updatedAt": "2026-11-29T17:50:59.742170+00:00",
   "articles": [
     {
       "id": "50629974",
       "title": "Thunder falter vs. Bucks, continue freefall with 4th straight loss",
-      "summary": "The Bucks handed the Thunder their fourth straight loss Saturday night, the longest streak the franchise has had in four years.",
+      "summary": "The Bucks handed the Thunder their fourth straight loss, the longest streak the franchise has had in four years.",
       "url": "https://www.espn.com/nba/story/_/id/50629974/thunder-falter-vs-bucks-lose-fourth-straight-game",
-      "publishedAt": "2026-11-29T06:36:08+00:00",
+      "publishedAt": "2026-11-29T16:07:24+00:00",
       "image": "https://a.espncdn.com/photo/2026/1129/r1752839_600x400_3-2.jpg",
       "author": "",
       "categories": [
@@ -16,6 +16,46 @@
         "Milwaukee Bucks",
         "Oklahoma City Thunder",
         "news"
+      ]
+    },
+    {
+      "id": "50631436",
+      "title": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
+      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-11-29T15:51:40+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
+      "author": "Jim McCormick",
+      "categories": [
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Jusuf Nurkic",
+        "Tristan da Silva",
+        "Jakob Poeltl",
+        "Cam Spencer",
+        "Jordan Poole",
+        "Davion Mitchell",
+        "Austin Reaves",
+        "Jaden McDaniels",
+        "Jim McCormick"
+      ]
+    },
+    {
+      "id": "50629103",
+      "title": "Wizards fire coach Brian Keefe after latest blowout loss",
+      "summary": "The Wizards fired coach Brian Keefe following a blowout loss to the Magic. He ends his tenure 50-173 across four seasons.",
+      "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
+      "publishedAt": "2026-11-29T14:08:18+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1752813_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Washington Wizards"
       ]
     },
     {
@@ -58,20 +98,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Oklahoma City Thunder @ Milwaukee Bucks"
-      ]
-    },
-    {
-      "id": "50629103",
-      "title": "Wizards fire head coach Brian Keefe after latest blowout loss",
-      "summary": "The Washington Wizards fired head coach Brian Keefe following a blowout loss to the Magic. He ends his tenure 50-173 across four seasons.",
-      "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
-      "publishedAt": "2026-11-29T04:33:10+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752813_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "Washington Wizards"
       ]
     },
     {
