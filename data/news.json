@@ -1,14 +1,190 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-11-30T00:14:48.754013+00:00",
+  "updatedAt": "2026-11-30T08:30:43.513527+00:00",
   "articles": [
+    {
+      "id": "50640635",
+      "title": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+      "summary": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
+      "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+      "publishedAt": "2026-11-30T05:10:37+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Golden State Warriors",
+        "Stephen Curry",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50641548",
+      "title": "Giannis Antetokounmpo comes off bench in win, says he needed extra warm-up time",
+      "summary": "Giannis Antetokounmpo started Sunday's game off the bench, explaining after the win that he needed more time to loosen up his body before checking in.",
+      "url": "https://www.espn.com/nba/story/_/id/50641548/giannis-comes-bench-win-needed-extra-warm",
+      "publishedAt": "2026-11-30T05:06:18+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753435_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "news",
+        "Miami Heat",
+        "Giannis Antetokounmpo"
+      ]
+    },
+    {
+      "id": "50641700",
+      "title": "Minnesota Timberwolves vs. Sacramento Kings: Game Highlights",
+      "summary": "Minnesota Timberwolves vs. Sacramento Kings: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50641700/game-highlights",
+      "publishedAt": "2026-11-30T04:39:52+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/941fa552-0433-47e9-93e2-26928be3a2b8/941fa552-0433-47e9-93e2-26928be3a2b8.jpg",
+      "author": "",
+      "categories": [
+        "Darius Acuff Jr",
+        "Minnesota Timberwolves",
+        "SC4U - Full Highlight",
+        "Precious Achiuwa",
+        "NBA",
+        "SC4U  - Eligible",
+        "Ayo Dosunmu",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Minnesota Timberwolves @ Sacramento Kings"
+      ]
+    },
+    {
+      "id": "50641423",
+      "title": "LA Clippers vs. Golden State Warriors: Game Highlights",
+      "summary": "LA Clippers vs. Golden State Warriors: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50641423/game-highlights",
+      "publishedAt": "2026-11-30T04:38:07+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/0759be02-c2a6-4b36-948f-e2117c094188/0759be02-c2a6-4b36-948f-e2117c094188.jpg",
+      "author": "",
+      "categories": [
+        "Yaxel Lendeborg",
+        "SC4U - Full Highlight",
+        "Golden State Warriors",
+        "Darius Garland",
+        "NBA",
+        "SC4U  - Eligible",
+        "LA Clippers",
+        "Rui Hachimura",
+        "Derrick Jones Jr",
+        "5 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "LA Clippers @ Golden State Warriors"
+      ]
+    },
+    {
+      "id": "50638979",
+      "title": "Luka drops 38 points in Lakers' win over Grizzlies",
+      "summary": "Luka drops 38 points in Lakers' win over Grizzlies",
+      "url": "https://www.espn.com/video/clip/_/id/50638979/luka-drops-38-points-lakers-win-grizzlies",
+      "publishedAt": "2026-11-30T03:40:43+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/40c9cb4ff98b42619010455b2ce2a3b91360/40c9cb4ff98b42619010455b2ce2a3b91360.jpg",
+      "author": "",
+      "categories": [
+        "Luka Doncic",
+        "Los Angeles Lakers",
+        "Memphis Grizzlies",
+        "NBA",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Los Angeles Lakers @ Memphis Grizzlies"
+      ]
+    },
+    {
+      "id": "50641144",
+      "title": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
+      "summary": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
+      "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game",
+      "publishedAt": "2026-11-30T03:34:39+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
+      "author": "Michael C. Wright",
+      "categories": [
+        "news",
+        "NBA",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "Michael C. Wright"
+      ]
+    },
+    {
+      "id": "50640607",
+      "title": "Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
+      "summary": "Ja Morant had 24 points and 10 assists, including two key ones in the clutch, to lead the Blazers to a comeback win in his first action in nearly a month.",
+      "url": "https://www.espn.com/nba/story/_/id/50640607/ja-returns-24-points-10-assists-key-blazers-rally",
+      "publishedAt": "2026-11-30T03:00:18+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753379_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Portland Trail Blazers",
+        "news",
+        "Ja Morant"
+      ]
+    },
+    {
+      "id": "50640781",
+      "title": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
+      "summary": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
+      "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo",
+      "publishedAt": "2026-11-30T03:00:09+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
+      "author": "Anthony Gharib",
+      "categories": [
+        "NBA",
+        "Los Angeles Lakers",
+        "Luka Doncic",
+        "Anthony Gharib"
+      ]
+    },
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-11-30T02:33:13+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1112/r1744663_1296x729_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50640065",
+      "title": "Blazers' leading scorer Avdija suffers quad contusion in win",
+      "summary": "Portland Trail Blazers scoring leader Deni Avdija left Sunday against the New Orleans Pelicans with a leg injury.",
+      "url": "https://www.espn.com/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury",
+      "publishedAt": "2026-11-30T02:31:48+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753353_1296x729_16-9.jpg",
+      "author": "Associated Press",
+      "categories": [
+        "NBA",
+        "Portland Trail Blazers",
+        "news",
+        "Deni Avdija"
+      ]
+    },
     {
       "id": "50637728",
       "title": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-      "summary": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
+      "summary": "Ja Morant returned against the New Orleans Pelicans on Sunday after missing nearly a month because of a Grade 2 left hamstring strain, scoring 14 points in the fourth quarter to help the Trail Blazers to a 122-109 comeback win.",
       "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain",
-      "publishedAt": "2026-11-29T23:47:38+00:00",
+      "publishedAt": "2026-11-30T02:09:07+00:00",
       "image": "",
       "author": "",
       "categories": [
@@ -16,6 +192,223 @@
         "NBA",
         "Portland Trail Blazers",
         "Ja Morant"
+      ]
+    },
+    {
+      "id": "50640544",
+      "title": "New Orleans Pelicans vs. Portland Trail Blazers: Game Highlights",
+      "summary": "New Orleans Pelicans vs. Portland Trail Blazers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50640544/game-highlights",
+      "publishedAt": "2026-11-30T02:05:33+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/d647f6c8-785e-4dd7-9c54-afd2fdaccee2/d647f6c8-785e-4dd7-9c54-afd2fdaccee2.jpg",
+      "author": "",
+      "categories": [
+        "Ja Morant",
+        "Portland Trail Blazers",
+        "SC4U - Full Highlight",
+        "NBA",
+        "Jrue Holiday",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "New Orleans Pelicans",
+        "Derik Queen",
+        "Trey Murphy III",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "New Orleans Pelicans @ Portland Trail Blazers"
+      ]
+    },
+    {
+      "id": "50640365",
+      "title": "Denver Nuggets vs. Toronto Raptors: Game Highlights",
+      "summary": "Denver Nuggets vs. Toronto Raptors: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50640365/game-highlights",
+      "publishedAt": "2026-11-30T02:05:29+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/3c15edd3-7db0-415e-b27d-17f1be6a1e07/3c15edd3-7db0-415e-b27d-17f1be6a1e07.jpg",
+      "author": "",
+      "categories": [
+        "Aaron Gordon",
+        "Toronto Raptors",
+        "Denver Nuggets",
+        "Trayce Jackson-Davis",
+        "SC4U - Full Highlight",
+        "NBA",
+        "Scottie Barnes",
+        "Nikola Jokic",
+        "Collin Murray-Boyles",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Denver Nuggets @ Toronto Raptors"
+      ]
+    },
+    {
+      "id": "50640329",
+      "title": "Atlanta Hawks vs. New York Knicks: Game Highlights",
+      "summary": "Atlanta Hawks vs. New York Knicks: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50640329/game-highlights",
+      "publishedAt": "2026-11-30T02:03:44+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/492b63ba-2bce-406c-8118-747615163da8/492b63ba-2bce-406c-8118-747615163da8.jpg",
+      "author": "",
+      "categories": [
+        "Jalen Johnson",
+        "Karl-Anthony Towns",
+        "Tyler Kolek",
+        "New York Knicks",
+        "Atlanta Hawks",
+        "Jalen Brunson",
+        "Corey Kispert",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Atlanta Hawks @ New York Knicks"
+      ]
+    },
+    {
+      "id": "50640433",
+      "title": "Orlando Magic vs. Detroit Pistons: Game Highlights",
+      "summary": "Orlando Magic vs. Detroit Pistons: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50640433/game-highlights",
+      "publishedAt": "2026-11-30T02:02:52+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/f4f8b554-c445-4a21-b419-96c3b61a2e92/f4f8b554-c445-4a21-b419-96c3b61a2e92.jpg",
+      "author": "",
+      "categories": [
+        "Orlando Magic",
+        "Detroit Pistons",
+        "Isaiah Joe",
+        "SC4U - Full Highlight",
+        "Franz Wagner",
+        "NBA",
+        "Ausar Thompson",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "Wendell Carter Jr",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Orlando Magic @ Detroit Pistons"
+      ]
+    },
+    {
+      "id": "50639403",
+      "title": "Boston Celtics vs. San Antonio Spurs: Game Highlights",
+      "summary": "Boston Celtics vs. San Antonio Spurs: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50639403/game-highlights",
+      "publishedAt": "2026-11-30T02:01:11+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/614c57bf-8300-47b3-a287-a5fa291850d4/614c57bf-8300-47b3-a287-a5fa291850d4.jpg",
+      "author": "",
+      "categories": [
+        "Dylan Harper",
+        "Jayson Tatum",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "Boston Celtics",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Boston Celtics @ San Antonio Spurs"
+      ]
+    },
+    {
+      "id": "50639019",
+      "title": "Los Angeles Lakers vs. Memphis Grizzlies: Game Highlights",
+      "summary": "Los Angeles Lakers vs. Memphis Grizzlies: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50639019/game-highlights",
+      "publishedAt": "2026-11-30T02:00:02+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/b6542f90-661f-4c83-ba8f-1a3e88fb76ab/b6542f90-661f-4c83-ba8f-1a3e88fb76ab.jpg",
+      "author": "",
+      "categories": [
+        "Cedric Coward",
+        "Luka Doncic",
+        "Los Angeles Lakers",
+        "SC4U - Full Highlight",
+        "Memphis Grizzlies",
+        "Austin Reaves",
+        "NBA",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "Quentin Grimes",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Los Angeles Lakers @ Memphis Grizzlies"
+      ]
+    },
+    {
+      "id": "50638899",
+      "title": "Miami Heat vs. Cleveland Cavaliers: Game Highlights",
+      "summary": "Miami Heat vs. Cleveland Cavaliers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50638899/game-highlights",
+      "publishedAt": "2026-11-30T01:58:19+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/28878f8c-c8b1-49e6-ac37-98d67c7b80af/28878f8c-c8b1-49e6-ac37-98d67c7b80af.jpg",
+      "author": "",
+      "categories": [
+        "Donovan Mitchell",
+        "Peyton Watson",
+        "Miami Heat",
+        "Giannis Antetokounmpo",
+        "Klay Thompson",
+        "SC4U - Full Highlight",
+        "Cleveland Cavaliers",
+        "NBA",
+        "SC4U  - Eligible",
+        "Davion Mitchell",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Miami Heat @ Cleveland Cavaliers"
+      ]
+    },
+    {
+      "id": "50639777",
+      "title": "Phoenix Suns vs. Utah Jazz: Game Highlights",
+      "summary": "Phoenix Suns vs. Utah Jazz: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50639777/game-highlights",
+      "publishedAt": "2026-11-30T01:17:20+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/1639dcdd-f666-4a8f-af08-39a686ee5ebd/1639dcdd-f666-4a8f-af08-39a686ee5ebd.jpg",
+      "author": "",
+      "categories": [
+        "Khaman Maluach",
+        "Jusuf Nurkic",
+        "Utah Jazz",
+        "Phoenix Suns",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "Keyonte George",
+        "Devin Booker",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Phoenix Suns @ Utah Jazz"
+      ]
+    },
+    {
+      "id": "50640024",
+      "title": "Sources: Jazz signing free agent guard Cam Thomas to 2-year deal",
+      "summary": "Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, sources told ESPN's Shams Charania on Sunday.",
+      "url": "https://www.espn.com/nba/story/_/id/50640024/sources-jazz-signing-free-agent-guard-thomas-2-year-deal",
+      "publishedAt": "2026-11-30T01:10:44+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0324/r1632984_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "Utah Jazz",
+        "NBA",
+        "Cam Thomas"
       ]
     },
     {
@@ -74,62 +467,6 @@
       ]
     },
     {
-      "id": "50629103",
-      "title": "Wizards fire coach Brian Keefe after latest blowout loss",
-      "summary": "The Wizards fired coach Brian Keefe following a blowout loss to the Magic. He ends his tenure 50-173 across four seasons.",
-      "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
-      "publishedAt": "2026-11-29T14:08:18+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752813_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "Washington Wizards"
-      ]
-    },
-    {
-      "id": "50619298",
-      "title": "Sixers' Joel Embiid, LeBron James, Jaylen Brown miss loss to Rockets",
-      "summary": "The Sixers will be significantly short-handed against the Rockets with Joel Embiid, LeBron James and Jaylen Brown all out.",
-      "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets",
-      "publishedAt": "2026-11-29T04:47:44+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1018/r1732542_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "NBA",
-        "Philadelphia 76ers",
-        "LeBron James",
-        "Joel Embiid",
-        "Jaylen Brown",
-        "news",
-        "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50628974",
-      "title": "Oklahoma City Thunder vs. Milwaukee Bucks: Game Highlights",
-      "summary": "Oklahoma City Thunder vs. Milwaukee Bucks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50628974/game-highlights",
-      "publishedAt": "2026-11-29T04:37:53+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/a3ad3c21-0e7f-4766-8995-84a68b46925c/a3ad3c21-0e7f-4766-8995-84a68b46925c.jpg",
-      "author": "",
-      "categories": [
-        "Oklahoma City Thunder",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Myles Turner",
-        "Kel'el Ware",
-        "Brayden Burries",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "Shai Gilgeous-Alexander",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Oklahoma City Thunder @ Milwaukee Bucks"
-      ]
-    },
-    {
       "id": "50629197",
       "title": "Philadelphia 76ers vs. Houston Rockets: Game Highlights",
       "summary": "Philadelphia 76ers vs. Houston Rockets: Game Highlights",
@@ -151,321 +488,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Philadelphia 76ers @ Houston Rockets"
-      ]
-    },
-    {
-      "id": "50628996",
-      "title": "Indiana Pacers vs. Chicago Bulls: Game Highlights",
-      "summary": "Indiana Pacers vs. Chicago Bulls: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50628996/game-highlights",
-      "publishedAt": "2026-11-29T03:55:44+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/749868e8-d310-4c65-8bbc-ed473adbdd5f/749868e8-d310-4c65-8bbc-ed473adbdd5f.jpg",
-      "author": "",
-      "categories": [
-        "Indiana Pacers",
-        "Buddy Hield",
-        "SC4U - Full Highlight",
-        "Chicago Bulls",
-        "NBA",
-        "Kelly Oubre Jr",
-        "Matas Buzelis",
-        "SC4U  - Eligible",
-        "Aaron Nesmith",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Indiana Pacers @ Chicago Bulls"
-      ]
-    },
-    {
-      "id": "50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "publishedAt": "2026-11-29T03:44:34+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1112/r1744663_1296x729_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "daily",
-        "nba free agency",
-        "news - frontpage",
-        "nba trade deadline",
-        "ESPN Staff Profile"
-      ]
-    },
-    {
-      "id": "50628014",
-      "title": "Brooklyn Nets vs. Charlotte Hornets: Game Highlights",
-      "summary": "Brooklyn Nets vs. Charlotte Hornets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50628014/game-highlights",
-      "publishedAt": "2026-11-29T02:16:18+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/853713c9-a7fc-40e4-b5fb-7e526b29ed66/853713c9-a7fc-40e4-b5fb-7e526b29ed66.jpg",
-      "author": "",
-      "categories": [
-        "Julius Randle",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Coby White",
-        "SC4U  - Eligible",
-        "Charlotte Hornets",
-        "Grant Nelson",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Brooklyn Nets @ Charlotte Hornets"
-      ]
-    },
-    {
-      "id": "50627654",
-      "title": "G League bans Felix Okpara 5 games for punching ex-lottery pick Rob Dillingham",
-      "summary": "Washington Wizards rookie Felix Okpara was suspended five games for throwing a punch that \"made significant contact with the face\" of former Hornets guard Rob Dillingham during a G League game.",
-      "url": "https://www.espn.com/nba/story/_/id/50627654/g-league-bans-wizards-rookie-felix-okpara-punching-rob-dillingham",
-      "publishedAt": "2026-11-29T01:12:14+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752759_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Washington Wizards",
-        "Rob Dillingham",
-        "Felix Okpara",
-        "news"
-      ]
-    },
-    {
-      "id": "50627399",
-      "title": "Orlando Magic vs. Washington Wizards: Game Highlights",
-      "summary": "Orlando Magic vs. Washington Wizards: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50627399/game-highlights",
-      "publishedAt": "2026-11-29T00:48:49+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/6d114c05-b76d-4fb1-94e8-7acedfcb6091/6d114c05-b76d-4fb1-94e8-7acedfcb6091.jpg",
-      "author": "",
-      "categories": [
-        "Washington Wizards",
-        "Orlando Magic",
-        "Trae Young",
-        "SC4U - Full Highlight",
-        "Franz Wagner",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "Wendell Carter Jr",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Orlando Magic @ Washington Wizards"
-      ]
-    },
-    {
-      "id": "50621894",
-      "title": "Fantasy basketball adds and NBA bets: Go with Myles Turner, Tre Jones on Saturday",
-      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50621894/fantasy-basketball-tips-nba-betting-picks-today",
-      "publishedAt": "2026-11-29T00:39:52+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752750_1296x729_16-9.jpg",
-      "author": "Jim McCormick",
-      "categories": [
-        "Sports Betting",
-        "news – sports betting",
-        "news - nba",
-        "NBA",
-        "news - fantasy",
-        "news - fantasy basketball",
-        "Myles Turner",
-        "Alex Caruso",
-        "Kenrich Williams",
-        "Tre Jones",
-        "Jim McCormick"
-      ]
-    },
-    {
-      "id": "50619012",
-      "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
-      "summary": "LeBron James scored 21 points for his fifth straight 20-point game and led the Sixers to a 111-87 NBA Cup win over the Pacers on Friday night.",
-      "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
-      "publishedAt": "2026-11-28T20:41:28+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752346_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "NBA",
-        "Philadelphia 76ers",
-        "LeBron James",
-        "news",
-        "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50619152",
-      "title": "Mike Brown wants more consistency on offense after Knicks lose close one to Heat",
-      "summary": "Knicks coach Mike Brown knows his team has been \"playing with fire\" by falling behind early and coming back to win late, but after Friday's defeat to the Heat, he acknowledged that isn't sustainable and wants more consistency on offense.",
-      "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
-      "publishedAt": "2026-11-28T18:00:22+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752349_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "news",
-        "NBA",
-        "New York Knicks",
-        "Jalen Brunson",
-        "Karl-Anthony Towns",
-        "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50619658",
-      "title": "Lakers' Luka Doncic has altercation with fan after NBA Cup loss to Spurs",
-      "summary": "Lakers star Luka Doncic was shoved by a fan following Friday's loss to the Spurs in a brief altercation that he chalked up as a postgame ritual gone awry.",
-      "url": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
-      "publishedAt": "2026-11-28T14:19:27+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752354_600x400_3-2.jpg",
-      "author": "Michael C. Wright",
-      "categories": [
-        "NBA",
-        "Los Angeles Lakers",
-        "San Antonio Spurs",
-        "news",
-        "Luka Doncic",
-        "Michael C. Wright"
-      ]
-    },
-    {
-      "id": "50619806",
-      "title": "Wemby tops Luka in MVP duel, Spurs teach Lakers valuable playoff lesson",
-      "summary": "Victor Wembanyama's Spurs got the better of Luka Doncic's Lakers in an NBA Cup game with playoff-like intensity on Friday night.",
-      "url": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
-      "publishedAt": "2026-11-28T14:15:02+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752362_608x342_16-9.jpg",
-      "author": "Ben Golliver",
-      "categories": [
-        "NBA",
-        "San Antonio Spurs",
-        "Los Angeles Lakers",
-        "Luka Doncic",
-        "Austin Reaves",
-        "Stephon Castle",
-        "Victor Wembanyama",
-        "Ben Golliver"
-      ]
-    },
-    {
-      "id": "50620775",
-      "title": "New Orleans Pelicans vs. LA Clippers: Game Highlights",
-      "summary": "New Orleans Pelicans vs. LA Clippers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50620775/game-highlights",
-      "publishedAt": "2026-11-28T13:18:51+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/2f30ca6c-a357-4cb5-ba9e-27cf0f428808/2f30ca6c-a357-4cb5-ba9e-27cf0f428808.jpg",
-      "author": "",
-      "categories": [
-        "Jordan Poole",
-        "SC4U - Full Highlight",
-        "Darius Garland",
-        "NBA",
-        "Yves Missi",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "New Orleans Pelicans",
-        "LA Clippers",
-        "Zion Williamson",
-        "Rui Hachimura",
-        "Trey Murphy III",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "New Orleans Pelicans @ LA Clippers"
-      ]
-    },
-    {
-      "id": "49577473",
-      "title": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-      "publishedAt": "2026-11-28T11:23:11+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752340_1296x729_16-9.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "event",
-        "daily",
-        "Boston Celtics",
-        "Atlanta Hawks",
-        "Dallas Mavericks",
-        "Detroit Pistons",
-        "Memphis Grizzlies",
-        "Philadelphia 76ers",
-        "Portland Trail Blazers",
-        "San Antonio Spurs"
-      ]
-    },
-    {
-      "id": "50619009",
-      "title": "Los Angeles Lakers vs. San Antonio Spurs: Game Highlights",
-      "summary": "Los Angeles Lakers vs. San Antonio Spurs: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50619009/game-highlights",
-      "publishedAt": "2026-11-28T05:23:45+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/338e0b4f-b880-436e-abc4-2813828f302d/338e0b4f-b880-436e-abc4-2813828f302d.jpg",
-      "author": "",
-      "categories": [
-        "San Antonio Spurs",
-        "Luka Doncic",
-        "Victor Wembanyama",
-        "Los Angeles Lakers",
-        "NBA",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "SC4U - Full Highlight",
-        "SC4U  - Eligible",
-        "Los Angeles Lakers @ San Antonio Spurs"
-      ]
-    },
-    {
-      "id": "50618945",
-      "title": "Golden State Warriors vs. Portland Trail Blazers: Game Highlights",
-      "summary": "Golden State Warriors vs. Portland Trail Blazers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50618945/game-highlights",
-      "publishedAt": "2026-11-28T05:13:57+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/c23a0f1b-6bcf-46d9-a790-432a177a2414/c23a0f1b-6bcf-46d9-a790-432a177a2414.jpg",
-      "author": "",
-      "categories": [
-        "Deni Avdija",
-        "Portland Trail Blazers",
-        "Micah Potter",
-        "Yaxel Lendeborg",
-        "SC4U - Full Highlight",
-        "Golden State Warriors",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Golden State Warriors @ Portland Trail Blazers"
-      ]
-    },
-    {
-      "id": "50618879",
-      "title": "Denver Nuggets vs. Utah Jazz: Game Highlights",
-      "summary": "Denver Nuggets vs. Utah Jazz: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50618879/game-highlights",
-      "publishedAt": "2026-11-28T05:03:22+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/3083eb30-c2ed-4320-a07c-654c18b73a30/3083eb30-c2ed-4320-a07c-654c18b73a30.jpg",
-      "author": "",
-      "categories": [
-        "Jamal Murray",
-        "Utah Jazz",
-        "DeMar DeRozan",
-        "Denver Nuggets",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Keyonte George",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Denver Nuggets @ Utah Jazz"
       ]
     }
   ]
