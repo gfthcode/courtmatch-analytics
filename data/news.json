@@ -1,8 +1,180 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-11-30T08:30:43.513527+00:00",
+  "updatedAt": "2026-11-30T22:33:50.991465+00:00",
   "articles": [
+    {
+      "id": "50647734",
+      "title": "Commissioner Adam Silver says Miami perfect host for 2028 All-Star Weekend",
+      "summary": "The NBA made what has been known for weeks official Monday with the announcement that the 2028 All-Star Game is coming to the home arena of the Heat.",
+      "url": "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend",
+      "publishedAt": "2026-11-30T22:29:34+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753742_600x600_1-1.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Miami Heat",
+        "news"
+      ]
+    },
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-11-30T21:34:27+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1112/r1744663_1296x729_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50647144",
+      "title": "Bucks center Myles Turner out 6 weeks with sprained MCL in right knee",
+      "summary": "Milwaukee Bucks center Myles Turner will miss at least six weeks with a sprained MCL in his right knee, the team announced Monday.",
+      "url": "https://www.espn.com/nba/story/_/id/50647144/bucks-myles-turner-6-weeks-sprained-mcl-right-knee",
+      "publishedAt": "2026-11-30T21:24:07+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753704_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "news",
+        "NBA",
+        "Milwaukee Bucks",
+        "Myles Turner",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50647393",
+      "title": "Adam Silver laughs off getting startled by Miami's pyrotechnics",
+      "summary": "Adam Silver laughs off getting startled by Miami's pyrotechnics",
+      "url": "https://www.espn.com/video/clip/_/id/50647393/adam-silver-laughs-getting-startled-miami-pyrotechnics",
+      "publishedAt": "2026-11-30T21:23:17+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_162040098_3769715/ss_20261130_162040098_3769715.jpg",
+      "author": "",
+      "categories": [
+        "2 Star Rating",
+        "NBA"
+      ]
+    },
+    {
+      "id": "50647075",
+      "title": "Cavs' Evan Mobley cleared, expected to return in 1-2 weeks",
+      "summary": "Cavs forward Evan Mobley has been cleared for full basketball activities and is expected to progress toward a return over the next 1-2 weeks, the team announced Monday.",
+      "url": "https://www.espn.com/nba/story/_/id/50647075/cavs-evan-mobley-cleared-expected-return-1-2-weeks",
+      "publishedAt": "2026-11-30T20:38:40+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0609/r1670492_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "news",
+        "NBA",
+        "Cleveland Cavaliers",
+        "Evan Mobley",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50646922",
+      "title": "Defending champ Knicks won't visit White House, sources say",
+      "summary": "The NBA champion Knicks do not plan to visit the White House, sources told ESPN, confirming a report by The Athletic.",
+      "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say",
+      "publishedAt": "2026-11-30T20:34:12+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0614/r1672791_1296x729_16-9.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "NBA",
+        "New York Knicks",
+        "news",
+        "Vincent Goodwill"
+      ]
+    },
+    {
+      "id": "50646923",
+      "title": "Pacers' Tyrese Haliburton (hamstring) set to return after 16-game absence",
+      "summary": "Pacers star Tyrese Haliburton, who has been sidelined since Oct. 26 with a left hamstring injury, will return on Tuesday against the Cavaliers.",
+      "url": "https://www.espn.com/nba/story/_/id/50646923/pacers-haliburton-hamstring-set-return-16-game-absence",
+      "publishedAt": "2026-11-30T20:07:18+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1028/r1737595_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "news",
+        "NBA",
+        "Indiana Pacers",
+        "Tyrese Haliburton",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50646495",
+      "title": "Can you hide Shaquille O'Neal? An ESPN Original",
+      "summary": "Can you hide Shaquille O'Neal? An ESPN Original",
+      "url": "https://www.espn.com/video/clip/_/id/50646495/can-hide-shaquille-oneal-espn-original",
+      "publishedAt": "2026-11-30T18:35:01+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_CAN_YOU_HIDE_SHAQ_TRAILER/dm_261130_CAN_YOU_HIDE_SHAQ_TRAILER.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Shaquille O'Neal"
+      ]
+    },
+    {
+      "id": "50645813",
+      "title": "Fantasy adds, NBA bets to make for Monday: Bounce-back game coming for Jokic?",
+      "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50645813/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-11-30T18:25:43+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753655_1131x636_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Day'Ron Sharpe",
+        "Alex Caruso",
+        "Isaiah Joe",
+        "Christian Anderson",
+        "Andre Snellings"
+      ]
+    },
+    {
+      "id": "50598400",
+      "title": "The seven biggest surprises, trends of the 2026-27 NBA season",
+      "summary": "The Grizzlies' hot start, Thunder's injuries and prominent veteran players struggling are some of the early surprises this season.",
+      "url": "https://www.espn.com/nba/story/_/id/50598400/nba-biggest-surprises-trends-2026-27-season",
+      "publishedAt": "2026-11-30T11:55:45+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753365_608x342_16-9.jpg",
+      "author": "Zach Kram",
+      "categories": [
+        "NBA",
+        "Memphis Grizzlies",
+        "Boston Celtics",
+        "LeBron James",
+        "Oklahoma City Thunder",
+        "San Antonio Spurs",
+        "Scoot Henderson",
+        "Joel Embiid",
+        "Aaron Gordon",
+        "Derrick White",
+        "Ausar Thompson",
+        "Dyson Daniels",
+        "Franz Wagner",
+        "Orlando Magic",
+        "Atlanta Hawks",
+        "Detroit Pistons",
+        "Denver Nuggets",
+        "Portland Trail Blazers",
+        "Philadelphia 76ers",
+        "Zach Kram"
+      ]
+    },
     {
       "id": "50640635",
       "title": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
@@ -148,23 +320,6 @@
       ]
     },
     {
-      "id": "50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "publishedAt": "2026-11-30T02:33:13+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1112/r1744663_1296x729_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "daily",
-        "nba free agency",
-        "news - frontpage",
-        "nba trade deadline",
-        "ESPN Staff Profile"
-      ]
-    },
-    {
       "id": "50640065",
       "title": "Blazers' leading scorer Avdija suffers quad contusion in win",
       "summary": "Portland Trail Blazers scoring leader Deni Avdija left Sunday against the New Orleans Pelicans with a leg injury.",
@@ -177,21 +332,6 @@
         "Portland Trail Blazers",
         "news",
         "Deni Avdija"
-      ]
-    },
-    {
-      "id": "50637728",
-      "title": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-      "summary": "Ja Morant returned against the New Orleans Pelicans on Sunday after missing nearly a month because of a Grade 2 left hamstring strain, scoring 14 points in the fourth quarter to help the Trail Blazers to a 122-109 comeback win.",
-      "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain",
-      "publishedAt": "2026-11-30T02:09:07+00:00",
-      "image": "",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "Portland Trail Blazers",
-        "Ja Morant"
       ]
     },
     {
@@ -409,85 +549,6 @@
         "Utah Jazz",
         "NBA",
         "Cam Thomas"
-      ]
-    },
-    {
-      "id": "50635048",
-      "title": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-      "summary": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-      "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change",
-      "publishedAt": "2026-11-29T19:12:35+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Washington Wizards",
-        "news"
-      ]
-    },
-    {
-      "id": "50629974",
-      "title": "Thunder falter vs. Bucks, continue freefall with 4th straight loss",
-      "summary": "The Bucks handed the Thunder their fourth straight loss, the longest streak the franchise has had in four years.",
-      "url": "https://www.espn.com/nba/story/_/id/50629974/thunder-falter-vs-bucks-lose-fourth-straight-game",
-      "publishedAt": "2026-11-29T16:07:24+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752839_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Milwaukee Bucks",
-        "Oklahoma City Thunder",
-        "news"
-      ]
-    },
-    {
-      "id": "50631436",
-      "title": "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
-      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today",
-      "publishedAt": "2026-11-29T15:51:40+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752969_576x324_16-9.jpg",
-      "author": "Jim McCormick",
-      "categories": [
-        "Sports Betting",
-        "news – sports betting",
-        "news - nba",
-        "NBA",
-        "news - fantasy",
-        "news - fantasy basketball",
-        "Jusuf Nurkic",
-        "Tristan da Silva",
-        "Jakob Poeltl",
-        "Cam Spencer",
-        "Jordan Poole",
-        "Davion Mitchell",
-        "Austin Reaves",
-        "Jaden McDaniels",
-        "Jim McCormick"
-      ]
-    },
-    {
-      "id": "50629197",
-      "title": "Philadelphia 76ers vs. Houston Rockets: Game Highlights",
-      "summary": "Philadelphia 76ers vs. Houston Rockets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50629197/game-highlights",
-      "publishedAt": "2026-11-29T04:11:01+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/e2f7b528-f419-4b3d-810c-2790228cf3e8/e2f7b528-f419-4b3d-810c-2790228cf3e8.jpg",
-      "author": "",
-      "categories": [
-        "Philadelphia 76ers",
-        "Houston Rockets",
-        "SC4U - Full Highlight",
-        "Marcus Smart",
-        "NBA",
-        "SC4U  - Eligible",
-        "Tyrese Maxey",
-        "Alperen Sengun",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Philadelphia 76ers @ Houston Rockets"
       ]
     }
   ]
