@@ -1,59 +1,188 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-03T17:17:36.471525+00:00",
+  "updatedAt": "2026-12-04T09:40:35.489909+00:00",
   "articles": [
     {
-      "id": "50676360",
-      "title": "Sources: Kings fire Doug Christie after NBA-worst 2-19 start to season",
-      "summary": "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, sources told ESPN. Mike Woodson will serve as interim head coach.",
-      "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
-      "publishedAt": "2026-12-03T17:16:53+00:00",
-      "image": "https://a.espncdn.com/photo/2025/0429/r1485671_1296x729_16-9.jpg",
+      "id": "50682091",
+      "title": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
+      "summary": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50682091/game-highlights",
+      "publishedAt": "2026-12-04T05:41:57+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c2646443-0b47-472d-97bb-c90dc9c1a898/c2646443-0b47-472d-97bb-c90dc9c1a898.jpg",
+      "author": "",
+      "categories": [
+        "Darryn Peterson",
+        "Jaxson Hayes",
+        "Ja Morant",
+        "Portland Trail Blazers",
+        "Ace Bailey",
+        "Utah Jazz",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Toumani Camara",
+        "Scoot Henderson",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Utah Jazz @ Portland Trail Blazers"
+      ]
+    },
+    {
+      "id": "50678964",
+      "title": "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time",
+      "summary": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.",
+      "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
+      "publishedAt": "2026-12-04T05:10:39+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1203/nba_klay_thompson_1296x729.jpg",
+      "author": "Ben Golliver",
+      "categories": [
+        "NBA",
+        "Klay Thompson",
+        "Stephen Curry",
+        "James Harden",
+        "Golden State Warriors",
+        "Miami Heat",
+        "Dallas Mavericks",
+        "Ben Golliver"
+      ]
+    },
+    {
+      "id": "50680914",
+      "title": "Klay Thompson passes Ray Allen for third on NBA's career 3-pointers list",
+      "summary": "Klay Thompson passed Ray Allen for third place on the NBA's career 3-pointers list Thursday night.",
+      "url": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers",
+      "publishedAt": "2026-12-04T04:10:44+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755379_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Miami Heat",
+        "Golden State Warriors",
+        "Klay Thompson",
+        "Ray Allen"
+      ]
+    },
+    {
+      "id": "50681223",
+      "title": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
+      "summary": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50681223/game-highlights",
+      "publishedAt": "2026-12-04T04:10:12+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c0baea0b-00af-4fb4-a8a8-daad1933ecf5/c0baea0b-00af-4fb4-a8a8-daad1933ecf5.jpg",
+      "author": "",
+      "categories": [
+        "Jarrett Allen",
+        "Peyton Watson",
+        "SC4U - Full Highlight",
+        "Chicago Bulls",
+        "Cleveland Cavaliers",
+        "NBA",
+        "Matas Buzelis",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Cleveland Cavaliers @ Chicago Bulls"
+      ]
+    },
+    {
+      "id": "50681055",
+      "title": "Washington Wizards vs. Miami Heat: Game Highlights",
+      "summary": "Washington Wizards vs. Miami Heat: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50681055/game-highlights",
+      "publishedAt": "2026-12-04T03:21:54+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c95bb3ae-e277-402f-8b2f-741547e2e1c0/c95bb3ae-e277-402f-8b2f-741547e2e1c0.jpg",
+      "author": "",
+      "categories": [
+        "Miami Heat",
+        "Washington Wizards",
+        "Giannis Antetokounmpo",
+        "Kyshawn George",
+        "Klay Thompson",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Davion Mitchell",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Washington Wizards @ Miami Heat"
+      ]
+    },
+    {
+      "id": "50585929",
+      "title": "Tracy Morgan reveals how he kept Knicks' title celebration ticking",
+      "summary": "Morgan also discussed in an appearance on \"Live with Kelly and Mark\" his experience traveling to Knicks road playoff games -- seven private jets and all.",
+      "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes",
+      "publishedAt": "2026-12-04T02:18:51+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750781_608x342_16-9.jpg",
+      "author": "J.J. Post",
+      "categories": [
+        "NBA",
+        "New York Knicks"
+      ]
+    },
+    {
+      "id": "50679612",
+      "title": "Kings GM Scott Perry cites underperformance for Doug Christie firing",
+      "summary": "Sacramento general manager Scott Perry fired coach Doug Christie amid the Kings' NBA-worst start to the season.",
+      "url": "https://www.espn.com/nba/story/_/id/50679612/kings-gm-perry-underperformance-christie-firing",
+      "publishedAt": "2026-12-04T01:53:25+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0507/r1654817_600x400_3-2.jpg",
       "author": "Anthony Slater",
       "categories": [
-        "Sacramento Kings",
-        "NBA",
         "news",
+        "NBA",
+        "Sacramento Kings",
         "Anthony Slater"
       ]
     },
     {
-      "id": "50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "publishedAt": "2026-12-03T17:07:40+00:00",
-      "image": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg",
-      "author": "ESPN staff",
+      "id": "50678101",
+      "title": "Why Perk believes both sides won in Green-Murray trade",
+      "summary": "Why Perk believes both sides won in Green-Murray trade",
+      "url": "https://www.espn.com/video/clip/_/id/50678101/why-perk-believes-sides-won-green-murray-trade",
+      "publishedAt": "2026-12-03T21:19:05+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160206790_3774368972/ss_20261203_160206790_3774368972.jpg",
+      "author": "",
       "categories": [
+        "Jalen Green",
+        "Phoenix Suns",
+        "Dejounte Murray",
+        "Houston Rockets",
+        "2 Star Rating",
         "NBA",
-        "daily",
-        "nba free agency",
-        "news - frontpage",
-        "nba trade deadline",
-        "ESPN Staff Profile"
+        "New Orleans Pelicans",
+        "nba highlight",
+        "NBA Today",
+        "Malika Andrews",
+        "Verts - Exclude Content",
+        "Kendrick Perkins",
+        "Brian Windhorst"
       ]
     },
     {
-      "id": "50675892",
-      "title": "Stephen A.: The Nuggets have to trade Nikola Jokic",
-      "summary": "Stephen A.: The Nuggets have to trade Nikola Jokic",
-      "url": "https://www.espn.com/video/clip/_/id/50675892/nuggets-trade-nikola-jokic",
-      "publishedAt": "2026-12-03T15:58:23+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_105259573_3774022656/ss_20261203_105259573_3774022656.jpg",
-      "author": "",
+      "id": "50670615",
+      "title": "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray",
+      "summary": "The Suns are trading Jalen Green to the Pelicans for Dejounte Murray, a second-round pick and a second-round swap, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
+      "publishedAt": "2026-12-03T21:17:50+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0302/r1622171_600x400_3-2.jpg",
+      "author": "Shams Charania",
       "categories": [
+        "news",
         "NBA",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Denver Nuggets",
-        "Nikola Jokic",
-        "Brian Windhorst",
-        "First Take",
-        "Stephen A. Smith",
-        "Verts - Exclude Content"
+        "New Orleans Pelicans",
+        "Phoenix Suns",
+        "Dejounte Murray",
+        "Jalen Green",
+        "Shams Charania"
       ]
     },
     {
@@ -61,7 +190,7 @@
       "title": "2027 NBA mock draft: Projecting all 30 first-round picks",
       "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
       "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
-      "publishedAt": "2026-12-03T15:52:23+00:00",
+      "publishedAt": "2026-12-03T21:08:00+00:00",
       "image": "https://a.espncdn.com/photo/2026/1201/nba_mockdraft_16x9.jpg",
       "author": "Jeremy Woo",
       "categories": [
@@ -146,21 +275,149 @@
       ]
     },
     {
-      "id": "50670615",
-      "title": "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray",
-      "summary": "The Suns are trading Jalen Green to the Pelicans for Dejounte Murray, a second-round pick and a second-round swap, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
-      "publishedAt": "2026-12-03T14:25:12+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0302/r1622171_600x400_3-2.jpg",
-      "author": "Shams Charania",
+      "id": "50678104",
+      "title": "Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft",
+      "summary": "Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft",
+      "url": "https://www.espn.com/video/clip/_/id/50678104/why-jeremy-woo-tyran-stokes-no-1-pick-2027-nba-draft",
+      "publishedAt": "2026-12-03T21:07:35+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160407287_3774371/ss_20261203_160407287_3774371.jpg",
+      "author": "",
       "categories": [
-        "news",
+        "2 Star Rating",
         "NBA",
-        "New Orleans Pelicans",
-        "Phoenix Suns",
+        "Tyran Stokes",
+        "Kansas Jayhawks",
+        "University of Kansas",
+        "NBA Today"
+      ]
+    },
+    {
+      "id": "50676360",
+      "title": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
+      "summary": "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, with Mike Woodson assuming the role of interim head coach.",
+      "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+      "publishedAt": "2026-12-03T20:22:34+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755120_1296x729_16-9.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "Sacramento Kings",
+        "NBA",
+        "news",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50677838",
+      "title": "Shams Charania details what's next for Kings after Doug Christie's firing",
+      "summary": "Shams Charania details what's next for Kings after Doug Christie's firing",
+      "url": "https://www.espn.com/video/clip/_/id/50677838/shams-charania-details-next-kings-doug-christie-firing",
+      "publishedAt": "2026-12-03T20:22:08+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_151836596_3774293/ss_20261203_151836596_3774293.jpg",
+      "author": "",
+      "categories": [
+        "2 Star Rating",
+        "NBA",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Sacramento Kings",
+        "Shams Charania",
+        "NBA Today"
+      ]
+    },
+    {
+      "id": "50676815",
+      "title": "'Can You Hide... Shaq?': Where to watch, time, date",
+      "summary": "Contestants face off with the tall task of hiding the 7-footer.",
+      "url": "https://www.espn.com/nba/story/_/id/50676815/can-hide-shaq-watch",
+      "publishedAt": "2026-12-03T19:29:23+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_CAN_YOU_HIDE_SHAQ_TRAILER/dm_261130_CAN_YOU_HIDE_SHAQ_TRAILER.jpg",
+      "author": "ESPN",
+      "categories": [
+        "NBA",
+        "seo h2w"
+      ]
+    },
+    {
+      "id": "50676405",
+      "title": "Fantasy basketball adds and NBA bets for Thursday: Henderson, Jones set up for big nights",
+      "summary": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50676405/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-03T17:52:38+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755124_1296x729_16-9.jpg",
+      "author": "Eric Moody",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy basketball",
+        "news - fantasy",
+        "news - nba",
+        "Peyton Watson",
+        "Toumani Camara",
+        "Tre Jones",
+        "Scoot Henderson",
+        "Davion Mitchell",
+        "Matas Buzelis",
+        "Donovan Clingan"
+      ]
+    },
+    {
+      "id": "50676068",
+      "title": "Why Dejounte Murray benefits more than Jalen Green in the Pelicans-Suns trade",
+      "summary": "Eric Moody thinks Dejounte Murray will benefit from having been traded, but the jury is out on Jalen Green.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50676068/fantasy-basketball-trade-jalen-green-dejounte-murray",
+      "publishedAt": "2026-12-03T17:33:46+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755105_576x324_16-9.jpg",
+      "author": "Eric Moody",
+      "categories": [
+        "Fantasy NBA",
+        "news - nba",
+        "news - fantasy basketball",
+        "news - fantasy",
+        "fantasy",
+        "NBA",
         "Dejounte Murray",
         "Jalen Green",
-        "Shams Charania"
+        "Collin Gillespie",
+        "Jeremiah Fears"
+      ]
+    },
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-12-03T17:07:40+00:00",
+      "image": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50675892",
+      "title": "Stephen A.: The Nuggets have to trade Nikola Jokic",
+      "summary": "Stephen A.: The Nuggets have to trade Nikola Jokic",
+      "url": "https://www.espn.com/video/clip/_/id/50675892/nuggets-trade-nikola-jokic",
+      "publishedAt": "2026-12-03T15:58:23+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_105259573_3774022656/ss_20261203_105259573_3774022656.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Denver Nuggets",
+        "Nikola Jokic",
+        "Brian Windhorst",
+        "First Take",
+        "Stephen A. Smith",
+        "Verts - Exclude Content"
       ]
     },
     {
@@ -492,304 +749,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Charlotte Hornets @ Boston Celtics"
-      ]
-    },
-    {
-      "id": "50670929",
-      "title": "Memphis Grizzlies vs. Detroit Pistons: Game Highlights",
-      "summary": "Memphis Grizzlies vs. Detroit Pistons: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50670929/game-highlights",
-      "publishedAt": "2026-12-03T03:01:11+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/1429dcb7-2574-40f4-bdd3-4f6ce7f258eb/1429dcb7-2574-40f4-bdd3-4f6ce7f258eb.jpg",
-      "author": "",
-      "categories": [
-        "Detroit Pistons",
-        "Ty Jerome",
-        "SC4U - Full Highlight",
-        "Memphis Grizzlies",
-        "NBA",
-        "Ausar Thompson",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Daniss Jenkins",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Memphis Grizzlies @ Detroit Pistons"
-      ]
-    },
-    {
-      "id": "50670685",
-      "title": "Denver Nuggets vs. Philadelphia 76ers: Game Highlights",
-      "summary": "Denver Nuggets vs. Philadelphia 76ers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50670685/game-highlights",
-      "publishedAt": "2026-12-03T02:41:43+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/cdd0b838-e2a8-4e68-902c-ea3e3842a395/cdd0b838-e2a8-4e68-902c-ea3e3842a395.jpg",
-      "author": "",
-      "categories": [
-        "Jamal Murray",
-        "Philadelphia 76ers",
-        "Adem Bona",
-        "Denver Nuggets",
-        "SC4U - Full Highlight",
-        "NBA",
-        "VJ Edgecombe",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Denver Nuggets @ Philadelphia 76ers"
-      ]
-    },
-    {
-      "id": "50666420",
-      "title": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss win over Nuggets",
-      "summary": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday's win over the Nuggets.",
-      "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets",
-      "publishedAt": "2026-12-03T02:24:31+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "Philadelphia 76ers",
-        "NBA",
-        "Joel Embiid",
-        "LeBron James",
-        "Jaylen Brown",
-        "Dean Wade",
-        "Dominick Barlow",
-        "Denver Nuggets",
-        "Atlanta Hawks",
-        "Memphis Grizzlies",
-        "Houston Rockets",
-        "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50669153",
-      "title": "Knicks' Karl-Anthony Towns out vs. Bucks with Achilles soreness",
-      "summary": "New York Knicks center Karl-Anthony Towns will miss Wednesday night's game against the Milwaukee Bucks because of right Achilles soreness.",
-      "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness",
-      "publishedAt": "2026-12-03T00:30:22+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1120/r1748381_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "news",
-        "NBA",
-        "New York Knicks",
-        "Karl-Anthony Towns",
-        "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50668839",
-      "title": "Cam Spencer fined $25K for booting water bottle into stands after Grizzlies' loss",
-      "summary": "The NBA fined Grizzlies guard Cam Spencer $25,000 after he kicked a water bottle into the stands following Tuesday's 103-97 road loss to the Sixers.",
-      "url": "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands",
-      "publishedAt": "2026-12-03T00:23:36+00:00",
-      "image": "https://a.espncdn.com/photo/2025/1220/r1591859_600x400_3-2.jpg",
-      "author": "Anthony Gharib",
-      "categories": [
-        "NBA",
-        "Memphis Grizzlies",
-        "Cam Spencer",
-        "news",
-        "Anthony Gharib"
-      ]
-    },
-    {
-      "id": "50668693",
-      "title": "Raptors' Darko Rajakovic fined $25K for postgame rant over officiating",
-      "summary": "Raptors coach Darko Rajakovic was hit with a $25,000 fine by the NBA following his rant after Tuesday's loss in which he called the officiating \"complete B.S.\"",
-      "url": "https://www.espn.com/nba/story/_/id/50668693/raptors-rajakovic-fined-25k-rant-officiating",
-      "publishedAt": "2026-12-03T00:03:53+00:00",
-      "image": "https://a.espncdn.com/photo/2024/0110/r1275547_600x400_3-2.jpg",
-      "author": "Anthony Gharib",
-      "categories": [
-        "news",
-        "NBA",
-        "Toronto Raptors",
-        "Anthony Gharib"
-      ]
-    },
-    {
-      "id": "50668386",
-      "title": "Kings' Zach LaVine out at least 2 more weeks due to knee pain",
-      "summary": "Kings guard Zach LaVine will miss at least two more weeks due to pain around the patellar tendon in his right knee,",
-      "url": "https://www.espn.com/nba/story/_/id/50668386/kings-zach-lavine-least-2-more-weeks-due-knee",
-      "publishedAt": "2026-12-02T23:10:11+00:00",
-      "image": "https://a.espncdn.com/photo/2025/1208/r1586771_600x600_1-1.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "NBA",
-        "Sacramento Kings",
-        "Zach LaVine",
-        "news",
-        "Anthony Slater"
-      ]
-    },
-    {
-      "id": "50667125",
-      "title": "Kendrick Perkins: Knicks are too 'complacent' right now",
-      "summary": "Kendrick Perkins: Knicks are too 'complacent' right now",
-      "url": "https://www.espn.com/video/clip/_/id/50667125/knicks-too-complacent-right-now",
-      "publishedAt": "2026-12-02T21:19:20+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/ss_20261202_160349321_3772453970/ss_20261202_160349321_3772453970.jpg",
-      "author": "",
-      "categories": [
-        "New York Knicks",
-        "2 Star Rating",
-        "NBA",
-        "Andre Drummond",
-        "Josh Hart",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50666789",
-      "title": "Pistons' Jalen Duren sprains ankle while rehabbing hamstring, out another week",
-      "summary": "The Pistons' Jalen Duren, who was rehabbing his hamstring, sprained his ankle during a workout Monday and is out at least another week.",
-      "url": "https://www.espn.com/nba/story/_/id/50666789/pistons-duren-sprains-ankle-rehabbing-hamstring",
-      "publishedAt": "2026-12-02T21:17:15+00:00",
-      "image": "https://a.espncdn.com/photo/2025/1023/r1564924_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "news",
-        "NBA",
-        "Detroit Pistons",
-        "Jalen Duren",
-        "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50665674",
-      "title": "Rozier co-defendant pleads guilty, admits to using inside info in betting case",
-      "summary": "Deniro Laster, a childhood friend and co-defendant of Terry Rozier, pleaded guilty to conspiracy to commit wire fraud Wednesday and admitted using non-public information to bet on an NBA game at the center of their federal gambling case.",
-      "url": "https://www.espn.com/nba/story/_/id/50665674/deniro-laster-pleads-guilty-nba-betting-case-rozier",
-      "publishedAt": "2026-12-02T19:56:46+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1747306_1296x729_16-9.jpg",
-      "author": "David Purdum",
-      "categories": [
-        "news",
-        "news - nba",
-        "news – sports betting",
-        "NBA",
-        "Charlotte Hornets",
-        "Terry Rozier",
-        "David Purdum"
-      ]
-    },
-    {
-      "id": "50655852",
-      "title": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "summary": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
-      "publishedAt": "2026-12-02T18:17:58+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1201/nba_power_rankings_26_12_02_16x9_1296x729.jpg",
-      "author": "NBA Insiders",
-      "categories": [
-        "NBA",
-        "Philadelphia 76ers",
-        "Boston Celtics",
-        "Detroit Pistons",
-        "Atlanta Hawks",
-        "New York Knicks",
-        "Toronto Raptors",
-        "Cleveland Cavaliers",
-        "Miami Heat",
-        "Charlotte Hornets",
-        "Washington Wizards",
-        "Indiana Pacers",
-        "Orlando Magic",
-        "Brooklyn Nets",
-        "Chicago Bulls",
-        "Milwaukee Bucks",
-        "Los Angeles Lakers",
-        "San Antonio Spurs",
-        "Oklahoma City Thunder",
-        "Golden State Warriors",
-        "Minnesota Timberwolves",
-        "Houston Rockets",
-        "Memphis Grizzlies",
-        "Portland Trail Blazers",
-        "Dallas Mavericks",
-        "Denver Nuggets",
-        "New Orleans Pelicans",
-        "Phoenix Suns",
-        "LA Clippers",
-        "Sacramento Kings",
-        "Utah Jazz",
-        "NBA Insiders"
-      ]
-    },
-    {
-      "id": "50659316",
-      "title": "Fantasy basketball adds and NBA bets: Get underappreciated Sharpe into lineups",
-      "summary": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50659316/fantasy-basketball-tips-nba-betting-picks-today",
-      "publishedAt": "2026-12-02T18:00:49+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754547_608x342_16-9.jpg",
-      "author": "Andre Snellings",
-      "categories": [
-        "Fantasy NBA",
-        "NBA",
-        "Sports Betting",
-        "news – sports betting",
-        "news - nba",
-        "news - fantasy",
-        "news - fantasy basketball",
-        "Isaiah Joe",
-        "Ousmane Dieng",
-        "Alex Caruso",
-        "Day'Ron Sharpe",
-        "VJ Edgecombe",
-        "Coby White",
-        "Zion Williamson",
-        "Franz Wagner",
-        "Andre Snellings"
-      ]
-    },
-    {
-      "id": "50665056",
-      "title": "Fantasy risers and fallers: Kel'el Ware, Keegan Murray on the move",
-      "summary": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50665056/fantasy-basketball-risers-fallers-keep-cut-add-today",
-      "publishedAt": "2026-12-02T17:49:22+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754538_1296x729_16-9.jpg",
-      "author": "Steve Alexander",
-      "categories": [
-        "Fantasy NBA",
-        "NBA",
-        "news - fantasy",
-        "news - fantasy basketball",
-        "news - nba",
-        "Kel'el Ware",
-        "Keegan Murray",
-        "Naz Reid",
-        "Daniss Jenkins",
-        "Isaiah Joe",
-        "Ousmane Dieng",
-        "Steve Alexander"
-      ]
-    },
-    {
-      "id": "50647330",
-      "title": "As Nikola Jokic's extension looms, Nuggets search for answers around their star",
-      "summary": "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason, and Nikola Jokic could opt out of his contract this summer.",
-      "url": "https://www.espn.com/nba/story/_/id/50647330/nikola-jokic-future-denver-nuggets-slow-start",
-      "publishedAt": "2026-12-02T13:29:03+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753719_608x342_16-9.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "NBA",
-        "Denver Nuggets",
-        "Nikola Jokic",
-        "Jamal Murray",
-        "Aaron Gordon",
-        "Anthony Slater"
       ]
     }
   ]
