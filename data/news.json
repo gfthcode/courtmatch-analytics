@@ -1,30 +1,29 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-05T11:56:33.515101+00:00",
+  "updatedAt": "2026-12-05T20:29:02.184203+00:00",
   "articles": [
     {
-      "id": "50690481",
-      "title": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-      "summary": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals.",
-      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
-      "publishedAt": "2026-12-05T08:02:53+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755799_600x400_3-2.jpg",
-      "author": "Tim MacMahon",
+      "id": "50689282",
+      "title": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+      "summary": "Hawks guard Lu Dort suffered a left shoulder contusion in the first quarter of Atlanta's win over Philadelphia in the NBA Cup quarterfinals.",
+      "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion",
+      "publishedAt": "2026-12-05T17:23:02+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755778_600x400_3-2.jpg",
+      "author": "",
       "categories": [
         "NBA",
-        "San Antonio Spurs",
-        "Victor Wembanyama",
-        "news",
-        "Tim MacMahon"
+        "Luguentz Dort",
+        "Atlanta Hawks",
+        "news"
       ]
     },
     {
       "id": "50690040",
       "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
-      "summary": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first loss of the season in a clutch game Friday night to advance to the NBA Cup semifinals.",
+      "summary": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first loss of the season in a clutch game and advance to the NBA Cup semifinals.",
       "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
-      "publishedAt": "2026-12-05T07:51:03+00:00",
+      "publishedAt": "2026-12-05T17:22:42+00:00",
       "image": "https://a.espncdn.com/photo/2026/1205/r1755794_600x400_3-2.jpg",
       "author": "Kris Rhim",
       "categories": [
@@ -34,6 +33,63 @@
         "Aaron Wiggins",
         "news",
         "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50692608",
+      "title": "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
+      "summary": "Jim McCormick breaks down Saturday's two-game NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50692608/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-05T17:01:55+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755910_1296x729_16-9.jpg",
+      "author": "Jim McCormick",
+      "categories": [
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Paul Reed",
+        "Scoot Henderson",
+        "Toumani Camara",
+        "Isaiah Joe",
+        "Jim McCormick"
+      ]
+    },
+    {
+      "id": "50690481",
+      "title": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+      "summary": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals.",
+      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+      "publishedAt": "2026-12-05T16:56:27+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755799_600x400_3-2.jpg",
+      "author": "Tim MacMahon",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "news",
+        "Dylan Harper",
+        "Stephon Castle",
+        "De'Aaron Fox",
+        "Devin Vassell",
+        "Tim MacMahon"
+      ]
+    },
+    {
+      "id": "50687095",
+      "title": "Stephen Curry back at Warriors practice as he nears return",
+      "summary": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
+      "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+      "publishedAt": "2026-12-05T13:23:35+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755678_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "news",
+        "Stephen Curry"
       ]
     },
     {
@@ -56,21 +112,6 @@
         "Philadelphia 76ers",
         "Portland Trail Blazers",
         "San Antonio Spurs"
-      ]
-    },
-    {
-      "id": "50689282",
-      "title": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-      "summary": "Hawks guard Lu Dort suffered a left shoulder contusion in the first quarter of Atlanta's win over Philadelphia in the NBA Cup quarterfinals Friday night.",
-      "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion",
-      "publishedAt": "2026-12-05T05:50:05+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755778_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Luguentz Dort",
-        "Atlanta Hawks",
-        "news"
       ]
     },
     {
@@ -167,21 +208,6 @@
         "Sacramento Kings",
         "Malik Monk",
         "Anthony Gharib"
-      ]
-    },
-    {
-      "id": "50687095",
-      "title": "Stephen Curry back at Warriors practice as he nears return",
-      "summary": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
-      "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
-      "publishedAt": "2026-12-04T23:40:23+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755678_1296x729_16-9.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Golden State Warriors",
-        "news",
-        "Stephen Curry"
       ]
     },
     {
@@ -646,20 +672,6 @@
         "First Take",
         "Stephen A. Smith",
         "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50220458",
-      "title": "Try the NBA trade builder: ESPN Analytics' new tool for mock deals",
-      "summary": "ESPN Analytics is unveiling the NBA Trade Lab, an interactive web application for fans to build, save and vote on mock trades.",
-      "url": "https://www.espn.com/nba/story/_/id/50220458/nba-trade-builder-lab-analytics-deals",
-      "publishedAt": "2026-12-03T13:19:23+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1021/r1733983_608x342_16-9.png",
-      "author": "Ben Tiemeyer",
-      "categories": [
-        "NBA",
-        "news - analytics",
-        "NBA Draft"
       ]
     }
   ]
