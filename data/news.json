@@ -1,8 +1,115 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-04T20:50:12.531887+00:00",
+  "updatedAt": "2026-12-05T02:54:17.517254+00:00",
   "articles": [
+    {
+      "id": "49577473",
+      "title": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+      "publishedAt": "2026-12-05T02:52:09+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755762_608x342_16-9.jpg",
+      "author": "ESPN",
+      "categories": [
+        "NBA",
+        "event",
+        "daily",
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Dallas Mavericks",
+        "Detroit Pistons",
+        "Memphis Grizzlies",
+        "Philadelphia 76ers",
+        "Portland Trail Blazers",
+        "San Antonio Spurs"
+      ]
+    },
+    {
+      "id": "50688783",
+      "title": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
+      "summary": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50688783/game-highlights",
+      "publishedAt": "2026-12-05T02:47:24+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/8e5fad63-730b-4ce6-b77d-b79cb4a294b3/8e5fad63-730b-4ce6-b77d-b79cb4a294b3.jpg",
+      "author": "",
+      "categories": [
+        "Jalen Johnson",
+        "Philadelphia 76ers",
+        "Aaron Wiggins",
+        "Atlanta Hawks",
+        "SC4U - Full Highlight",
+        "NBA",
+        "LeBron James",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Philadelphia 76ers @ Atlanta Hawks"
+      ]
+    },
+    {
+      "id": "50688056",
+      "title": "Trail Blazers president of business operations Dewayne Hankins to step down",
+      "summary": "Portland Trail Blazers president of business operations Dewayne Hankins is leaving the team at the end of the year.",
+      "url": "https://www.espn.com/nba/story/_/id/50688056/portland-trail-blazers-president-business-operations-dewayne-hankins-stepping-end-year",
+      "publishedAt": "2026-12-05T01:34:53+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755741_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "news",
+        "Portland Trail Blazers"
+      ]
+    },
+    {
+      "id": "50687617",
+      "title": "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach",
+      "summary": "In speaking with reporters Friday, Kings guard Malik Monk credited a tight ankle for his not entering Monday's game against the Pelicans when Doug Christie asked him to, a scene that occurred the same week the coach was fired.",
+      "url": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie",
+      "publishedAt": "2026-12-05T00:32:02+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755697_600x600_1-1.jpg",
+      "author": "Anthony Gharib",
+      "categories": [
+        "news",
+        "NBA",
+        "Sacramento Kings",
+        "Malik Monk",
+        "Anthony Gharib"
+      ]
+    },
+    {
+      "id": "50687095",
+      "title": "Stephen Curry back at Warriors practice as he nears return",
+      "summary": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
+      "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+      "publishedAt": "2026-12-04T23:40:23+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755678_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "news",
+        "Stephen Curry"
+      ]
+    },
+    {
+      "id": "50687378",
+      "title": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
+      "summary": "Pistons guard Cade Cunningham will miss Saturday night's NBA Cup game against the Celtics because of right knee tendinopathy.",
+      "url": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics",
+      "publishedAt": "2026-12-04T23:19:07+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755690_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "news",
+        "NBA",
+        "Detroit Pistons",
+        "Cade Cunningham",
+        "Vincent Goodwill"
+      ]
+    },
     {
       "id": "50028196",
       "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
@@ -728,31 +835,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Sacramento Kings @ Phoenix Suns"
-      ]
-    },
-    {
-      "id": "50671799",
-      "title": "Spurs move to 18-5 with win over the Raptors",
-      "summary": "Spurs move to 18-5 with win over the Raptors",
-      "url": "https://www.espn.com/video/clip/_/id/50671799/spurs-move-18-5-win-raptors",
-      "publishedAt": "2026-12-03T04:07:54+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/2954a4e5-a574-438a-8b6b-808c11ce3adc/2954a4e5-a574-438a-8b6b-808c11ce3adc.jpg",
-      "author": "",
-      "categories": [
-        "Dylan Harper",
-        "San Antonio Spurs",
-        "Victor Wembanyama",
-        "Toronto Raptors",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Devin Vassell",
-        "SC4U  - Eligible",
-        "Allen Graves",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Toronto Raptors @ San Antonio Spurs"
       ]
     }
   ]
