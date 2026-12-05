@@ -1,15 +1,48 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-05T02:54:17.517254+00:00",
+  "updatedAt": "2026-12-05T11:56:33.515101+00:00",
   "articles": [
+    {
+      "id": "50690481",
+      "title": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+      "summary": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals.",
+      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+      "publishedAt": "2026-12-05T08:02:53+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755799_600x400_3-2.jpg",
+      "author": "Tim MacMahon",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "news",
+        "Tim MacMahon"
+      ]
+    },
+    {
+      "id": "50690040",
+      "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
+      "summary": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first loss of the season in a clutch game Friday night to advance to the NBA Cup semifinals.",
+      "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
+      "publishedAt": "2026-12-05T07:51:03+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755794_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "Atlanta Hawks",
+        "Aaron Wiggins",
+        "news",
+        "Kris Rhim"
+      ]
+    },
     {
       "id": "49577473",
       "title": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
       "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
       "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-      "publishedAt": "2026-12-05T02:52:09+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755762_608x342_16-9.jpg",
+      "publishedAt": "2026-12-05T07:12:17+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755792_608x342_16-9.jpg",
       "author": "ESPN",
       "categories": [
         "NBA",
@@ -26,12 +59,69 @@
       ]
     },
     {
+      "id": "50689282",
+      "title": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+      "summary": "Hawks guard Lu Dort suffered a left shoulder contusion in the first quarter of Atlanta's win over Philadelphia in the NBA Cup quarterfinals Friday night.",
+      "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion",
+      "publishedAt": "2026-12-05T05:50:05+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755778_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Luguentz Dort",
+        "Atlanta Hawks",
+        "news"
+      ]
+    },
+    {
+      "id": "50687378",
+      "title": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
+      "summary": "Pistons guard Cade Cunningham will miss Saturday night's NBA Cup game against the Celtics because of right knee tendinopathy.",
+      "url": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics",
+      "publishedAt": "2026-12-05T05:49:51+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755690_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "news",
+        "NBA",
+        "Detroit Pistons",
+        "Cade Cunningham",
+        "Vincent Goodwill"
+      ]
+    },
+    {
+      "id": "50690012",
+      "title": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight",
+      "summary": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight",
+      "url": "https://www.espn.com/video/clip/_/id/50690012/game-highlight",
+      "publishedAt": "2026-12-05T05:44:46+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/f58c2ff6-582c-44b4-91d1-eea184e8ede3/f58c2ff6-582c-44b4-91d1-eea184e8ede3.jpg",
+      "author": "",
+      "categories": [
+        "Daniel Gafford",
+        "Dylan Harper",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "Dallas Mavericks",
+        "PJ Washington",
+        "De'Aaron Fox",
+        "NBA",
+        "Cooper Flagg",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "SC4U  - Eligible",
+        "SC4U - Full Highlight",
+        "San Antonio Spurs @ Dallas Mavericks"
+      ]
+    },
+    {
       "id": "50688783",
       "title": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
       "summary": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
       "url": "https://www.espn.com/video/clip/_/id/50688783/game-highlights",
-      "publishedAt": "2026-12-05T02:47:24+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/8e5fad63-730b-4ce6-b77d-b79cb4a294b3/8e5fad63-730b-4ce6-b77d-b79cb4a294b3.jpg",
+      "publishedAt": "2026-12-05T03:48:03+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/8e5fad63730b4ce6b77db79cb4a294b31367/8e5fad63730b4ce6b77db79cb4a294b31367.jpg",
       "author": "",
       "categories": [
         "Jalen Johnson",
@@ -92,22 +182,6 @@
         "Golden State Warriors",
         "news",
         "Stephen Curry"
-      ]
-    },
-    {
-      "id": "50687378",
-      "title": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
-      "summary": "Pistons guard Cade Cunningham will miss Saturday night's NBA Cup game against the Celtics because of right knee tendinopathy.",
-      "url": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics",
-      "publishedAt": "2026-12-04T23:19:07+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755690_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "news",
-        "NBA",
-        "Detroit Pistons",
-        "Cade Cunningham",
-        "Vincent Goodwill"
       ]
     },
     {
@@ -461,113 +535,6 @@
       ]
     },
     {
-      "id": "50670615",
-      "title": "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray",
-      "summary": "The Suns are trading Jalen Green to the Pelicans for Dejounte Murray, a second-round pick and a second-round swap, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
-      "publishedAt": "2026-12-03T21:17:50+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0302/r1622171_600x400_3-2.jpg",
-      "author": "Shams Charania",
-      "categories": [
-        "news",
-        "NBA",
-        "New Orleans Pelicans",
-        "Phoenix Suns",
-        "Dejounte Murray",
-        "Jalen Green",
-        "Shams Charania"
-      ]
-    },
-    {
-      "id": "50596923",
-      "title": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
-      "publishedAt": "2026-12-03T21:08:00+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1201/nba_mockdraft_16x9.jpg",
-      "author": "Jeremy Woo",
-      "categories": [
-        "NBA",
-        "NBA Draft",
-        "NCAA Men's Basketball",
-        "Atlanta Hawks",
-        "Boston Celtics",
-        "Brooklyn Nets",
-        "Charlotte Hornets",
-        "Chicago Bulls",
-        "Cleveland Cavaliers",
-        "Dallas Mavericks",
-        "Denver Nuggets",
-        "Detroit Pistons",
-        "Golden State Warriors",
-        "Houston Rockets",
-        "Indiana Pacers",
-        "LA Clippers",
-        "Los Angeles Lakers",
-        "Memphis Grizzlies",
-        "Miami Heat",
-        "Milwaukee Bucks",
-        "Minnesota Timberwolves",
-        "New Orleans Pelicans",
-        "New York Knicks",
-        "Oklahoma City Thunder",
-        "Orlando Magic",
-        "Philadelphia 76ers",
-        "Phoenix Suns",
-        "Portland Trail Blazers",
-        "Sacramento Kings",
-        "San Antonio Spurs",
-        "Toronto Raptors",
-        "Utah Jazz",
-        "Washington Wizards",
-        "Tyran Stokes",
-        "Quentin Coleman",
-        "Caleb Holt",
-        "Motiejus Krivas",
-        "Bruce Branch III",
-        "Jordan Smith Jr",
-        "Ivan Kharchenkov",
-        "Colben Landrew",
-        "Thomas Haugh",
-        "Braylon Mullins",
-        "Alijah Arenas",
-        "Amari Allen",
-        "Caleb Gaskins",
-        "Patrick Ngongba II",
-        "Sayon Keita",
-        "Brandon McCoy Jr",
-        "Obinna Ekezie Jr",
-        "Jordan Scott",
-        "Malachi Moreno",
-        "Adonis Ratliff",
-        "Billy Richmond III",
-        "Alex Condon",
-        "Luigi Suigo",
-        "Tounde Yessoufou",
-        "Jason Crowe Jr",
-        "Austin Goosby",
-        "Dash Daniels",
-        "Shelton Henderson",
-        "Andrej Stojakovic",
-        "Kansas Jayhawks",
-        "University of Kansas",
-        "Illinois Fighting Illini",
-        "University of Illinois",
-        "Arizona Wildcats",
-        "University of Arizona",
-        "BYU Cougars",
-        "Brigham Young University",
-        "Arkansas Razorbacks",
-        "University of Arkansas",
-        "UConn Huskies",
-        "University of Connecticut",
-        "Florida Gators",
-        "University of Florida",
-        "Duke Blue Devils",
-        "Duke University"
-      ]
-    },
-    {
       "id": "50678104",
       "title": "Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft",
       "summary": "Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft",
@@ -693,148 +660,6 @@
         "NBA",
         "news - analytics",
         "NBA Draft"
-      ]
-    },
-    {
-      "id": "50423627",
-      "title": "2026-27 NBA trade grades: Pels send Murray, picks to Suns for Green",
-      "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix.",
-      "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-      "publishedAt": "2026-12-03T13:15:47+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754887_608x342_16-9.jpg",
-      "author": "Zach Kram",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "Oklahoma City Thunder",
-        "Sacramento Kings",
-        "New Orleans Pelicans",
-        "Phoenix Suns",
-        "Zach Kram"
-      ]
-    },
-    {
-      "id": "50672733",
-      "title": "Luka Doncic makes NBA history with 45-point triple-double as Lakers rally to win",
-      "summary": "Lakers star Luka Doncic became the first player in NBA history to have more than one career game in which he had at least 45 points, 10 rebounds, 10 assists and five steals.",
-      "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win",
-      "publishedAt": "2026-12-03T07:29:31+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754934_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Los Angeles Lakers",
-        "Luka Doncic",
-        "news"
-      ]
-    },
-    {
-      "id": "50672256",
-      "title": "Maxey uses dustup with Nuggets' Gordon to jumpstart blowout win",
-      "summary": "Tyrese Maxey said a confrontation with Nuggets forward Aaron Gordon helped fuel the start of a blowout win for a 76ers team missing several key players.",
-      "url": "https://www.espn.com/nba/story/_/id/50672256/maxey-uses-dust-nuggets-gordon-key-blowout-win",
-      "publishedAt": "2026-12-03T06:59:07+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754918_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "news",
-        "NBA",
-        "Philadelphia 76ers",
-        "Tyrese Maxey",
-        "Kris Rhim"
-      ]
-    },
-    {
-      "id": "47987750",
-      "title": "Which NBA players have the most triple-doubles of all time?",
-      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
-      "publishedAt": "2026-12-03T06:36:26+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
-      "author": "Keith Jenkins",
-      "categories": [
-        "NBA",
-        "Nikola Jokic",
-        "Luka Doncic",
-        "LeBron James",
-        "James Harden",
-        "Giannis Antetokounmpo",
-        "Draymond Green",
-        "seo explainer"
-      ]
-    },
-    {
-      "id": "50672630",
-      "title": "Minnesota Timberwolves vs. LA Clippers: Game Highlights",
-      "summary": "Minnesota Timberwolves vs. LA Clippers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50672630/game-highlights",
-      "publishedAt": "2026-12-03T06:20:41+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/e1e6a709ebcb4bfdbd8b9d4aca0adb5780/e1e6a709ebcb4bfdbd8b9d4aca0adb5780.jpg",
-      "author": "",
-      "categories": [
-        "Keaton Wagler",
-        "Minnesota Timberwolves",
-        "Max Strus",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Bones Hyland",
-        "LA Clippers",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Minnesota Timberwolves @ LA Clippers"
-      ]
-    },
-    {
-      "id": "50433531",
-      "title": "NBA trade tracker: Every deal of the 2026-27 season",
-      "summary": "Here's every trade of the 2026-27 season ahead of the Feb. 11 trade deadline.",
-      "url": "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
-      "publishedAt": "2026-12-03T06:06:49+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754889_608x342_16-9.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "nba trade deadline"
-      ]
-    },
-    {
-      "id": "50672157",
-      "title": "Dyson Daniels shows out in Hawks loss",
-      "summary": "Dyson Daniels tallies 16 points, seven rebounds, six assists and three steals for the Atanta Hawks in their loss to the Indiana Pacers.",
-      "url": "https://www.espn.com/video/clip/_/id/50672157/dyson-daniels-shows-hawks-loss",
-      "publishedAt": "2026-12-03T04:56:24+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_NBA_Highlight_Dyson_Daniels_shows_out_in_Hawks_loss_20261203_PACRIM/dm_261202_NBA_Highlight_Dyson_Daniels_shows_out_in_Hawks_loss_20261203_PACRIM.jpg",
-      "author": "",
-      "categories": [
-        "NBA"
-      ]
-    },
-    {
-      "id": "50672136",
-      "title": "Sacramento Kings vs. Phoenix Suns: Game Highlights",
-      "summary": "Sacramento Kings vs. Phoenix Suns: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50672136/game-highlights",
-      "publishedAt": "2026-12-03T04:52:30+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/6b4fbd7b-0e43-43a4-884b-8ba61d370aec/6b4fbd7b-0e43-43a4-884b-8ba61d370aec.jpg",
-      "author": "",
-      "categories": [
-        "Darius Acuff Jr",
-        "Maxime Raynaud",
-        "Ryan Dunn",
-        "Phoenix Suns",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Devin Booker",
-        "4 Star Rating",
-        "Dillon Brooks",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Sacramento Kings @ Phoenix Suns"
       ]
     }
   ]
