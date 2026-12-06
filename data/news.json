@@ -1,8 +1,24 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-05T20:29:02.184203+00:00",
+  "updatedAt": "2026-12-06T02:20:25.761572+00:00",
   "articles": [
+    {
+      "id": "50695591",
+      "title": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
+      "summary": "The Warriors expect Stephen Curry back from a nine-game absence on Monday night vs. the Pelicans in New Orleans, sources told ESPN's Shams Charania.",
+      "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+      "publishedAt": "2026-12-05T22:06:51+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1116/r1746718_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Golden State Warriors",
+        "Stephen Curry",
+        "Anthony Slater"
+      ]
+    },
     {
       "id": "50689282",
       "title": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
@@ -651,27 +667,6 @@
         "Jalen Green",
         "Collin Gillespie",
         "Jeremiah Fears"
-      ]
-    },
-    {
-      "id": "50675892",
-      "title": "Stephen A.: The Nuggets have to trade Nikola Jokic",
-      "summary": "Stephen A.: The Nuggets have to trade Nikola Jokic",
-      "url": "https://www.espn.com/video/clip/_/id/50675892/nuggets-trade-nikola-jokic",
-      "publishedAt": "2026-12-03T15:58:23+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_105259573_3774022656/ss_20261203_105259573_3774022656.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Denver Nuggets",
-        "Nikola Jokic",
-        "Brian Windhorst",
-        "First Take",
-        "Stephen A. Smith",
-        "Verts - Exclude Content"
       ]
     }
   ]
