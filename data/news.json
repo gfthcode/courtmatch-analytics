@@ -1,8 +1,111 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-06T02:20:25.761572+00:00",
+  "updatedAt": "2026-12-06T11:53:23.906669+00:00",
   "articles": [
+    {
+      "id": "49577473",
+      "title": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+      "publishedAt": "2026-12-06T07:51:33+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756170_1296x729_16-9.jpg",
+      "author": "ESPN",
+      "categories": [
+        "NBA",
+        "event",
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Dallas Mavericks",
+        "Detroit Pistons",
+        "Memphis Grizzlies",
+        "Philadelphia 76ers",
+        "Portland Trail Blazers",
+        "San Antonio Spurs"
+      ]
+    },
+    {
+      "id": "50700189",
+      "title": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
+      "summary": "Cam Spencer led a balanced Grizzlies scoring attack with 24 points as Memphis knocked off Portland to advance to the NBA Cup semifinals vs. San Antonio.",
+      "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+      "publishedAt": "2026-12-06T07:15:52+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756203_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "Memphis Grizzlies",
+        "Portland Trail Blazers",
+        "NBA"
+      ]
+    },
+    {
+      "id": "50699248",
+      "title": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
+      "summary": "Jayson Tatum, still early in his recovery from an Achilles tear, said his efficient 27-point performance in Boston's NBA Cup win over Detroit \"was a big step.\"",
+      "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
+      "publishedAt": "2026-12-06T05:47:07+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756195_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "NBA",
+        "Detroit Pistons",
+        "Boston Celtics",
+        "news",
+        "Payton Pritchard",
+        "Jayson Tatum",
+        "Vincent Goodwill"
+      ]
+    },
+    {
+      "id": "50700028",
+      "title": "Memphis Grizzlies vs. Portland Trail Blazers: Game Highlights",
+      "summary": "Memphis Grizzlies vs. Portland Trail Blazers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50700028/game-highlights",
+      "publishedAt": "2026-12-06T05:32:56+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/42c60e70-d094-4859-b343-38dc73139668/42c60e70-d094-4859-b343-38dc73139668.jpg",
+      "author": "",
+      "categories": [
+        "Ja Morant",
+        "Portland Trail Blazers",
+        "Zach Edey",
+        "Ty Jerome",
+        "Memphis Grizzlies",
+        "NBA",
+        "Cam Spencer",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "SC4U - Full Highlight",
+        "SC4U  - Eligible",
+        "Memphis Grizzlies @ Portland Trail Blazers"
+      ]
+    },
+    {
+      "id": "50699240",
+      "title": "Boston Celtics vs. Detroit Pistons: Game Highlights",
+      "summary": "Boston Celtics vs. Detroit Pistons: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50699240/game-highlights",
+      "publishedAt": "2026-12-06T03:28:39+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/133e778e-7594-46df-9846-c4a0d5a2a318/133e778e-7594-46df-9846-c4a0d5a2a318.jpg",
+      "author": "",
+      "categories": [
+        "Duncan Robinson",
+        "Paul George",
+        "Boston Celtics",
+        "Detroit Pistons",
+        "NBA",
+        "Ausar Thompson",
+        "Elijah Harkless",
+        "Daniss Jenkins",
+        "Neemias Queta",
+        "Payton Pritchard",
+        "nba highlight",
+        "SC4U - Full Highlight",
+        "SC4U  - Eligible",
+        "Boston Celtics @ Detroit Pistons"
+      ]
+    },
     {
       "id": "50695591",
       "title": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
@@ -106,28 +209,6 @@
         "Golden State Warriors",
         "news",
         "Stephen Curry"
-      ]
-    },
-    {
-      "id": "49577473",
-      "title": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-      "publishedAt": "2026-12-05T07:12:17+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755792_608x342_16-9.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "event",
-        "daily",
-        "Boston Celtics",
-        "Atlanta Hawks",
-        "Dallas Mavericks",
-        "Detroit Pistons",
-        "Memphis Grizzlies",
-        "Philadelphia 76ers",
-        "Portland Trail Blazers",
-        "San Antonio Spurs"
       ]
     },
     {
@@ -342,36 +423,6 @@
       ]
     },
     {
-      "id": "50676360",
-      "title": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
-      "summary": "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, with Mike Woodson assuming the role of interim head coach.",
-      "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
-      "publishedAt": "2026-12-04T13:04:51+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755120_1296x729_16-9.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "Sacramento Kings",
-        "NBA",
-        "news",
-        "Anthony Slater"
-      ]
-    },
-    {
-      "id": "50679612",
-      "title": "Kings GM Scott Perry cites underperformance for Doug Christie firing",
-      "summary": "Sacramento general manager Scott Perry fired coach Doug Christie amid the Kings' NBA-worst start to the season.",
-      "url": "https://www.espn.com/nba/story/_/id/50679612/kings-gm-perry-underperformance-christie-firing",
-      "publishedAt": "2026-12-04T13:04:28+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0507/r1654817_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Sacramento Kings",
-        "Anthony Slater"
-      ]
-    },
-    {
       "id": "50679190",
       "title": "Inside the Kings' firing of Doug Christie, a mess of their own creation",
       "summary": "The end of Doug Christie's tenure as coach of the Kings can be tied directly back to the circumstances surrounding its beginnings.",
@@ -474,23 +525,6 @@
       ]
     },
     {
-      "id": "50680914",
-      "title": "Klay Thompson passes Ray Allen for third on NBA's career 3-pointers list",
-      "summary": "Klay Thompson passed Ray Allen for third place on the NBA's career 3-pointers list Thursday night.",
-      "url": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers",
-      "publishedAt": "2026-12-04T04:10:44+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755379_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "Miami Heat",
-        "Golden State Warriors",
-        "Klay Thompson",
-        "Ray Allen"
-      ]
-    },
-    {
       "id": "50681223",
       "title": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
       "summary": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
@@ -537,136 +571,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Washington Wizards @ Miami Heat"
-      ]
-    },
-    {
-      "id": "50585929",
-      "title": "Tracy Morgan reveals how he kept Knicks' title celebration ticking",
-      "summary": "Morgan also discussed in an appearance on \"Live with Kelly and Mark\" his experience traveling to Knicks road playoff games -- seven private jets and all.",
-      "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes",
-      "publishedAt": "2026-12-04T02:18:51+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750781_608x342_16-9.jpg",
-      "author": "J.J. Post",
-      "categories": [
-        "NBA",
-        "New York Knicks"
-      ]
-    },
-    {
-      "id": "50678101",
-      "title": "Why Perk believes both sides won in Green-Murray trade",
-      "summary": "Why Perk believes both sides won in Green-Murray trade",
-      "url": "https://www.espn.com/video/clip/_/id/50678101/why-perk-believes-sides-won-green-murray-trade",
-      "publishedAt": "2026-12-03T21:19:05+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160206790_3774368972/ss_20261203_160206790_3774368972.jpg",
-      "author": "",
-      "categories": [
-        "Jalen Green",
-        "Phoenix Suns",
-        "Dejounte Murray",
-        "Houston Rockets",
-        "2 Star Rating",
-        "NBA",
-        "New Orleans Pelicans",
-        "nba highlight",
-        "NBA Today",
-        "Malika Andrews",
-        "Verts - Exclude Content",
-        "Kendrick Perkins",
-        "Brian Windhorst"
-      ]
-    },
-    {
-      "id": "50678104",
-      "title": "Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft",
-      "summary": "Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft",
-      "url": "https://www.espn.com/video/clip/_/id/50678104/why-jeremy-woo-tyran-stokes-no-1-pick-2027-nba-draft",
-      "publishedAt": "2026-12-03T21:07:35+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160407287_3774371/ss_20261203_160407287_3774371.jpg",
-      "author": "",
-      "categories": [
-        "2 Star Rating",
-        "NBA",
-        "Tyran Stokes",
-        "Kansas Jayhawks",
-        "University of Kansas",
-        "NBA Today"
-      ]
-    },
-    {
-      "id": "50677838",
-      "title": "Shams Charania details what's next for Kings after Doug Christie's firing",
-      "summary": "Shams Charania details what's next for Kings after Doug Christie's firing",
-      "url": "https://www.espn.com/video/clip/_/id/50677838/shams-charania-details-next-kings-doug-christie-firing",
-      "publishedAt": "2026-12-03T20:22:08+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_151836596_3774293/ss_20261203_151836596_3774293.jpg",
-      "author": "",
-      "categories": [
-        "2 Star Rating",
-        "NBA",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Sacramento Kings",
-        "Shams Charania",
-        "NBA Today"
-      ]
-    },
-    {
-      "id": "50676815",
-      "title": "'Can You Hide... Shaq?': Where to watch, time, date",
-      "summary": "Contestants face off with the tall task of hiding the 7-footer.",
-      "url": "https://www.espn.com/nba/story/_/id/50676815/can-hide-shaq-watch",
-      "publishedAt": "2026-12-03T19:29:23+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_CAN_YOU_HIDE_SHAQ_TRAILER/dm_261130_CAN_YOU_HIDE_SHAQ_TRAILER.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "seo h2w"
-      ]
-    },
-    {
-      "id": "50676405",
-      "title": "Fantasy basketball adds and NBA bets for Thursday: Henderson, Jones set up for big nights",
-      "summary": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50676405/fantasy-basketball-tips-nba-betting-picks-today",
-      "publishedAt": "2026-12-03T17:52:38+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755124_1296x729_16-9.jpg",
-      "author": "Eric Moody",
-      "categories": [
-        "Fantasy NBA",
-        "NBA",
-        "news - fantasy basketball",
-        "news - fantasy",
-        "news - nba",
-        "Peyton Watson",
-        "Toumani Camara",
-        "Tre Jones",
-        "Scoot Henderson",
-        "Davion Mitchell",
-        "Matas Buzelis",
-        "Donovan Clingan"
-      ]
-    },
-    {
-      "id": "50676068",
-      "title": "Why Dejounte Murray benefits more than Jalen Green in the Pelicans-Suns trade",
-      "summary": "Eric Moody thinks Dejounte Murray will benefit from having been traded, but the jury is out on Jalen Green.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50676068/fantasy-basketball-trade-jalen-green-dejounte-murray",
-      "publishedAt": "2026-12-03T17:33:46+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755105_576x324_16-9.jpg",
-      "author": "Eric Moody",
-      "categories": [
-        "Fantasy NBA",
-        "news - nba",
-        "news - fantasy basketball",
-        "news - fantasy",
-        "fantasy",
-        "NBA",
-        "Dejounte Murray",
-        "Jalen Green",
-        "Collin Gillespie",
-        "Jeremiah Fears"
       ]
     }
   ]
