@@ -1,8 +1,62 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-06T11:53:23.906669+00:00",
+  "updatedAt": "2026-12-06T20:30:30.581719+00:00",
   "articles": [
+    {
+      "id": "50701117",
+      "title": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
+      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-06T16:08:47+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
+      "author": "Jim McCormick",
+      "categories": [
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Bones Hyland",
+        "Tristan da Silva",
+        "Jusuf Nurkic",
+        "Kyle Kuzma",
+        "Jim McCormick"
+      ]
+    },
+    {
+      "id": "50700189",
+      "title": "Grizzlies move past Trail Blazers, to face Spurs in NBA Cup semifinals",
+      "summary": "Cam Spencer led a balanced Grizzlies scoring attack with 24 points as Memphis knocked off Portland to advance to the NBA Cup semifinals vs. San Antonio.",
+      "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+      "publishedAt": "2026-12-06T15:52:18+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756203_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "Memphis Grizzlies",
+        "Portland Trail Blazers",
+        "NBA"
+      ]
+    },
+    {
+      "id": "50699248",
+      "title": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
+      "summary": "Jayson Tatum, still early in his recovery from an Achilles tear, said his efficient 27-point performance in Boston's NBA Cup win over Detroit \"was a big step.\"",
+      "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
+      "publishedAt": "2026-12-06T15:35:29+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756195_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "NBA",
+        "Detroit Pistons",
+        "Boston Celtics",
+        "news",
+        "Jayson Tatum",
+        "Vincent Goodwill"
+      ]
+    },
     {
       "id": "49577473",
       "title": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
@@ -22,39 +76,6 @@
         "Philadelphia 76ers",
         "Portland Trail Blazers",
         "San Antonio Spurs"
-      ]
-    },
-    {
-      "id": "50700189",
-      "title": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
-      "summary": "Cam Spencer led a balanced Grizzlies scoring attack with 24 points as Memphis knocked off Portland to advance to the NBA Cup semifinals vs. San Antonio.",
-      "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
-      "publishedAt": "2026-12-06T07:15:52+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756203_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "Memphis Grizzlies",
-        "Portland Trail Blazers",
-        "NBA"
-      ]
-    },
-    {
-      "id": "50699248",
-      "title": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
-      "summary": "Jayson Tatum, still early in his recovery from an Achilles tear, said his efficient 27-point performance in Boston's NBA Cup win over Detroit \"was a big step.\"",
-      "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
-      "publishedAt": "2026-12-06T05:47:07+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756195_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "NBA",
-        "Detroit Pistons",
-        "Boston Celtics",
-        "news",
-        "Payton Pritchard",
-        "Jayson Tatum",
-        "Vincent Goodwill"
       ]
     },
     {
