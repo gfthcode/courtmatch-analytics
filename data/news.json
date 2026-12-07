@@ -1,8 +1,123 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-06T20:30:30.581719+00:00",
+  "updatedAt": "2026-12-07T02:32:29.292690+00:00",
   "articles": [
+    {
+      "id": "50710141",
+      "title": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
+      "summary": "The Wizards won for the first time under interim head coach Adam Caporn, handing the defending champion Knicks their fifth straight loss.",
+      "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss",
+      "publishedAt": "2026-12-07T02:21:25+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756670_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "New York Knicks",
+        "Washington Wizards"
+      ]
+    },
+    {
+      "id": "50709995",
+      "title": "Washington Wizards vs. New York Knicks: Game Highlights",
+      "summary": "Washington Wizards vs. New York Knicks: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50709995/game-highlights",
+      "publishedAt": "2026-12-07T01:48:56+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/10267162-570c-4585-a196-6a429930aaa9/10267162-570c-4585-a196-6a429930aaa9.jpg",
+      "author": "",
+      "categories": [
+        "Washington Wizards",
+        "Karl-Anthony Towns",
+        "New York Knicks",
+        "Trae Young",
+        "Jalen Brunson",
+        "Alex Sarr",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Anthony Davis",
+        "Mikal Bridges",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Washington Wizards @ New York Knicks"
+      ]
+    },
+    {
+      "id": "50709875",
+      "title": "Orlando Magic vs. Cleveland Cavaliers: Game Highlights",
+      "summary": "Orlando Magic vs. Cleveland Cavaliers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50709875/game-highlights",
+      "publishedAt": "2026-12-07T01:40:39+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/2b98fbdc-74ef-4d12-9687-10fda56fbac7/2b98fbdc-74ef-4d12-9687-10fda56fbac7.jpg",
+      "author": "",
+      "categories": [
+        "Donovan Mitchell",
+        "Orlando Magic",
+        "Desmond Bane",
+        "SC4U - Full Highlight",
+        "Cleveland Cavaliers",
+        "Franz Wagner",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Orlando Magic @ Cleveland Cavaliers"
+      ]
+    },
+    {
+      "id": "50709248",
+      "title": "Jazz pick up a home win over the Bucks",
+      "summary": "Jazz pick up a home win over the Bucks",
+      "url": "https://www.espn.com/video/clip/_/id/50709248/jazz-pick-home-win-bucks",
+      "publishedAt": "2026-12-07T00:36:58+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/e3f73146e5034ce1add68a2d9c1f40941176/e3f73146e5034ce1add68a2d9c1f40941176.jpg",
+      "author": "",
+      "categories": [
+        "Tyler Herro",
+        "Jusuf Nurkic",
+        "Ace Bailey",
+        "Utah Jazz",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "Keyonte George",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Milwaukee Bucks @ Utah Jazz"
+      ]
+    },
+    {
+      "id": "50708144",
+      "title": "Phoenix Suns vs. Houston Rockets: Game Highlights",
+      "summary": "Phoenix Suns vs. Houston Rockets: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50708144/game-highlights",
+      "publishedAt": "2026-12-06T23:07:02+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/e9637809-5682-4941-bfc9-793436e9052e/e9637809-5682-4941-bfc9-793436e9052e.jpg",
+      "author": "",
+      "categories": [
+        "Phoenix Suns",
+        "Houston Rockets",
+        "SC4U - Full Highlight",
+        "Amen Thompson",
+        "Marcus Smart",
+        "NBA",
+        "SC4U  - Eligible",
+        "Alperen Sengun",
+        "4 Star Rating",
+        "Dillon Brooks",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Phoenix Suns @ Houston Rockets"
+      ]
+    },
     {
       "id": "50701117",
       "title": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
@@ -478,120 +593,6 @@
         "Jaylen Brown",
         "Joel Embiid",
         "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50679084",
-      "title": "Fantasy basketball: What to do with Jaden McDaniels, Ayo Dosunmu",
-      "summary": "Jaden McDaniels and Ayo Dosunmu are both having star seasons, but it won't last. Andre explains what to do.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50679084/fantasy-basketball-timberwolves-mcdaniels-dosunmu-trade",
-      "publishedAt": "2026-12-04T11:33:23+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755302_1296x729_16-9.jpg",
-      "author": "Andre Snellings",
-      "categories": [
-        "Fantasy NBA",
-        "NBA",
-        "news - fantasy",
-        "news - fantasy basketball",
-        "news - nba",
-        "Jaden McDaniels",
-        "Ayo Dosunmu",
-        "Andre Snellings"
-      ]
-    },
-    {
-      "id": "50682091",
-      "title": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
-      "summary": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50682091/game-highlights",
-      "publishedAt": "2026-12-04T05:41:57+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c2646443-0b47-472d-97bb-c90dc9c1a898/c2646443-0b47-472d-97bb-c90dc9c1a898.jpg",
-      "author": "",
-      "categories": [
-        "Darryn Peterson",
-        "Jaxson Hayes",
-        "Ja Morant",
-        "Portland Trail Blazers",
-        "Ace Bailey",
-        "Utah Jazz",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Toumani Camara",
-        "Scoot Henderson",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Utah Jazz @ Portland Trail Blazers"
-      ]
-    },
-    {
-      "id": "50678964",
-      "title": "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time",
-      "summary": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.",
-      "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-      "publishedAt": "2026-12-04T05:10:39+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/nba_klay_thompson_1296x729.jpg",
-      "author": "Ben Golliver",
-      "categories": [
-        "NBA",
-        "Klay Thompson",
-        "Stephen Curry",
-        "James Harden",
-        "Golden State Warriors",
-        "Miami Heat",
-        "Dallas Mavericks",
-        "Ben Golliver"
-      ]
-    },
-    {
-      "id": "50681223",
-      "title": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
-      "summary": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50681223/game-highlights",
-      "publishedAt": "2026-12-04T04:10:12+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c0baea0b-00af-4fb4-a8a8-daad1933ecf5/c0baea0b-00af-4fb4-a8a8-daad1933ecf5.jpg",
-      "author": "",
-      "categories": [
-        "Jarrett Allen",
-        "Peyton Watson",
-        "SC4U - Full Highlight",
-        "Chicago Bulls",
-        "Cleveland Cavaliers",
-        "NBA",
-        "Matas Buzelis",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Cleveland Cavaliers @ Chicago Bulls"
-      ]
-    },
-    {
-      "id": "50681055",
-      "title": "Washington Wizards vs. Miami Heat: Game Highlights",
-      "summary": "Washington Wizards vs. Miami Heat: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50681055/game-highlights",
-      "publishedAt": "2026-12-04T03:21:54+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/c95bb3ae-e277-402f-8b2f-741547e2e1c0/c95bb3ae-e277-402f-8b2f-741547e2e1c0.jpg",
-      "author": "",
-      "categories": [
-        "Miami Heat",
-        "Washington Wizards",
-        "Giannis Antetokounmpo",
-        "Kyshawn George",
-        "Klay Thompson",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Davion Mitchell",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Washington Wizards @ Miami Heat"
       ]
     }
   ]
