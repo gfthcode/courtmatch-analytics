@@ -1,14 +1,260 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-08T04:23:16.101086+00:00",
+  "updatedAt": "2026-12-08T18:24:32.182092+00:00",
   "articles": [
+    {
+      "id": "50723149",
+      "title": "Fantasy basketball adds and NBA bets: Will Hawks contain Tatum in NBA Cup semis?",
+      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50723149/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-08T18:13:46+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757319_1296x729_16-9.jpg",
+      "author": "Eric Moody",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Devin Vassell",
+        "Aaron Wiggins",
+        "Kris Murray"
+      ]
+    },
+    {
+      "id": "49959975",
+      "title": "Fantasy basketball Category and Roto rankings: Wemby is now on top",
+      "summary": "Updated fantasy basketball rankings for H2H category and roto leagues, with Victor Wembanyama edging out Nikola Jokic for the top spot.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season",
+      "publishedAt": "2026-12-08T18:13:19+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1028/r1737614_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "news - fantasy",
+        "Fantasy NBA",
+        "NBA",
+        "Nikola Jokic",
+        "Victor Wembanyama",
+        "Andre Snellings"
+      ]
+    },
+    {
+      "id": "50723133",
+      "title": "Stephen A.: Draymond is relieved by Jordan Poole's gesture",
+      "summary": "Stephen A.: Draymond is relieved by Jordan Poole's gesture",
+      "url": "https://www.espn.com/video/clip/_/id/50723133/draymond-relieved-jordan-poole-gesture",
+      "publishedAt": "2026-12-08T17:45:28+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_121949179_3782232765/ss_20261208_121949179_3782232765.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "Draymond Green",
+        "Stephen A. Smith",
+        "Jordan Poole",
+        "Verts - Exclude Content",
+        "First Take"
+      ]
+    },
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-12-08T17:40:59+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50722986",
+      "title": "Fantasy hoops notebook: Karabell on Gilgeous-Alexander, Sabonis, Edey and more",
+      "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50722986/fantasy-basketball-trends-nba-2026-2027",
+      "publishedAt": "2026-12-08T17:39:47+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757309_1296x729_16-9.jpg",
+      "author": "Eric Karabell",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Zach Edey",
+        "Shai Gilgeous-Alexander",
+        "Aday Mara",
+        "Cam Thomas",
+        "Brice Sensabaugh",
+        "Scoot Henderson",
+        "Domantas Sabonis",
+        "Dejounte Murray",
+        "Eric Karabell"
+      ]
+    },
+    {
+      "id": "50721156",
+      "title": "Sources: Nancy Walton Laurie group favorite to win bid for NBA's Las Vegas team",
+      "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
+      "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
+      "publishedAt": "2026-12-08T17:00:44+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757083_600x400_3-2.jpg",
+      "author": "Shams Charania",
+      "categories": [
+        "NBA",
+        "news",
+        "Shams Charania"
+      ]
+    },
+    {
+      "id": "50710083",
+      "title": "The NBA impact if Chris Paul had joined the Lakers, 15 years later",
+      "summary": "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers.",
+      "url": "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant",
+      "publishedAt": "2026-12-08T14:17:08+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1207/nba_cp3_lakers_alternate_history_cr_16x9_608x342.jpg",
+      "author": "Zach Kram",
+      "categories": [
+        "NBA",
+        "Chris Paul",
+        "Anthony Davis",
+        "DeAndre Jordan",
+        "Kobe Bryant",
+        "Dwight Howard",
+        "Andre Iguodala",
+        "Stephen Curry",
+        "Draymond Green",
+        "Klay Thompson",
+        "James Harden",
+        "Kevin Durant",
+        "LeBron James",
+        "Golden State Warriors",
+        "New Orleans Pelicans",
+        "Los Angeles Lakers",
+        "LA Clippers",
+        "Houston Rockets",
+        "Oklahoma City Thunder",
+        "Zach Kram"
+      ]
+    },
+    {
+      "id": "50700327",
+      "title": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
+      "summary": "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.",
+      "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+      "publishedAt": "2026-12-08T13:24:56+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/nba-charania-inside-pass_fc_16x9.jpg",
+      "author": "Shams Charania",
+      "categories": [
+        "NBA",
+        "nba trade deadline",
+        "transaction",
+        "Anthony Davis",
+        "Washington Wizards",
+        "Golden State Warriors",
+        "Toronto Raptors",
+        "Atlanta Hawks",
+        "LA Clippers",
+        "New Orleans Pelicans",
+        "Sacramento Kings",
+        "Milwaukee Bucks",
+        "Domantas Sabonis",
+        "Brook Lopez",
+        "Rui Hachimura",
+        "Max Strus",
+        "Tyler Herro",
+        "Kristaps Porzingis",
+        "Trey Murphy III",
+        "Herbert Jones",
+        "Jordan Poole",
+        "Zach LaVine",
+        "Shams Charania"
+      ]
+    },
+    {
+      "id": "50720165",
+      "title": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
+      "summary": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole during a 2022 practice.",
+      "url": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one",
+      "publishedAt": "2026-12-08T07:53:04+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757161_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Golden State Warriors",
+        "Draymond Green",
+        "Jordan Poole",
+        "New Orleans Pelicans",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50720273",
+      "title": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+      "summary": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
+      "url": "https://www.espn.com/video/clip/_/id/50720273/draymond-green-praises-jordan-poole-maturity-reflects-2022-punch",
+      "publishedAt": "2026-12-08T06:54:54+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_015017127_3782080/ss_20261208_015017127_3782080.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "New Orleans Pelicans",
+        "Draymond Green",
+        "Jordan Poole",
+        "League Boost",
+        "Golden State Warriors @ New Orleans Pelicans"
+      ]
+    },
+    {
+      "id": "50717780",
+      "title": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
+      "summary": "The NBA disputes Jontay Porter's claims that it knew about his gambling addiction before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN that Porter \"violated the NBA's most fundamental integrity rule.\"",
+      "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling",
+      "publishedAt": "2026-12-08T06:35:04+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757056_600x600_1-1.jpg",
+      "author": "David Purdum",
+      "categories": [
+        "news",
+        "NBA",
+        "news – sports betting",
+        "Toronto Raptors",
+        "David Purdum"
+      ]
+    },
+    {
+      "id": "50719655",
+      "title": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+      "summary": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
+      "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
+      "publishedAt": "2026-12-08T06:34:45+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Golden State Warriors",
+        "New Orleans Pelicans",
+        "Stephen Curry",
+        "Anthony Slater"
+      ]
+    },
     {
       "id": "50719275",
       "title": "Scottie Barnes ties Raptors' record with 54 points in win",
       "summary": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
       "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win",
-      "publishedAt": "2026-12-08T04:21:27+00:00",
+      "publishedAt": "2026-12-08T05:41:12+00:00",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757121_600x400_3-2.jpg",
       "author": "",
       "categories": [
@@ -19,11 +265,29 @@
       ]
     },
     {
+      "id": "50717835",
+      "title": "Bulls without Josh Giddey vs. Nets due to hamstring",
+      "summary": "Bulls guard Josh Giddey sat out Monday night's game against the Nets because of a sore right hamstring.",
+      "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring",
+      "publishedAt": "2026-12-08T05:27:50+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1019/r1733106_600x600_1-1.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "NBA",
+        "Chicago Bulls",
+        "Josh Giddey",
+        "Caleb Wilson",
+        "Norman Powell",
+        "news",
+        "Jamal Collier"
+      ]
+    },
+    {
       "id": "50719313",
       "title": "Sources: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
       "summary": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN, with Kushner becoming the team's new governor and controlling owner after the NBA formalizes the transaction.",
       "url": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
-      "publishedAt": "2026-12-08T04:20:25+00:00",
+      "publishedAt": "2026-12-08T05:17:30+00:00",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757134_600x400_3-2.jpg",
       "author": "Shams Charania and Ramona Shelburne",
       "categories": [
@@ -150,40 +414,6 @@
       ]
     },
     {
-      "id": "50717835",
-      "title": "Bulls without Josh Giddey vs. Nets due to hamstring",
-      "summary": "Bulls guard Josh Giddey sat out Monday night's game against the Nets because of a sore right hamstring.",
-      "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring",
-      "publishedAt": "2026-12-08T01:17:39+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1019/r1733106_600x600_1-1.jpg",
-      "author": "Jamal Collier",
-      "categories": [
-        "NBA",
-        "Chicago Bulls",
-        "Josh Giddey",
-        "Caleb Wilson",
-        "Norman Powell",
-        "news",
-        "Jamal Collier"
-      ]
-    },
-    {
-      "id": "50717780",
-      "title": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
-      "summary": "The NBA disputes Jontay Porter's claims that it knew about his gambling addiction before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN that Porter \"violated the NBA's most fundamental integrity rule.\"",
-      "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling",
-      "publishedAt": "2026-12-08T01:12:54+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757056_600x600_1-1.jpg",
-      "author": "David Purdum",
-      "categories": [
-        "news",
-        "NBA",
-        "news – sports betting",
-        "Toronto Raptors",
-        "David Purdum"
-      ]
-    },
-    {
       "id": "50716443",
       "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
       "summary": "Knicks owner James Dolan presented President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
@@ -196,23 +426,6 @@
         "New York Knicks",
         "news",
         "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "publishedAt": "2026-12-07T23:35:18+00:00",
-      "image": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "daily",
-        "nba free agency",
-        "news - frontpage",
-        "nba trade deadline",
-        "ESPN Staff Profile"
       ]
     },
     {
@@ -574,113 +787,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Milwaukee Bucks @ Utah Jazz"
-      ]
-    },
-    {
-      "id": "50708144",
-      "title": "Phoenix Suns vs. Houston Rockets: Game Highlights",
-      "summary": "Phoenix Suns vs. Houston Rockets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50708144/game-highlights",
-      "publishedAt": "2026-12-06T23:07:02+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/e9637809-5682-4941-bfc9-793436e9052e/e9637809-5682-4941-bfc9-793436e9052e.jpg",
-      "author": "",
-      "categories": [
-        "Phoenix Suns",
-        "Houston Rockets",
-        "SC4U - Full Highlight",
-        "Amen Thompson",
-        "Marcus Smart",
-        "NBA",
-        "SC4U  - Eligible",
-        "Alperen Sengun",
-        "4 Star Rating",
-        "Dillon Brooks",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Phoenix Suns @ Houston Rockets"
-      ]
-    },
-    {
-      "id": "50701117",
-      "title": "Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups",
-      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today",
-      "publishedAt": "2026-12-06T16:08:47+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756333_576x324_16-9.jpg",
-      "author": "Jim McCormick",
-      "categories": [
-        "Sports Betting",
-        "news – sports betting",
-        "news - nba",
-        "NBA",
-        "news - fantasy",
-        "news - fantasy basketball",
-        "Bones Hyland",
-        "Tristan da Silva",
-        "Jusuf Nurkic",
-        "Kyle Kuzma",
-        "Jim McCormick"
-      ]
-    },
-    {
-      "id": "50700189",
-      "title": "Grizzlies move past Trail Blazers, to face Spurs in NBA Cup semifinals",
-      "summary": "Cam Spencer led a balanced Grizzlies scoring attack with 24 points as Memphis knocked off Portland to advance to the NBA Cup semifinals vs. San Antonio.",
-      "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
-      "publishedAt": "2026-12-06T15:52:18+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756203_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "Memphis Grizzlies",
-        "Portland Trail Blazers",
-        "NBA"
-      ]
-    },
-    {
-      "id": "49577473",
-      "title": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-      "publishedAt": "2026-12-06T07:51:33+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756170_1296x729_16-9.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "event",
-        "Boston Celtics",
-        "Atlanta Hawks",
-        "Dallas Mavericks",
-        "Detroit Pistons",
-        "Memphis Grizzlies",
-        "Philadelphia 76ers",
-        "Portland Trail Blazers",
-        "San Antonio Spurs"
-      ]
-    },
-    {
-      "id": "50700028",
-      "title": "Memphis Grizzlies vs. Portland Trail Blazers: Game Highlights",
-      "summary": "Memphis Grizzlies vs. Portland Trail Blazers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50700028/game-highlights",
-      "publishedAt": "2026-12-06T05:32:56+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/42c60e70-d094-4859-b343-38dc73139668/42c60e70-d094-4859-b343-38dc73139668.jpg",
-      "author": "",
-      "categories": [
-        "Ja Morant",
-        "Portland Trail Blazers",
-        "Zach Edey",
-        "Ty Jerome",
-        "Memphis Grizzlies",
-        "NBA",
-        "Cam Spencer",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "SC4U - Full Highlight",
-        "SC4U  - Eligible",
-        "Memphis Grizzlies @ Portland Trail Blazers"
       ]
     }
   ]
