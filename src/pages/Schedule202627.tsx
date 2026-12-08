@@ -1,6 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowUpRight, CalendarDays, Clock3, MapPin, Radio } from 'lucide-react';
 import { useLanguage } from '../i18n';
+import { PlayerAvatar } from '../components/PlayerAvatar';
+import { useData } from '../state';
+import type { Player } from '../lib/types';
 
 type ScheduleGame = {
   id: number;
@@ -21,6 +24,13 @@ type ScheduleData = {
   note: string;
   games: ScheduleGame[];
 };
+type BoxScorePlayer = {
+  playerId: string; name: string; team: string; minutes: string; points: number;
+  rebounds: number; assists: number; steals: number; blocks: number; turnovers: number;
+  fgm: number; fga: number; fg3m: number; fg3a: number; ftm: number; fta: number; plusMinus: number;
+};
+type GameDetail = { scheduleId: number; gameId: string; status: 'final'; updatedAt: string; awayScore: number; homeScore: number; players: BoxScorePlayer[] };
+type GameDetailsData = { season: string; source: string; updatedAt: string; gamesUpdated: number; games: Record<string, GameDetail> };
 
 const teams: Record<string, { zh: string; en: string }> = {
   ATL: { zh: '老鹰', en: 'Atlanta Hawks' }, BOS: { zh: '凯尔特人', en: 'Boston Celtics' },
@@ -59,10 +69,22 @@ function dateHeading(value: string, english: boolean) {
   }).format(new Date(`${value}T12:00:00+08:00`));
 }
 
+function BoxScoreAvatar({ player, playerId, name }: { player?: Player; playerId: string; name: string }) {
+  const [failed, setFailed] = useState(false);
+  const initials = name.split(/\s+/).map((part) => part[0]).join('').slice(0, 2);
+  if (player) return <PlayerAvatar player={player} size="small" />;
+  return <span className="avatar avatar-small" aria-label={`${name} player headshot`}>
+    <span aria-hidden="true">{initials}</span>
+    {!failed && <img src={`https://cdn.nba.com/headshots/nba/latest/1040x760/${encodeURIComponent(playerId)}.png`} alt={`${name} player headshot`} loading="lazy" onError={() => setFailed(true)} />}
+  </span>;
+}
+
 export function Schedule202627() {
+  const data = useData();
   const { language } = useLanguage();
   const english = language === 'en';
   const [schedule, setSchedule] = useState<ScheduleData | null>(null);
+  const [gameDetails, setGameDetails] = useState<GameDetailsData | null>(null);
   const [failed, setFailed] = useState(false);
   const [team, setTeam] = useState('all');
   const [month, setMonth] = useState('all');
@@ -77,6 +99,21 @@ export function Schedule202627() {
       .then((value) => setSchedule(value))
       .catch((error: unknown) => {
         if (!(error instanceof DOMException && error.name === 'AbortError')) setFailed(true);
+      });
+    return () => controller.abort();
+  }, []);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(`${import.meta.env.BASE_URL}data/game-details-2026-27.json`, { signal: controller.signal })
+      .then((response) => {
+        if (response.status === 404) return null;
+        if (!response.ok) throw new Error(`Game details request failed (${response.status})`);
+        return response.json() as Promise<GameDetailsData>;
+      })
+      .then((value) => { if (value?.season === '2026-27' && value.games) setGameDetails(value); })
+      .catch((error: unknown) => {
+        if (!(error instanceof DOMException && error.name === 'AbortError')) console.warn('Could not load 2026-27 game details.', error);
       });
     return () => controller.abort();
   }, []);
@@ -97,6 +134,7 @@ export function Schedule202627() {
     allTeams: 'All teams', allMonths: 'All months', allGames: 'full season',
     games: 'games', away: 'AWAY', home: 'HOME', neutral: 'NEUTRAL SITE',
     tipoff: 'Beijing tip-off', loading: 'Loading official schedule…', error: 'Schedule could not be loaded. Please try again later.',
+    final: 'FINAL', boxScore: 'View box score', boxScoreTitle: 'Player box score', min: 'MIN', pts: 'PTS', reb: 'REB', ast: 'AST', stl: 'STL', blk: 'BLK', tov: 'TOV', fg: 'FG', three: '3P', ft: 'FT', plusMinus: '+/−',
     pending: '30 Emirates NBA Cup matchups are pending Group Play results and are not included yet.',
     source: 'Official NBA schedule · snapshot', sourceLink: 'View source PDF', today: beijingToday(),
   } : {
@@ -105,6 +143,7 @@ export function Schedule202627() {
     allTeams: '全部球队', allMonths: '全部月份', allGames: '全赛季',
     games: '场比赛', away: '客场', home: '主场', neutral: '中立场',
     tipoff: '北京时间开赛', loading: '正在加载官方赛程…', error: '赛程暂时无法加载，请稍后重试。',
+    final: '完场', boxScore: '查看技术统计', boxScoreTitle: '球员比赛数据', min: '出场', pts: '得分', reb: '篮板', ast: '助攻', stl: '抢断', blk: '盖帽', tov: '失误', fg: '投篮', three: '三分', ft: '罚球', plusMinus: '+/−',
     pending: '另有 30 场 NBA 杯赛对阵需等待小组赛结果后确定，当前未纳入列表。',
     source: 'NBA 官方赛程 · 数据截至', sourceLink: '查看官方 PDF', today: beijingToday(),
   };
@@ -141,12 +180,33 @@ export function Schedule202627() {
         <div className="lab-schedule-games">
           {games.map((game) => <article className="lab-schedule-game" key={game.id}>
             <time dateTime={`${date}T${game.timeBeijing}:00+08:00`}><strong>{game.timeBeijing}</strong><small>{labels.tipoff}</small></time>
-            <div className="lab-schedule-teams">
-              <div><span>{labels.away}</span><strong>{teamName(game.away, english)}</strong></div>
-              <b aria-hidden="true">@</b>
-              <div className={game.venueType === 'home' ? 'is-home' : 'is-neutral'}><span>{game.venueType === 'home' ? labels.home : labels.neutral}</span><strong>{teamName(game.home, english)}</strong></div>
-            </div>
+            {gameDetails?.games[String(game.id)] ? <div className="lab-schedule-final" aria-label={`${labels.final}: ${gameDetails.games[String(game.id)].awayScore} - ${gameDetails.games[String(game.id)].homeScore}`}>
+              <span>{labels.final}</span>
+              <strong>{gameDetails.games[String(game.id)].awayScore}<i>:</i>{gameDetails.games[String(game.id)].homeScore}</strong>
+              <small>{teamName(game.away, english)} · {teamName(game.home, english)}</small>
+            </div> : <div className="lab-schedule-teams">
+                <div><span>{labels.away}</span><strong>{teamName(game.away, english)}</strong></div>
+                <b aria-hidden="true">@</b>
+                <div className={game.venueType === 'home' ? 'is-home' : 'is-neutral'}><span>{game.venueType === 'home' ? labels.home : labels.neutral}</span><strong>{teamName(game.home, english)}</strong></div>
+              </div>}
             <span className={`lab-schedule-venue ${game.venueType}`}><MapPin size={14} />{game.venueType === 'home' ? `${labels.home} · ${teamName(game.home, english)}` : labels.neutral}</span>
+            {gameDetails?.games[String(game.id)] && <details className="lab-schedule-boxscore">
+              <summary>{labels.boxScore} <span aria-hidden="true">＋</span></summary>
+              <div className="lab-schedule-boxscore-content">
+                <h4>{labels.boxScoreTitle}</h4>
+                <div className="lab-schedule-boxscore-scroll"><table>
+                  <thead><tr><th>{english ? 'PLAYER' : '球员'}</th><th>{labels.min}</th><th>{labels.pts}</th><th>{labels.reb}</th><th>{labels.ast}</th><th>{labels.stl}</th><th>{labels.blk}</th><th>{labels.tov}</th><th>{labels.fg}</th><th>{labels.three}</th><th>{labels.ft}</th><th>{labels.plusMinus}</th></tr></thead>
+                  <tbody>{gameDetails.games[String(game.id)].players.map((box) => {
+                    const player = data.players.find((candidate) => candidate.id === box.playerId);
+                    return <tr key={`${box.playerId}-${box.team}`}>
+                      <th scope="row"><span className="lab-schedule-boxscore-player"><BoxScoreAvatar player={player} playerId={box.playerId} name={box.name} /><span>{box.name}<small>{teamName(box.team, english)}</small></span></span></th>
+                      <td>{box.minutes || '—'}</td><td className="is-emphasis">{box.points}</td><td>{box.rebounds}</td><td>{box.assists}</td><td>{box.steals}</td><td>{box.blocks}</td><td>{box.turnovers}</td><td>{box.fgm}-{box.fga}</td><td>{box.fg3m}-{box.fg3a}</td><td>{box.ftm}-{box.fta}</td><td>{box.plusMinus > 0 ? '+' : ''}{box.plusMinus}</td>
+                    </tr>;
+                  })}</tbody>
+                </table></div>
+                <small className="lab-schedule-boxscore-source">{english ? 'Source: NBA Stats · Updated' : '数据来源：NBA Stats · 更新于'} {new Intl.DateTimeFormat(english ? 'en-US' : 'zh-CN', { timeZone: 'Asia/Shanghai', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(gameDetails.games[String(game.id)].updatedAt))}</small>
+              </div>
+            </details>}
           </article>)}
         </div>
       </section>)}
@@ -155,5 +215,6 @@ export function Schedule202627() {
       <span>{labels.source} {schedule.sourceAsOf}</span>
       <a href={schedule.sourceUrl} target="_blank" rel="noreferrer">{labels.sourceLink} <ArrowUpRight size={14} /></a>
     </footer>}
+    {gameDetails && <p className="lab-schedule-results-source">{english ? 'Completed game scores and box scores' : '完场比分及球员技术统计'} · {gameDetails.source} · {english ? 'updated' : '更新于'} {new Intl.DateTimeFormat(english ? 'en-US' : 'zh-CN', { timeZone: 'Asia/Shanghai', dateStyle: 'medium' }).format(new Date(gameDetails.updatedAt))}</p>}
   </section>;
 }
