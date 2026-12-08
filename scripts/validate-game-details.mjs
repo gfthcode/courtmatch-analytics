@@ -7,7 +7,7 @@ const assert = (condition, message) => { if (!condition) throw new Error(message
 const schedule = await read('nba-schedule-2026-27.json');
 const payload = await read('game-details-2026-27.json');
 assert(payload.season === '2026-27', 'game details season must be 2026-27');
-assert(payload.source === 'NBA Stats API LeagueGameLog', 'unexpected score source');
+assert(['NBA Stats API LeagueGameLog', 'NBA Stats API and PBPStats game logs'].includes(payload.source), 'unexpected score source');
 assert(Number.isFinite(Date.parse(payload.updatedAt)), 'game details update timestamp is invalid');
 assert(payload.games && typeof payload.games === 'object' && !Array.isArray(payload.games), 'games must be keyed by schedule ID');
 const scheduled = new Map(schedule.games.map((game) => [String(game.id), game]));
@@ -17,6 +17,7 @@ for (const [scheduleId, game] of Object.entries(payload.games)) {
   assert(official, `score references unknown schedule game ${scheduleId}`);
   assert(game.scheduleId === official.id, `schedule ID mismatch ${scheduleId}`);
   assert(game.status === 'final', `game ${scheduleId} is not final`);
+  assert(!game.source || ['NBA Stats API LeagueGameLog', 'PBPStats get-game-stats API'].includes(game.source), `unexpected game source for ${scheduleId}`);
   assert(typeof game.gameId === 'string' && game.gameId, `game ${scheduleId} has no NBA game ID`);
   assert(!gameIds.has(game.gameId), `duplicate NBA game ID ${game.gameId}`);
   gameIds.add(game.gameId);
@@ -33,6 +34,7 @@ for (const [scheduleId, game] of Object.entries(payload.games)) {
     for (const stat of ['points', 'rebounds', 'assists', 'steals', 'blocks', 'turnovers', 'fgm', 'fga', 'fg3m', 'fg3a', 'ftm', 'fta']) {
       assert(Number.isFinite(player[stat]) && player[stat] >= 0, `invalid ${stat} for ${player.name}`);
     }
+    assert(player.plusMinus == null || Number.isFinite(player.plusMinus), `invalid plus/minus for ${player.name}`);
     assert(player.fgm <= player.fga && player.fg3m <= player.fg3a && player.ftm <= player.fta, `impossible shooting line for ${player.name}`);
   }
   assert(Number.isFinite(Date.parse(game.updatedAt)), `game ${scheduleId} update timestamp is invalid`);
