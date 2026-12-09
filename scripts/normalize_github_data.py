@@ -27,6 +27,23 @@ PLAYER_DIRECTORY = os.environ.get("COURTMATCH_PLAYER_DIRECTORY", "")
 SEASON = os.environ.get("COURTMATCH_SEASON", "2025-26")
 
 
+def latest_source_timestamp(rows: list[dict], label: str) -> str:
+    updates: list[tuple[datetime, str]] = []
+    for row in rows:
+        value = row.get("updatedAt")
+        if not isinstance(value, str):
+            continue
+        try:
+            parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if parsed.tzinfo is not None:
+            updates.append((parsed.astimezone(timezone.utc), value))
+    if not updates:
+        raise ValueError(f"{label} source timestamps are required; refusing publication")
+    return max(updates, key=lambda item: item[0])[1]
+
+
 def download(source: str, destination: Path) -> Path:
     if source.startswith(("http://", "https://")):
         try:
@@ -192,8 +209,8 @@ def main() -> None:
         identity_report = json.loads(identity_report_path.read_text(encoding="utf8")) if identity_report_path.exists() else {}
         previous_manifest_path = PREVIOUS_PUBLISHED / "manifest.json"
         previous_manifest = json.loads(previous_manifest_path.read_text(encoding="utf8")) if previous_manifest_path.exists() else {}
-        stats_updated = max((row["updatedAt"] for row in player_stats), default=now)
-        daily_updated = max((row["updatedAt"] for row in daily), default=now)
+        stats_updated = latest_source_timestamp(player_stats, "Player statistics")
+        daily_updated = latest_source_timestamp(daily, "Daily player logs")
         directory_mode = "verified-cache" if identity_report.get("cachedDirectoryUsed") else "live"
         directory_updated = identity_report.get("cachedDirectoryGeneratedAt") if directory_mode == "verified-cache" else identity_report.get("generatedAt")
         directory_note = " · player identity directory: last verified NBA Stats cache" if directory_mode == "verified-cache" else " · player identity directory: NBA Stats API"

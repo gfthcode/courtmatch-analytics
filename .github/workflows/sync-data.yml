@@ -1,41 +1,26 @@
 name: Sync validated NBA data
-
-'on':
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/build_player_directory.py'
-      - 'scripts/build_id_maps.py'
-      - 'scripts/nba_api_retry.py'
-      - 'scripts/normalize_github_data.py'
-      - 'scripts/normalize-player-positions.py'
-      - 'scripts/import_nba_api_data.py'
-      - 'scripts/import_team_playtypes.py'
-      - 'scripts/import_team_stats.py'
-      - 'scripts/import_player_playtypes.py'
-      - 'scripts/import_pbpstats_season.py'
-      - 'scripts/import_current_season_games.py'
-      - 'scripts/validate-game-details.mjs'
-      - 'scripts/finalize_data_quality.py'
-      - 'scripts/sync_data.py'
-      - 'scripts/validate-data.mjs'
-      - '.github/workflows/sync-data.yml'
-  schedule:
-    # Reference project refreshes once daily; run after its scheduled source collection.
-    - cron: '15 19 * * *'
+on:
   workflow_dispatch:
+    inputs:
+      publish_live:
+        description: 'Explicitly authorize an attempted Live NBA data publication'
+        required: true
+        default: false
+        type: boolean
 
 permissions:
   contents: write
 
 concurrency:
-  group: courtmatch-nba-data-sync
+  group: courtmatch-nba-live-publish
   cancel-in-progress: false
 
 jobs:
-  sync:
+  publish-live-candidate:
+    name: Validate and publish an explicit Live candidate
+    if: github.ref == 'refs/heads/main' && inputs.publish_live == true
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,67 +30,74 @@ jobs:
         with:
           node-version: '22'
       - run: pip install certifi pandas openpyxl nba_api
-      - name: Test data quality reporting
-        run: python -m unittest scripts/test_finalize_data_quality.py
-      - name: Refresh and validate NBA data
+      - name: Run data governance regression tests
+        run: |
+          python -m unittest discover -s scripts -p 'test_*.py'
+          node --test scripts/*.test.mjs
+      - name: Validate current ID maps before fetch
+        run: python scripts/build_id_maps.py
+      - name: Build isolated candidate catalogue
         run: python scripts/sync_data.py 2>&1 | tee "$RUNNER_TEMP/courtmatch-sync.log"
         env:
           COURTMATCH_PUBLISHED_DATA_DIR: data
-      - name: Refresh current season totals from PBPStats
-        run: python scripts/import_pbpstats_season.py
+      - name: Import 2026-27 regular-season player and team totals
+        run: python scripts/import_pbpstats_season.py 2>&1 | tee "$RUNNER_TEMP/courtmatch-season.log"
         env:
           COURTMATCH_PUBLISHED_DATA_DIR: data
-      - name: Refresh completed 2026-27 game scores and box scores
-        run: python scripts/import_current_season_games.py
+      - name: Import completed 2026-27 scores and player box scores
+        run: python scripts/import_current_season_games.py 2>&1 | tee "$RUNNER_TEMP/courtmatch-games.log"
         env:
           COURTMATCH_PUBLISHED_DATA_DIR: data
-      - run: node scripts/validate-data.mjs data
-      - name: Validate completed game scores and player box scores
+      - name: Recompute all manifest counts and source freshness
+        run: python scripts/finalize_data_quality.py 2>&1 | tee "$RUNNER_TEMP/courtmatch-quality.log"
+        env:
+          COURTMATCH_PUBLISHED_DATA_DIR: data
+      - name: Validate every dataset, mapping, and business rule
+        run: node scripts/validate-data.mjs data 2>&1 | tee "$RUNNER_TEMP/courtmatch-validation.log"
+      - name: Validate completed game details
         run: node scripts/validate-game-details.mjs data
-      - name: Publish refresh and quality summary
+      - name: Require a complete Live candidate before any commit
+        run: node scripts/assert-live-candidate.mjs data
+      - name: Publish only the exact validated data files
+        run: |
+          if ! git diff --quiet -- data; then
+            git add data
+            mapfile -d '' staged_paths < <(git diff --cached --name-only -z)
+            node scripts/check-release-scope.mjs --allow "${staged_paths[@]}"
+            git commit -m 'data: publish validated Live NBA catalogue'
+            git push origin HEAD:main
+          else
+            echo 'Candidate passed all gates; published data is already identical.'
+          fi
+      - name: Report successful release gate
         if: success()
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
           from pathlib import Path
-          manifest = json.loads(Path('data/manifest.json').read_text())
-          api = json.loads(Path('data/reports/nba-api-data-report.json').read_text())
-          directory = json.loads(Path('data/reports/player-directory-report.json').read_text())
-          game_details_path = Path('data/game-details-2026-27.json')
-          game_details = json.loads(game_details_path.read_text()) if game_details_path.exists() else None
-          print('## NBA 数据刷新与质量检查')
+          manifest=json.loads(Path('data/manifest.json').read_text(encoding='utf8'))
+          print('## Live data candidate passed')
           print()
-          print(f"- 数据状态：**{manifest['status']}**；刷新模式：**{manifest.get('refreshMode', api.get('refreshMode', 'unknown'))}**")
-          print(f"- 最近成功发布：{manifest['lastUpdated']}；NBA Stats 记录日期：{api.get('lastGameDate', '未知')}")
-          print(f"- 球员/对位：{manifest['playerCount']} / {manifest['matchupRecordCount']:,}；位置映射：{manifest.get('positionMappingRate', 0):.1f}%")
-          print(f"- 新赛季统计：{manifest.get('playerStatsSeason', '未发布')} · {manifest.get('playerStatsSource', '未指定')} · {manifest.get('playerStatsRecordCount', 0)} 位球员 · {manifest.get('playerStatsSeasonSourceUpdatedAt', manifest.get('playerStatsSourceUpdatedAt', '未知'))}")
-          print(f"- 球员目录：{'实时来源' if directory.get('officialDirectoryAvailable') else '已验证缓存'}；未映射位置：{directory.get('positionUnknownCount', '未知')}")
-          if game_details:
-              player_lines = sum(len(game.get('players', [])) for game in game_details['games'].values())
-              print(f"- 2026-27 完场比赛：{game_details['gamesUpdated']} 场；球员技术统计：{player_lines:,} 行；更新时间：{game_details['updatedAt']}")
-          reasons = manifest.get('staleReasons', [])
-          print(f"- 质量提示：{'；'.join(reasons) if reasons else '无'}")
-          print()
-          print('校验失败会阻止候选数据发布，并保留上一份有效数据。')
+          print(f"- Version: {manifest['version']}")
+          print(f"- Status / refresh mode: **{manifest['status']} / {manifest['refreshMode']}**")
+          for label in ('playerCount','teamCount','matchupRecordCount','playerStatsFileRecordCount','dailyRecordCount','playtypeRecordCount','teamPlaytypeRecordCount','teamStatsRecordCount'):
+              print(f"- {label}: {manifest[label]}")
+          print(f"- Current-season player rows: {manifest['playerStatsRecordCount']}")
+          print(f"- Position mapping: {manifest['positionMappingRate']}%")
+          print(f"- Stale reasons: {'; '.join(manifest['staleReasons']) or 'none'}")
+          print('- Candidate data was committed only after all checks passed.')
           PY
-      - run: |
-          git diff --quiet -- data || (
-            git config user.name 'courtmatch-bot'
-            git config user.email 'courtmatch-bot@users.noreply.github.com'
-            git add data
-            git commit -m 'data: sync verified NBA catalogue'
-            git push
-          )
-      - name: Explain fail-closed sync status
+      - name: Explain failure and keep last public data
         if: failure()
         run: |
-          {
-            echo '## NBA data sync did not publish'
-            echo
-            echo 'The candidate dataset did not pass the complete refresh and validation pipeline. The existing published NBA dataset was left in place; no partial data commit was made.'
-            echo
-            echo 'Last sync output (diagnostic tail):'
-            echo '```text'
-            tail -n 60 "$RUNNER_TEMP/courtmatch-sync.log" || true
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          echo "## Candidate data was not published" >> "$GITHUB_STEP_SUMMARY"
+          echo >> "$GITHUB_STEP_SUMMARY"
+          echo "The candidate failed before the publication commit. The previously published data remains in the repository." >> "$GITHUB_STEP_SUMMARY"
+          for log in "$RUNNER_TEMP"/courtmatch-*.log; do
+            if [ -f "$log" ]; then
+              echo >> "$GITHUB_STEP_SUMMARY"
+              echo "### Tail of $(basename "$log")" >> "$GITHUB_STEP_SUMMARY"
+              echo "--- diagnostic tail ---" >> "$GITHUB_STEP_SUMMARY"
+              tail -n 80 "$log" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done

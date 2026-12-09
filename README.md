@@ -18,13 +18,20 @@ label, and only after the validation gates below pass.
 ## Data release policy
 
 - `data/manifest.json` is the only browser-visible catalogue entry point.
-- A Live release requires verified NBA player IDs, complete joined player/team/matchup
-  files, matching manifest counts, and at least 500 joined matchup records.
-- `node scripts/validate-data.mjs data` fails closed before a Live release can be committed.
-- Scheduled Actions only validate the public state. A maintainer must explicitly
-  select **publish_live** in the manual workflow before an upstream fetch is attempted.
+- A Live release requires numeric official NBA IDs, complete player/team/matchup joins,
+  exact counts for every referenced file, complete position mapping, and source
+  timestamps no older than 30 days (active game logs use a stricter 7-day limit).
+- `node scripts/validate-data.mjs data` checks structure, references, business rules,
+  counts, uniqueness, freshness metadata, and manifest state before publication.
+- Push, pull-request, and scheduled Actions only validate. Live promotion requires
+  dispatching `Sync validated NBA data` on `main` with **publish_live=true**.
 - Failed source fetches or incomplete ID mappings preserve the existing public
   catalogue and cannot silently turn stale or demo data into Live data.
+
+## Reusable trusted publishing skill
+
+The [Trusted Data Publishing skill](skills/trusted-data-publishing/SKILL.md) packages
+this fail-closed workflow for this repository and other static data products.
 
 ## Reference ingestion project
 
@@ -37,6 +44,8 @@ gates pass.
 
 ```bash
 python3 scripts/build_id_maps.py
+python3 -m unittest discover -s scripts -p 'test_*.py'
+node --test scripts/*.test.mjs
 node scripts/validate-data.mjs data
 python3 scripts/validate_pages.py
 ```

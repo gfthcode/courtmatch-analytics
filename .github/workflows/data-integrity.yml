@@ -1,51 +1,41 @@
-name: Verify CourtMatch data and Pages shell
-
+name: Verify CourtMatch published data
 on:
   push:
     branches: [main]
     paths:
       - 'data/**'
       - 'scripts/**'
-      - 'scripts/validate-player-positions.py'
       - 'index.html'
-      - 'matchups/**'
-      - 'comparison/**'
-      - 'rankings/**'
-      - 'playtypes/**'
-      - 'methodology/**'
-      - 'sources/**'
-      - 'settings/**'
+      - '404.html'
+      - '.nojekyll'
+      - 'sitemap.xml'
+      - 'robots.txt'
       - '.github/workflows/**'
   pull_request:
     paths:
       - 'data/**'
       - 'scripts/**'
       - 'index.html'
-      - 'matchups/**'
-      - 'comparison/**'
-      - 'rankings/**'
-      - 'playtypes/**'
-      - 'methodology/**'
-      - 'sources/**'
-      - 'settings/**'
+      - '404.html'
+      - '.nojekyll'
+      - 'sitemap.xml'
+      - 'robots.txt'
       - '.github/workflows/**'
   schedule:
     - cron: '17 8 * * *'
-  workflow_dispatch:
-    inputs:
-      publish_live:
-        description: 'Attempt a fail-closed Live NBA data refresh (never enabled by schedule)'
-        required: true
-        default: false
-        type: boolean
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: courtmatch-data-integrity-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validate-published-state:
-    name: Validate demo catalogue and Pages shell
+    name: Validate published data and Pages shell
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -54,35 +44,41 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: python scripts/build_id_maps.py
-      - run: python scripts/validate-player-positions.py
-      - run: python -m unittest discover -s scripts -p 'test_*.py'
-      - run: node --test scripts/validate-data.test.mjs
-      - run: node scripts/validate-data.mjs data
-      - run: python scripts/validate_pages.py
-
-  refresh-live-data:
-    name: Refresh verified Live NBA data
-    if: github.event_name == 'workflow_dispatch' && inputs.publish_live
-    needs: validate-published-state
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: pip install pandas openpyxl nba_api
-      - run: python scripts/sync_data.py
-      - run: node scripts/validate-data.mjs data
-      - name: Commit only a fully validated Live catalogue
+      - name: Run fail-closed regression and published-state checks
         run: |
-          git diff --quiet -- data || (
-            git config user.name 'courtmatch-bot'
-            git config user.email 'courtmatch-bot@users.noreply.github.com'
-            git add data
-            git commit -m 'data: sync verified NBA catalogue'
-            git push
-          )
+          set -o pipefail
+          {
+            python scripts/build_id_maps.py
+            python -m unittest discover -s scripts -p 'test_*.py'
+            node --test scripts/*.test.mjs
+            node scripts/validate-data.mjs data
+            node scripts/validate-game-details.mjs data
+            python scripts/validate_pages.py
+          } 2>&1 | tee "$RUNNER_TEMP/courtmatch-integrity.log"
+      - name: Publish scheduled validation summary
+        if: success()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          manifest=json.loads(Path('data/manifest.json').read_text(encoding='utf8'))
+          print('## CourtMatch data integrity')
+          print()
+          print(f"- Public state: **{manifest['status']}**; refresh mode: **{manifest.get('refreshMode','unknown')}**")
+          for label in ('playerCount','teamCount','matchupRecordCount','playerStatsFileRecordCount','dailyRecordCount','playtypeRecordCount','teamPlaytypeRecordCount','teamStatsRecordCount'):
+              print(f"- {label}: {manifest.get(label,'MISSING')}")
+          print(f"- Position mapping: {manifest.get('positionMappingRate','MISSING')}%")
+          print(f"- Data quality checked: {manifest.get('dataQualityCheckedAt','MISSING')}")
+          print(f"- Stale reasons: {'; '.join(manifest.get('staleReasons', [])) or 'none'}")
+          print()
+          print('This workflow only validates published state; it never refreshes or upgrades Live.')
+          PY
+      - name: Explain validation failure and retain published snapshot
+        if: failure()
+        run: |
+          echo "## Data integrity validation failed" >> "$GITHUB_STEP_SUMMARY"
+          echo >> "$GITHUB_STEP_SUMMARY"
+          echo "The published catalogue was not modified. Investigate the failed check before preparing a manual candidate release." >> "$GITHUB_STEP_SUMMARY"
+          echo >> "$GITHUB_STEP_SUMMARY"
+          echo "### Diagnostic log tail" >> "$GITHUB_STEP_SUMMARY"
+          tail -n 80 "$RUNNER_TEMP/courtmatch-integrity.log" >> "$GITHUB_STEP_SUMMARY"

@@ -70,3 +70,79 @@ test('rejects a published catalogue with a player ID mapped to a different NBA p
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /player ID map missing canonical NBA ID 1641708/);
 });
+
+test('rejects a manifest count that differs from the referenced JSON array', async () => {
+  const result = await validateFixture((directory) => writeManifest(directory, { playerCount: 499 }));
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /player count mismatch/);
+});
+
+test('rejects stale reasons that contradict a non-stale status', async () => {
+  const result = await validateFixture((directory) => writeManifest(directory, { staleReasons: [] }));
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /no freshness warnings must be live/);
+});
+
+test('rejects path traversal in manifest-controlled dataset filenames', async () => {
+  const result = await validateFixture((directory) => writeManifest(directory, { players: '../players.json' }));
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /unsafe JSON filename/);
+});
+
+test('rejects source-age metadata that does not match its timestamp', async () => {
+  const result = await validateFixture(async (directory) => {
+    const manifest = JSON.parse(await readFile(join(directory, 'manifest.json'), 'utf8'));
+    manifest.sourceAgeDays['球员打法快照'] = 0;
+    await writeFile(join(directory, 'manifest.json'), `${JSON.stringify(manifest)}\n`);
+  });
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /source age does not match/);
+});
+
+test('rejects a dataset reference with no source timestamp', async () => {
+  const result = await validateFixture(async (directory) => {
+    const manifest = JSON.parse(await readFile(join(directory, 'manifest.json'), 'utf8'));
+    delete manifest.matchupSourceUpdatedAt;
+    await writeFile(join(directory, 'manifest.json'), `${JSON.stringify(manifest)}\n`);
+  });
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /manifest missing matchupSourceUpdatedAt/);
+});
+
+test('rejects duplicate play-type composite keys even when the manifest count is updated', async () => {
+  const result = await validateFixture(async (directory) => {
+    const manifest = JSON.parse(await readFile(join(directory, 'manifest.json'), 'utf8'));
+    const path = join(directory, manifest.playtypes);
+    const rows = JSON.parse(await readFile(path, 'utf8'));
+    rows.push({ ...rows[0] });
+    await writeFile(path, `${JSON.stringify(rows)}\n`);
+    manifest.playtypeRecordCount = rows.length;
+    await writeFile(join(directory, 'manifest.json'), `${JSON.stringify(manifest)}\n`);
+  });
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /duplicate player play type/);
+});
+
+test('rejects shooting makes greater than attempts', async () => {
+  const result = await validateFixture(async (directory) => {
+    const manifest = JSON.parse(await readFile(join(directory, 'manifest.json'), 'utf8'));
+    const path = join(directory, manifest.daily);
+    const rows = JSON.parse(await readFile(path, 'utf8'));
+    rows[0].fieldGoalsMade = rows[0].fieldGoalsAttempted + 1;
+    await writeFile(path, `${JSON.stringify(rows)}\n`);
+  });
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /impossible shooting totals/);
+});
+
+test('rejects true-shooting percentage outside the plausible bound', async () => {
+  const result = await validateFixture(async (directory) => {
+    const manifest = JSON.parse(await readFile(join(directory, 'manifest.json'), 'utf8'));
+    const path = join(directory, manifest.playerStats);
+    const rows = JSON.parse(await readFile(path, 'utf8'));
+    rows[0].trueShootingPercentage = 2;
+    await writeFile(path, `${JSON.stringify(rows)}\n`);
+  });
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /outside the mathematically possible range/);
+});

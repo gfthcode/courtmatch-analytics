@@ -25,33 +25,40 @@ def build_team_id_map(teams:list[dict])->dict[str,str]:
         raise ValueError('Every team must have a unique abbreviation')
     return {team_id:team_id for team_id in ids}
 
+def validate_id_map(value: dict, expected_ids: set[str], label: str) -> None:
+    if not isinstance(value, dict) or not value:
+        raise ValueError(f"{label} ID map must be a non-empty object")
+    invalid = {
+        source: target for source, target in value.items()
+        if not str(source).isdigit() or not str(target).isdigit() or str(target) not in expected_ids
+    }
+    if invalid:
+        raise ValueError(f"{label} ID map contains non-numeric or unverified official IDs: {list(invalid.items())[:5]}")
+    missing = expected_ids - set(map(str, value.values()))
+    if missing:
+        raise ValueError(f"{label} ID map is incomplete; missing {len(missing)} verified entities")
+    missing_identity = {official_id for official_id in expected_ids if value.get(official_id) != official_id}
+    if missing_identity:
+        raise ValueError(f"{label} ID map missing canonical identity mappings: {list(missing_identity)[:5]}")
+
+
 def main():
     MAPPINGS.mkdir(parents=True,exist_ok=True)
     teams=load_rows('teams.json')
     players=load_rows('players.json')
     expected_player_ids={str(player.get('id','')).strip() for player in players}
-    if '' in expected_player_ids or len(expected_player_ids)!=len(players):
-        raise ValueError('Player catalogue contains empty or duplicate NBA IDs')
+    if '' in expected_player_ids or len(expected_player_ids)!=len(players) or any(not value.isdigit() for value in expected_player_ids):
+        raise ValueError('Player catalogue must contain unique numeric official NBA IDs')
     expected_team_map=build_team_id_map(teams)
     for name in ('player-id-map.json','team-id-map.json'):
         path=MAPPINGS/name
-        if not path.exists(): path.write_text('{}\n',encoding='utf8')
+        if not path.is_file(): raise ValueError(f'Required official ID map is missing: {path}')
         value=json.loads(path.read_text(encoding='utf8'))
-        if not isinstance(value,dict) or any(not str(key).strip() or not str(target).strip() for key,target in value.items()): raise ValueError(f'Invalid ID map: {path}')
+        if not isinstance(value,dict): raise ValueError(f'Invalid ID map: {path}')
         if name=='player-id-map.json':
-            invalid={source:target for source,target in value.items() if str(target) not in expected_player_ids}
-            if invalid: raise ValueError(f'Player ID map points outside the verified player catalogue: {list(invalid.items())[:5]}')
-            missing=expected_player_ids-set(map(str,value.values()))
-            if missing: raise ValueError(f'Player ID map is incomplete; missing {len(missing)} verified players')
+            validate_id_map(value, expected_player_ids, 'Player')
         else:
-            invalid={source:target for source,target in value.items() if str(target) not in set(expected_team_map.values())}
-            if invalid: raise ValueError(f'Team ID map points outside the verified team catalogue: {list(invalid.items())[:5]}')
-            # Current source IDs are already official NBA Stats IDs. Preserve any
-            # explicit aliases while filling identity entries for canonical IDs.
-            for source,target in expected_team_map.items(): value.setdefault(source,target)
-            missing=set(expected_team_map.values())-set(map(str,value.values()))
-            if missing: raise ValueError(f'Team ID map is incomplete; missing {len(missing)} NBA teams')
-            path.write_text(json.dumps(value,indent=2)+'\n',encoding='utf8')
+            validate_id_map(value, set(expected_team_map.values()), 'Team')
     print('ID maps validated; empty maps are not sufficient to publish Live Data.')
 
 if __name__=='__main__': main()

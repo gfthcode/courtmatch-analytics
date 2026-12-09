@@ -1,0 +1,33 @@
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class DataWorkflowPolicyTests(unittest.TestCase):
+    def test_scheduled_integrity_workflow_is_read_only_validation(self):
+        workflow = (ROOT / ".github/workflows/data-integrity.yml").read_text()
+        self.assertIn("pull_request:", workflow)
+        self.assertIn("schedule:", workflow)
+        self.assertNotIn("workflow_dispatch:", workflow)
+        self.assertIn("contents: read", workflow)
+        self.assertNotIn("contents: write", workflow)
+        self.assertIn("validate-data.mjs", workflow)
+        self.assertIn("courtmatch-integrity.log", workflow)
+        self.assertIn("tail -n 80", workflow)
+
+    def test_live_publishing_requires_manual_boolean_and_final_gates(self):
+        workflow = (ROOT / ".github/workflows/sync-data.yml").read_text()
+        self.assertIn("workflow_dispatch:", workflow)
+        self.assertIn("publish_live:", workflow)
+        self.assertIn("default: false", workflow)
+        self.assertIn("inputs.publish_live == true", workflow)
+        self.assertIn("github.ref == 'refs/heads/main'", workflow)
+        self.assertIn("assert-live-candidate.mjs", workflow)
+        self.assertIn("check-release-scope.mjs --allow", workflow)
+        self.assertNotIn("schedule:", workflow)
+        self.assertIn("previously published data remains", workflow)
+
+
+if __name__ == "__main__":
+    unittest.main()
