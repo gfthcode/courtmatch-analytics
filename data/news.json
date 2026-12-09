@@ -1,8 +1,306 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-08T18:24:32.182092+00:00",
+  "updatedAt": "2026-12-09T05:44:15.408260+00:00",
   "articles": [
+    {
+      "id": "50717440",
+      "title": "Top moments, highlights as Spurs, Celtics advance to NBA Cup final in Indianapolis",
+      "summary": "The San Antonio Spurs and Boston Celtics advanced after winning their respective NBA Cup semifinals on Tuesday.",
+      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights",
+      "publishedAt": "2026-12-09T05:40:41+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757575_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "Atlanta Hawks",
+        "Boston Celtics",
+        "San Antonio Spurs",
+        "Memphis Grizzlies",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50727809",
+      "title": "Celtics beat Hawks to reach NBA Cup final for first time",
+      "summary": "Jayson Tatum scored 33 points, making a season-high seven 3-pointers, and the Boston Celtics beat the Atlanta Hawks 111-97 on Tuesday night to advance to the NBA Cup final.",
+      "url": "https://www.espn.com/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final",
+      "publishedAt": "2026-12-09T05:34:21+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757576_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "news",
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Jayson Tatum"
+      ]
+    },
+    {
+      "id": "49577473",
+      "title": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-semifinal-highlights-updates",
+      "publishedAt": "2026-12-09T05:31:56+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757597_608x342_16-9.jpg",
+      "author": "ESPN",
+      "categories": [
+        "NBA",
+        "event",
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Dallas Mavericks",
+        "Detroit Pistons",
+        "Memphis Grizzlies",
+        "Philadelphia 76ers",
+        "Portland Trail Blazers",
+        "San Antonio Spurs"
+      ]
+    },
+    {
+      "id": "50728948",
+      "title": "Wemby, Spurs take down Grizzlies to advance to NBA Cup finals",
+      "summary": "Wemby, Spurs take down Grizzlies to advance to NBA Cup finals",
+      "url": "https://www.espn.com/video/clip/_/id/50728948/wemby-spurs-take-grizzlies-advance-nba-cup-finals",
+      "publishedAt": "2026-12-09T05:29:31+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1209/9c29755d-e23b-4306-9913-7f8954fef8e2/9c29755d-e23b-4306-9913-7f8954fef8e2.jpg",
+      "author": "",
+      "categories": [
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "Scotty Pippen Jr",
+        "Memphis Grizzlies",
+        "NBA",
+        "Stephon Castle",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "SC4U - Full Highlight",
+        "SC4U  - Eligible",
+        "San Antonio Spurs @ Memphis Grizzlies"
+      ]
+    },
+    {
+      "id": "50728431",
+      "title": "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury",
+      "summary": "Spurs guard Dylan Harper injured his right ankle in the first quarter of Tuesday night's NBA Cup semifinal against the Grizzlies and was ruled out. Keldon Johnson also suffered a right hamstring injury in the fourth quarter.",
+      "url": "https://www.espn.com/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury",
+      "publishedAt": "2026-12-09T05:26:57+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757584_600x400_3-2.jpg",
+      "author": "Michael C. Wright",
+      "categories": [
+        "news",
+        "Dylan Harper",
+        "NBA",
+        "San Antonio Spurs",
+        "Keldon Johnson",
+        "Michael C. Wright"
+      ]
+    },
+    {
+      "id": "50727843",
+      "title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+      "summary": "Kawhi Leonard (knee) says it's frustrating not to be able to help Toronto win, but he's crediting his teammates for playing well without him.",
+      "url": "https://www.espn.com/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating",
+      "publishedAt": "2026-12-09T03:38:57+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757574_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Toronto Raptors",
+        "Kawhi Leonard",
+        "news"
+      ]
+    },
+    {
+      "id": "50723633",
+      "title": "Grizzlies without Ty Jerome, Jerami Grant in NBA Cup semifinal vs. Spurs",
+      "summary": "Memphis Grizzlies guard Ty Jerome and forward Jerami Grant will miss Tuesday's NBA Cup semifinal against the San Antonio Spurs, the team announced.",
+      "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs",
+      "publishedAt": "2026-12-09T02:57:31+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1104/r1741065_600x400_3-2.jpg",
+      "author": "Anthony Gharib",
+      "categories": [
+        "news",
+        "NBA",
+        "Memphis Grizzlies",
+        "Ty Jerome",
+        "Tobias Harris",
+        "Luke Kornet",
+        "Anthony Gharib"
+      ]
+    },
+    {
+      "id": "50727608",
+      "title": "Boston Celtics vs. Atlanta Hawks: Game Highlights",
+      "summary": "Boston Celtics vs. Atlanta Hawks: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50727608/game-highlights",
+      "publishedAt": "2026-12-09T02:48:13+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/67b82589bda246cdaa112071147cba8f1307/67b82589bda246cdaa112071147cba8f1307.jpg",
+      "author": "",
+      "categories": [
+        "Nickeil Alexander-Walker",
+        "Jayson Tatum",
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "Payton Pritchard",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Boston Celtics @ Atlanta Hawks"
+      ]
+    },
+    {
+      "id": "50721156",
+      "title": "Sources: Nancy Walton Laurie group favorite to win bid for NBA's Las Vegas team",
+      "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
+      "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
+      "publishedAt": "2026-12-08T21:48:34+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757083_600x400_3-2.jpg",
+      "author": "Shams Charania",
+      "categories": [
+        "NBA",
+        "news",
+        "Shams Charania"
+      ]
+    },
+    {
+      "id": "50724837",
+      "title": "What is the current state of potential NBA franchises in Las Vegas and Seattle?",
+      "summary": "What is the current state of potential NBA franchises in Las Vegas and Seattle?",
+      "url": "https://www.espn.com/video/clip/_/id/50724837/what-current-state-potential-nba-franchises-las-vegas-seattle",
+      "publishedAt": "2026-12-08T21:45:23+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_162006500_3782448992/ss_20261208_162006500_3782448992.jpg",
+      "author": "",
+      "categories": [
+        "2 Star Rating",
+        "NBA",
+        "Shams Charania",
+        "Malika Andrews",
+        "NBA Today"
+      ]
+    },
+    {
+      "id": "50723732",
+      "title": "Continuance in Jeanie Buss lawsuit against siblings in Lakers sale",
+      "summary": "On Tuesday morning, Judge Lynn Healey Scaduto of the Superior Court of Los Angeles County ordered a continuance of hearing for Jeanie Buss' lawsuit against her siblings for voting to sell the Buss family trust's interest in the team without her consent.",
+      "url": "https://www.espn.com/nba/story/_/id/50723732/buss-siblings-agree-sell-lakers-stake-amid-suit",
+      "publishedAt": "2026-12-08T21:36:19+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1016/r1731443_600x400_3-2.jpg",
+      "author": "Dave McMenamin",
+      "categories": [
+        "Los Angeles Lakers",
+        "NBA",
+        "news",
+        "Dave McMenamin"
+      ]
+    },
+    {
+      "id": "50724665",
+      "title": "Scottie Barnes on tying the Raptors ' single-game scoring record",
+      "summary": "Scottie Barnes on tying the Raptors ' single-game scoring record",
+      "url": "https://www.espn.com/video/clip/_/id/50724665/scottie-barnes-tying-raptors-single-game-scoring-record",
+      "publishedAt": "2026-12-08T21:35:17+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_154830393_3782425956/ss_20261208_154830393_3782425956.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Scottie Barnes",
+        "Toronto Raptors",
+        "Verts - Exclude Content",
+        "Malika Andrews",
+        "NBA Today"
+      ]
+    },
+    {
+      "id": "50724853",
+      "title": "What will Jeanie Buss' role be after the Lakers sale?",
+      "summary": "What will Jeanie Buss' role be after the Lakers sale?",
+      "url": "https://www.espn.com/video/clip/_/id/50724853/what-jeanie-buss-role-lakers-sale",
+      "publishedAt": "2026-12-08T21:32:16+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_162428273_3782451/ss_20261208_162428273_3782451.jpg",
+      "author": "",
+      "categories": [
+        "Los Angeles Lakers",
+        "Ramona Shelburne",
+        "2 Star Rating",
+        "NBA",
+        "NBA Today"
+      ]
+    },
+    {
+      "id": "50724546",
+      "title": "Shams expects Wizards will trade Anthony Davis before deadline",
+      "summary": "Shams expects Wizards will trade Anthony Davis before deadline",
+      "url": "https://www.espn.com/video/clip/_/id/50724546/shams-expects-wizards-trade-anthony-davis-deadline",
+      "publishedAt": "2026-12-08T21:26:20+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_153823704_3782410/ss_20261208_153823704_3782410.jpg",
+      "author": "",
+      "categories": [
+        "Washington Wizards",
+        "2 Star Rating",
+        "NBA",
+        "Anthony Davis",
+        "Shams Charania",
+        "NBA Today",
+        "Verts - Exclude Content"
+      ]
+    },
+    {
+      "id": "50700327",
+      "title": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
+      "summary": "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.",
+      "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+      "publishedAt": "2026-12-08T20:45:39+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/nba-charania-inside-pass_fc_16x9.jpg",
+      "author": "Shams Charania",
+      "categories": [
+        "NBA",
+        "nba trade deadline",
+        "transaction",
+        "Anthony Davis",
+        "Washington Wizards",
+        "Golden State Warriors",
+        "Toronto Raptors",
+        "Atlanta Hawks",
+        "LA Clippers",
+        "New Orleans Pelicans",
+        "Sacramento Kings",
+        "Milwaukee Bucks",
+        "Domantas Sabonis",
+        "Brook Lopez",
+        "Rui Hachimura",
+        "Max Strus",
+        "Tyler Herro",
+        "Kristaps Porzingis",
+        "Trey Murphy III",
+        "Herbert Jones",
+        "Jordan Poole",
+        "Zach LaVine",
+        "Shams Charania"
+      ]
+    },
+    {
+      "id": "50723871",
+      "title": "Haliburton to McAfee: Hopefully by end of the month, I can play normal minutes",
+      "summary": "Haliburton to McAfee: Hopefully by end of the month, I can play normal minutes",
+      "url": "https://www.espn.com/video/clip/_/id/50723871/hopefully-end-month-play-normal-minutes",
+      "publishedAt": "2026-12-08T19:42:47+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_141243312_3782339881/ss_20261208_141243312_3782339881.jpg",
+      "author": "",
+      "categories": [
+        "Tyrese Haliburton",
+        "NBA",
+        "Indiana Pacers",
+        "Pat McAfee",
+        "Verts - Exclude Content",
+        "The Pat McAfee Show"
+      ]
+    },
     {
       "id": "50723149",
       "title": "Fantasy basketball adds and NBA bets: Will Hawks contain Tatum in NBA Cup semis?",
@@ -102,20 +400,6 @@
       ]
     },
     {
-      "id": "50721156",
-      "title": "Sources: Nancy Walton Laurie group favorite to win bid for NBA's Las Vegas team",
-      "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
-      "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
-      "publishedAt": "2026-12-08T17:00:44+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757083_600x400_3-2.jpg",
-      "author": "Shams Charania",
-      "categories": [
-        "NBA",
-        "news",
-        "Shams Charania"
-      ]
-    },
-    {
       "id": "50710083",
       "title": "The NBA impact if Chris Paul had joined the Lakers, 15 years later",
       "summary": "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers.",
@@ -144,40 +428,6 @@
         "Houston Rockets",
         "Oklahoma City Thunder",
         "Zach Kram"
-      ]
-    },
-    {
-      "id": "50700327",
-      "title": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
-      "summary": "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.",
-      "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
-      "publishedAt": "2026-12-08T13:24:56+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1204/nba-charania-inside-pass_fc_16x9.jpg",
-      "author": "Shams Charania",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "transaction",
-        "Anthony Davis",
-        "Washington Wizards",
-        "Golden State Warriors",
-        "Toronto Raptors",
-        "Atlanta Hawks",
-        "LA Clippers",
-        "New Orleans Pelicans",
-        "Sacramento Kings",
-        "Milwaukee Bucks",
-        "Domantas Sabonis",
-        "Brook Lopez",
-        "Rui Hachimura",
-        "Max Strus",
-        "Tyler Herro",
-        "Kristaps Porzingis",
-        "Trey Murphy III",
-        "Herbert Jones",
-        "Jordan Poole",
-        "Zach LaVine",
-        "Shams Charania"
       ]
     },
     {
@@ -562,21 +812,6 @@
       ]
     },
     {
-      "id": "50710141",
-      "title": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
-      "summary": "The Wizards won for the first time under interim head coach Adam Caporn, handing the defending champion Knicks their fifth straight loss.",
-      "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss",
-      "publishedAt": "2026-12-07T14:00:21+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756670_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "New York Knicks",
-        "Washington Wizards"
-      ]
-    },
-    {
       "id": "50711577",
       "title": "Luka Doncic battles through calf contusion, steers Lakers' win over Thunder",
       "summary": "Playing through a right calf contusion, Los Angeles Lakers star Luka Doncic had 27 points and made a key defensive stop in Sunday's 117-113 road victory over the Oklahoma City Thunder, all while finishing the game with a heavy wrap on his right calf.",
@@ -594,22 +829,6 @@
       ]
     },
     {
-      "id": "50711112",
-      "title": "Jontay Porter says NBA knew about his gambling prior to Raptors signing",
-      "summary": "Former NBA player Jontay Porter, in an interview that aired Sunday, told \"60 Minutes\" he wagered roughly $500 million over three years and that the league knew about his prolific gambling before he signed with the Raptors during the 2023-24 season.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing",
-      "publishedAt": "2026-12-07T12:26:22+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756733_600x400_3-2.jpg",
-      "author": "David Purdum",
-      "categories": [
-        "news",
-        "NBA",
-        "Sports Betting",
-        "Toronto Raptors",
-        "David Purdum"
-      ]
-    },
-    {
       "id": "50711377",
       "title": "Jontay Porter says he wagered $500M over 3 years, NBA knew about his gambling",
       "summary": "Jontay Porter says he wagered $500M over 3 years, NBA knew about his gambling",
@@ -621,172 +840,6 @@
         "Toronto Raptors",
         "NBA",
         "Jontay Porter"
-      ]
-    },
-    {
-      "id": "50711257",
-      "title": "Sacramento Kings vs. Denver Nuggets: Game Highlights",
-      "summary": "Sacramento Kings vs. Denver Nuggets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50711257/game-highlights",
-      "publishedAt": "2026-12-07T04:46:34+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/19e3b2e4-3c52-47c7-8bb1-b52c173693ca/19e3b2e4-3c52-47c7-8bb1-b52c173693ca.jpg",
-      "author": "",
-      "categories": [
-        "Aaron Gordon",
-        "Denver Nuggets",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Nikola Jokic",
-        "SC4U  - Eligible",
-        "De'Andre Hunter",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Sacramento Kings @ Denver Nuggets"
-      ]
-    },
-    {
-      "id": "47987750",
-      "title": "Which NBA players have the most triple-doubles of all time?",
-      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
-      "publishedAt": "2026-12-07T04:25:55+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
-      "author": "Keith Jenkins",
-      "categories": [
-        "NBA",
-        "Nikola Jokic",
-        "Luka Doncic",
-        "LeBron James",
-        "James Harden",
-        "Giannis Antetokounmpo",
-        "Draymond Green",
-        "seo explainer"
-      ]
-    },
-    {
-      "id": "50710667",
-      "title": "LA Clippers vs. Minnesota Timberwolves: Game Highlights",
-      "summary": "LA Clippers vs. Minnesota Timberwolves: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50710667/game-highlights",
-      "publishedAt": "2026-12-07T03:26:54+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/a124357f-c1ef-4f18-87ce-bf42ce081b2f/a124357f-c1ef-4f18-87ce-bf42ce081b2f.jpg",
-      "author": "",
-      "categories": [
-        "Minnesota Timberwolves",
-        "Brandon Ingram",
-        "Jonathan Kuminga",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Brook Lopez",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "LA Clippers",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "LA Clippers @ Minnesota Timberwolves"
-      ]
-    },
-    {
-      "id": "50710543",
-      "title": "Los Angeles Lakers vs. Oklahoma City Thunder: Game Highlights",
-      "summary": "Los Angeles Lakers vs. Oklahoma City Thunder: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50710543/game-highlights",
-      "publishedAt": "2026-12-07T02:38:50+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/00ca0c6b-ee3b-4a64-9453-68b7b66c0dfa/00ca0c6b-ee3b-4a64-9453-68b7b66c0dfa.jpg",
-      "author": "",
-      "categories": [
-        "Luka Doncic",
-        "Jared McCain",
-        "Los Angeles Lakers",
-        "Oklahoma City Thunder",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Aday Mara",
-        "4 Star Rating",
-        "Quentin Grimes",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Los Angeles Lakers @ Oklahoma City Thunder"
-      ]
-    },
-    {
-      "id": "50709995",
-      "title": "Washington Wizards vs. New York Knicks: Game Highlights",
-      "summary": "Washington Wizards vs. New York Knicks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50709995/game-highlights",
-      "publishedAt": "2026-12-07T01:48:56+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/10267162-570c-4585-a196-6a429930aaa9/10267162-570c-4585-a196-6a429930aaa9.jpg",
-      "author": "",
-      "categories": [
-        "Washington Wizards",
-        "Karl-Anthony Towns",
-        "New York Knicks",
-        "Trae Young",
-        "Jalen Brunson",
-        "Alex Sarr",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Anthony Davis",
-        "Mikal Bridges",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Washington Wizards @ New York Knicks"
-      ]
-    },
-    {
-      "id": "50709875",
-      "title": "Orlando Magic vs. Cleveland Cavaliers: Game Highlights",
-      "summary": "Orlando Magic vs. Cleveland Cavaliers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50709875/game-highlights",
-      "publishedAt": "2026-12-07T01:40:39+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/2b98fbdc-74ef-4d12-9687-10fda56fbac7/2b98fbdc-74ef-4d12-9687-10fda56fbac7.jpg",
-      "author": "",
-      "categories": [
-        "Donovan Mitchell",
-        "Orlando Magic",
-        "Desmond Bane",
-        "SC4U - Full Highlight",
-        "Cleveland Cavaliers",
-        "Franz Wagner",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Orlando Magic @ Cleveland Cavaliers"
-      ]
-    },
-    {
-      "id": "50709248",
-      "title": "Jazz pick up a home win over the Bucks",
-      "summary": "Jazz pick up a home win over the Bucks",
-      "url": "https://www.espn.com/video/clip/_/id/50709248/jazz-pick-home-win-bucks",
-      "publishedAt": "2026-12-07T00:36:58+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/e3f73146e5034ce1add68a2d9c1f40941176/e3f73146e5034ce1add68a2d9c1f40941176.jpg",
-      "author": "",
-      "categories": [
-        "Tyler Herro",
-        "Jusuf Nurkic",
-        "Ace Bailey",
-        "Utah Jazz",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Keyonte George",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Milwaukee Bucks @ Utah Jazz"
       ]
     }
   ]
