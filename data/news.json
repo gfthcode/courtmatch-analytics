@@ -1,8 +1,268 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-09T20:57:27.621482+00:00",
+  "updatedAt": "2026-12-10T09:36:20.406286+00:00",
   "articles": [
+    {
+      "id": "50739109",
+      "title": "BAL announce Pretoria and Kigali as 2027 Conference hosts, finals venue TBC",
+      "summary": "The Basketball Africa League announced that its seventh season will tip off at the SunBet Arena in Pretoria, South Africa, from March 19-28, before moving to Kigali, Rwanda for the second conference phase.",
+      "url": "https://www.espn.com/espn/story/_/id/50739109/bal-pretoria-kigali-2027-conference-hosts-finals-tbc",
+      "publishedAt": "2026-12-10T07:34:04+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0601/r1666799_1296x729_16-9.jpg",
+      "author": "Leonard Solms",
+      "categories": [
+        "NBA",
+        "FIBA",
+        "news - nba",
+        "now - olympics basketball",
+        "200305 COLUMNIST PROFILE Leonard Solms"
+      ]
+    },
+    {
+      "id": "50736875",
+      "title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
+      "summary": "Lakers star Luka Doncic will sit out Thursday's home game against the Jazz because of a right calf contusion.",
+      "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion",
+      "publishedAt": "2026-12-10T02:21:15+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1118/r1747745_600x600_1-1.jpg",
+      "author": "Dave McMenamin",
+      "categories": [
+        "NBA",
+        "Los Angeles Lakers",
+        "Luka Doncic",
+        "news",
+        "Dave McMenamin"
+      ]
+    },
+    {
+      "id": "50735327",
+      "title": "Dejounte Murray to make Suns debut Thursday vs. Thunder",
+      "summary": "Dejounte Murray is set to make his Phoenix Suns debut Thursday against the Oklahoma City Thunder.",
+      "url": "https://www.espn.com/nba/story/_/id/50735327/dejounte-murray-make-suns-debut-thursday-vs-thunder",
+      "publishedAt": "2026-12-09T23:07:38+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757896_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "New Orleans Pelicans",
+        "Phoenix Suns",
+        "Dejounte Murray",
+        "Devin Booker"
+      ]
+    },
+    {
+      "id": "50734635",
+      "title": "Ex-NBA player Malik Beasley pleads guilty to altering play to aid gamblers",
+      "summary": "Former NBA player Malik Beasley admitted to manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud.",
+      "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
+      "publishedAt": "2026-12-09T22:47:50+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754612_1296x729_16-9.jpg",
+      "author": "Michael Rothstein",
+      "categories": [
+        "NBA",
+        "news",
+        "Milwaukee Bucks",
+        "Malik Beasley",
+        "Michael Rothstein"
+      ]
+    },
+    {
+      "id": "50734990",
+      "title": "Kawhi Leonard assigned to G League for practice amid knee rehab",
+      "summary": "Kawhi Leonard was assigned to the Raptors' G League affiliate on Wednesday and there's optimism he could return to the court in the coming weeks.",
+      "url": "https://www.espn.com/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step",
+      "publishedAt": "2026-12-09T22:25:51+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1022/r1734364_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Toronto Raptors",
+        "Kawhi Leonard"
+      ]
+    },
+    {
+      "id": "50735368",
+      "title": "Shams: Kawhi Leonard is getting closer to getting back on the floor",
+      "summary": "Shams: Kawhi Leonard is getting closer to getting back on the floor",
+      "url": "https://www.espn.com/video/clip/_/id/50735368/kawhi-leonard-getting-closer-getting-back-floor",
+      "publishedAt": "2026-12-09T22:24:31+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_171744153_37837941042/ss_20261209_171744153_37837941042.jpg",
+      "author": "",
+      "categories": [
+        "Toronto Raptors",
+        "2 Star Rating",
+        "NBA",
+        "Kawhi Leonard",
+        "Shams Charania",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Verts - Exclude Content"
+      ]
+    },
+    {
+      "id": "39908218",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+      "publishedAt": "2026-12-09T21:47:55+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "author": "ESPN",
+      "categories": [
+        "NCAA Football",
+        "daily",
+        "NFL",
+        "NBA",
+        "MMA",
+        "Soccer",
+        "NHL",
+        "MLB",
+        "Los Angeles Dodgers",
+        "Toronto Raptors",
+        "Iowa Hawkeyes",
+        "University of Iowa",
+        "Iowa State Cyclones",
+        "Iowa State University",
+        "Washington Wizards",
+        "Washington Mystics",
+        "Washington Capitals",
+        "MLS",
+        "Sporting Kansas City",
+        "Atlanta Falcons",
+        "Colorado Buffaloes",
+        "University of Colorado",
+        "Colorado Buffaloes",
+        "Colorado Buffaloes",
+        "Arizona Cardinals",
+        "New York Jets",
+        "UFC",
+        "Detroit Lions",
+        "Washington Commanders",
+        "Indianapolis Colts",
+        "Ottawa Senators",
+        "Golf",
+        "PGA Tour",
+        "LSU Tigers",
+        "Louisiana State University",
+        "Temple Owls",
+        "Temple University",
+        "Jacksonville Jaguars",
+        "San Diego Padres",
+        "Athletics",
+        "Philadelphia Phillies",
+        "Arizona Diamondbacks",
+        "Terry Rozier",
+        "Charlotte Hornets",
+        "Miami Heat",
+        "Malik Beasley",
+        "Portland Trail Blazers",
+        "Cleveland Cavaliers",
+        "Emmanuel Clase",
+        "Cleveland Guardians"
+      ]
+    },
+    {
+      "id": "50715077",
+      "title": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential",
+      "summary": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut.",
+      "url": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25",
+      "publishedAt": "2026-12-09T21:24:21+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1207/nba-25-under-25_16x9.jpg",
+      "author": "NBA Insiders",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "Philadelphia 76ers",
+        "Sacramento Kings",
+        "Washington Wizards",
+        "Atlanta Hawks",
+        "Detroit Pistons",
+        "Charlotte Hornets",
+        "Chicago Bulls",
+        "Dallas Mavericks",
+        "Golden State Warriors",
+        "Houston Rockets",
+        "Memphis Grizzlies",
+        "NBA Draft",
+        "Orlando Magic",
+        "Portland Trail Blazers",
+        "Utah Jazz",
+        "Cooper Flagg",
+        "AJ Dybantsa",
+        "Dylan Harper",
+        "Cameron Boozer",
+        "Alperen Sengun",
+        "Amen Thompson",
+        "Stephon Castle",
+        "Chet Holmgren",
+        "Darryn Peterson",
+        "NBA Insiders"
+      ]
+    },
+    {
+      "id": "50734557",
+      "title": "Malik Beasley pleads guilty in New York federal court",
+      "summary": "Malik Beasley pleads guilty in New York federal court",
+      "url": "https://www.espn.com/video/clip/_/id/50734557/malik-beasley-pleads-guilty-new-york-federal-court",
+      "publishedAt": "2026-12-09T21:19:23+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_160258571_3783707979/ss_20261209_160258571_3783707979.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Malik Beasley",
+        "Verts - Exclude Content"
+      ]
+    },
+    {
+      "id": "50734546",
+      "title": "King of New York: Knicks star Brunson named Time's 2026 Athlete of the Year",
+      "summary": "After a season that included an NBA title, the NBA Cup and spreading his influence as the \"King of New York,\" Knicks guard Jalen Brunson was named Time magazine's \"Athlete of the Year\" on Wednesday.",
+      "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year",
+      "publishedAt": "2026-12-09T21:15:20+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0616/r1674413_600x400_3-2.jpg",
+      "author": "Kalan Hooks",
+      "categories": [
+        "NBA",
+        "New York Knicks",
+        "Jalen Brunson",
+        "news",
+        "Trending",
+        "Kalan Hooks"
+      ]
+    },
+    {
+      "id": "50734414",
+      "title": "Wemby headlines Big Perk's top players under 25",
+      "summary": "Wemby headlines Big Perk's top players under 25",
+      "url": "https://www.espn.com/video/clip/_/id/50734414/wemby-headlines-big-perk-top-players-25",
+      "publishedAt": "2026-12-09T21:06:19+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/ss_20261209_154233510_3783686957/ss_20261209_154233510_3783686957.jpg",
+      "author": "",
+      "categories": [
+        "Dylan Harper",
+        "Jalen Johnson",
+        "San Antonio Spurs",
+        "Dallas Mavericks",
+        "Houston Rockets",
+        "Atlanta Hawks",
+        "NBA",
+        "Washington Wizards",
+        "Victor Wembanyama",
+        "2 Star Rating",
+        "Alperen Sengun",
+        "Cooper Flagg",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA"
+      ]
+    },
     {
       "id": "50727843",
       "title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
@@ -42,45 +302,6 @@
         "New York Knicks",
         "Philadelphia 76ers",
         "Doug Greenberg"
-      ]
-    },
-    {
-      "id": "50715077",
-      "title": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential",
-      "summary": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut.",
-      "url": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25",
-      "publishedAt": "2026-12-09T17:58:05+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1207/nba-25-under-25_16x9.jpg",
-      "author": "NBA Insiders",
-      "categories": [
-        "NBA",
-        "San Antonio Spurs",
-        "Victor Wembanyama",
-        "Philadelphia 76ers",
-        "Sacramento Kings",
-        "Washington Wizards",
-        "Atlanta Hawks",
-        "Detroit Pistons",
-        "Charlotte Hornets",
-        "Chicago Bulls",
-        "Dallas Mavericks",
-        "Golden State Warriors",
-        "Houston Rockets",
-        "Memphis Grizzlies",
-        "NBA Draft",
-        "Orlando Magic",
-        "Portland Trail Blazers",
-        "Utah Jazz",
-        "Cooper Flagg",
-        "AJ Dybantsa",
-        "Dylan Harper",
-        "Cameron Boozer",
-        "Alperen Sengun",
-        "Amen Thompson",
-        "Stephon Castle",
-        "Chet Holmgren",
-        "Darryn Peterson",
-        "NBA Insiders"
       ]
     },
     {
@@ -327,20 +548,6 @@
       ]
     },
     {
-      "id": "50721156",
-      "title": "Sources: Nancy Walton Laurie group favorite to win bid for NBA's Las Vegas team",
-      "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
-      "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
-      "publishedAt": "2026-12-08T21:48:34+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757083_600x400_3-2.jpg",
-      "author": "Shams Charania",
-      "categories": [
-        "NBA",
-        "news",
-        "Shams Charania"
-      ]
-    },
-    {
       "id": "50724837",
       "title": "What is the current state of potential NBA franchises in Las Vegas and Seattle?",
       "summary": "What is the current state of potential NBA franchises in Las Vegas and Seattle?",
@@ -420,40 +627,6 @@
         "Shams Charania",
         "NBA Today",
         "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50700327",
-      "title": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
-      "summary": "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.",
-      "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
-      "publishedAt": "2026-12-08T20:45:39+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1204/nba-charania-inside-pass_fc_16x9.jpg",
-      "author": "Shams Charania",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "transaction",
-        "Anthony Davis",
-        "Washington Wizards",
-        "Golden State Warriors",
-        "Toronto Raptors",
-        "Atlanta Hawks",
-        "LA Clippers",
-        "New Orleans Pelicans",
-        "Sacramento Kings",
-        "Milwaukee Bucks",
-        "Domantas Sabonis",
-        "Brook Lopez",
-        "Rui Hachimura",
-        "Max Strus",
-        "Tyler Herro",
-        "Kristaps Porzingis",
-        "Trey Murphy III",
-        "Herbert Jones",
-        "Jordan Poole",
-        "Zach LaVine",
-        "Shams Charania"
       ]
     },
     {
@@ -552,145 +725,6 @@
         "Domantas Sabonis",
         "Dejounte Murray",
         "Eric Karabell"
-      ]
-    },
-    {
-      "id": "50710083",
-      "title": "The NBA impact if Chris Paul had joined the Lakers, 15 years later",
-      "summary": "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers.",
-      "url": "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant",
-      "publishedAt": "2026-12-08T14:17:08+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1207/nba_cp3_lakers_alternate_history_cr_16x9_608x342.jpg",
-      "author": "Zach Kram",
-      "categories": [
-        "NBA",
-        "Chris Paul",
-        "Anthony Davis",
-        "DeAndre Jordan",
-        "Kobe Bryant",
-        "Dwight Howard",
-        "Andre Iguodala",
-        "Stephen Curry",
-        "Draymond Green",
-        "Klay Thompson",
-        "James Harden",
-        "Kevin Durant",
-        "LeBron James",
-        "Golden State Warriors",
-        "New Orleans Pelicans",
-        "Los Angeles Lakers",
-        "LA Clippers",
-        "Houston Rockets",
-        "Oklahoma City Thunder",
-        "Zach Kram"
-      ]
-    },
-    {
-      "id": "50720165",
-      "title": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
-      "summary": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole during a 2022 practice.",
-      "url": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one",
-      "publishedAt": "2026-12-08T07:53:04+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757161_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Golden State Warriors",
-        "Draymond Green",
-        "Jordan Poole",
-        "New Orleans Pelicans",
-        "Anthony Slater"
-      ]
-    },
-    {
-      "id": "50720273",
-      "title": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
-      "summary": "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
-      "url": "https://www.espn.com/video/clip/_/id/50720273/draymond-green-praises-jordan-poole-maturity-reflects-2022-punch",
-      "publishedAt": "2026-12-08T06:54:54+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/ss_20261208_015017127_3782080/ss_20261208_015017127_3782080.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Golden State Warriors",
-        "New Orleans Pelicans",
-        "Draymond Green",
-        "Jordan Poole",
-        "League Boost",
-        "Golden State Warriors @ New Orleans Pelicans"
-      ]
-    },
-    {
-      "id": "50719655",
-      "title": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
-      "summary": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
-      "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
-      "publishedAt": "2026-12-08T06:34:45+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Golden State Warriors",
-        "New Orleans Pelicans",
-        "Stephen Curry",
-        "Anthony Slater"
-      ]
-    },
-    {
-      "id": "50719275",
-      "title": "Scottie Barnes ties Raptors' record with 54 points in win",
-      "summary": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
-      "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win",
-      "publishedAt": "2026-12-08T05:41:12+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757121_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "Toronto Raptors",
-        "Scottie Barnes",
-        "NBA"
-      ]
-    },
-    {
-      "id": "50719313",
-      "title": "Sources: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
-      "summary": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN, with Kushner becoming the team's new governor and controlling owner after the NBA formalizes the transaction.",
-      "url": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
-      "publishedAt": "2026-12-08T05:17:30+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757134_600x400_3-2.jpg",
-      "author": "Shams Charania and Ramona Shelburne",
-      "categories": [
-        "news",
-        "NBA",
-        "Los Angeles Lakers",
-        "Shams Charania",
-        "Ramona Shelburne"
-      ]
-    },
-    {
-      "id": "50719271",
-      "title": "Golden State Warriors vs. New Orleans Pelicans: Game Highlights",
-      "summary": "Golden State Warriors vs. New Orleans Pelicans: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50719271/game-highlights",
-      "publishedAt": "2026-12-08T04:04:53+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1208/488ffd10-61e6-41d9-86b3-3d4cf0242cec/488ffd10-61e6-41d9-86b3-3d4cf0242cec.jpg",
-      "author": "",
-      "categories": [
-        "Stephen Curry",
-        "Charles Bassey",
-        "SC4U - Full Highlight",
-        "Golden State Warriors",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "New Orleans Pelicans",
-        "Zion Williamson",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Golden State Warriors @ New Orleans Pelicans"
       ]
     }
   ]
