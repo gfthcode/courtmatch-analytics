@@ -1,14 +1,149 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-11T23:29:23.038223+00:00",
+  "updatedAt": "2026-12-12T14:47:19.771143+00:00",
   "articles": [
+    {
+      "id": "50724364",
+      "title": "Wetzel: Betting cases test leagues' fight against corruption",
+      "summary": "Wetzel says it's troubling that the NBA apparently knew of Jontay Porter's gambling back in 2021.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50724364/betting-cases-test-fight-corruption",
+      "publishedAt": "2026-12-12T12:34:42+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756733_1296x729_16-9.jpg",
+      "author": "Dan Wetzel",
+      "categories": [
+        "NBA",
+        "Sports Betting",
+        "Dan Wetzel"
+      ]
+    },
+    {
+      "id": "50755606",
+      "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
+      "summary": "With the 2026 NBA Cup in the books, Ben Golliver breaks down the best and worst from Year 4.",
+      "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+      "publishedAt": "2026-12-12T07:27:42+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758903_1296x729_16-9.jpg",
+      "author": "Ben Golliver",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "Boston Celtics",
+        "Victor Wembanyama",
+        "Jayson Tatum",
+        "Memphis Grizzlies",
+        "Atlanta Hawks",
+        "Ben Golliver"
+      ]
+    },
+    {
+      "id": "50757102",
+      "title": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
+      "summary": "Spurs guard De'Aaron Fox was ruled out of the NBA Cup championship game after injuring his right hamstring in the third quarter Friday night.",
+      "url": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury",
+      "publishedAt": "2026-12-12T06:24:54+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758931_600x400_3-2.jpg",
+      "author": "Michael C. Wright",
+      "categories": [
+        "De'Aaron Fox",
+        "NBA",
+        "San Antonio Spurs",
+        "news",
+        "Michael C. Wright"
+      ]
+    },
+    {
+      "id": "50758195",
+      "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+      "summary": "Jayson Tatum said the rafters at TD Garden are \"reserved for retired numbers and championships\" and is opposed to raising a banner to commemorate the Celtics' NBA Cup title.",
+      "url": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
+      "publishedAt": "2026-12-12T06:13:37+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758930_600x400_3-2.jpg",
+      "author": "Ben Golliver",
+      "categories": [
+        "NBA",
+        "Boston Celtics",
+        "news",
+        "Jayson Tatum",
+        "Ben Golliver"
+      ]
+    },
+    {
+      "id": "49577473",
+      "title": "2026 NBA Cup: Schedule, scores, takeaways and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament.",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates",
+      "publishedAt": "2026-12-12T04:30:31+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758880_1296x729_16-9.jpg",
+      "author": "ESPN",
+      "categories": [
+        "NBA",
+        "event",
+        "Boston Celtics",
+        "San Antonio Spurs"
+      ]
+    },
+    {
+      "id": "50744972",
+      "title": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
+      "summary": "The NBA Cup final was on Friday in Indianapolis, with the Boston Celtics defeating the San Antonio Spurs.",
+      "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights",
+      "publishedAt": "2026-12-12T04:13:00+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758377_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "Boston Celtics",
+        "San Antonio Spurs",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50757493",
+      "title": "San Antonio Spurs vs. Boston Celtics: Game Highlights",
+      "summary": "San Antonio Spurs vs. Boston Celtics: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50757493/game-highlights",
+      "publishedAt": "2026-12-12T04:03:36+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4c798a66-5304-4584-9c05-3c95f7d6e407/4c798a66-5304-4584-9c05-3c95f7d6e407.jpg",
+      "author": "",
+      "categories": [
+        "Dylan Harper",
+        "Jayson Tatum",
+        "Paul George",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "Boston Celtics",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "Payton Pritchard",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "San Antonio Spurs @ Boston Celtics"
+      ]
+    },
+    {
+      "id": "50756601",
+      "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+      "summary": "NBA commissioner Adam Silver said Friday that the league's board of governors will meet next week to discuss the latest developments on the possible expansion to Las Vegas and Seattle in advance of a vote to approve a new franchise or franchises.",
+      "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+      "publishedAt": "2026-12-12T02:37:15+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758892_600x400_3-2.jpg",
+      "author": "Ben Golliver",
+      "categories": [
+        "news",
+        "NBA",
+        "Ben Golliver"
+      ]
+    },
     {
       "id": "50755458",
       "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
       "summary": "The NBA admits it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the final buzzer.",
       "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
-      "publishedAt": "2026-12-11T23:15:35+00:00",
+      "publishedAt": "2026-12-12T01:33:05+00:00",
       "image": "https://a.espncdn.com/photo/2026/1211/r1758841_600x400_3-2.jpg",
       "author": "Dave McMenamin",
       "categories": [
@@ -19,6 +154,23 @@
         "Jusuf Nurkic",
         "Matisse Thybulle",
         "Dave McMenamin"
+      ]
+    },
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-12-12T00:59:37+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758499_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
       ]
     },
     {
@@ -113,23 +265,6 @@
       "author": "",
       "categories": [
         "NBA"
-      ]
-    },
-    {
-      "id": "50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "publishedAt": "2026-12-11T20:29:01+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758499_608x342_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "daily",
-        "nba free agency",
-        "news - frontpage",
-        "nba trade deadline",
-        "ESPN Staff Profile"
       ]
     },
     {
@@ -443,184 +578,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Denver Nuggets @ Golden State Warriors"
-      ]
-    },
-    {
-      "id": "50748890",
-      "title": "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action",
-      "summary": "The struggling Cavaliers held a lengthy postgame meeting after a 139-89 loss to the Heat that tied for the third-worst defeat in franchise history.",
-      "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
-      "publishedAt": "2026-12-11T05:30:21+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758556_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Cleveland Cavaliers",
-        "news",
-        "James Harden"
-      ]
-    },
-    {
-      "id": "50748223",
-      "title": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
-      "summary": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50748223/game-highlights",
-      "publishedAt": "2026-12-11T05:09:22+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/9db7ddc9-8156-4547-9893-c309705921fd/9db7ddc9-8156-4547-9893-c309705921fd.jpg",
-      "author": "",
-      "categories": [
-        "Danny Wolf",
-        "Julius Randle",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "New Orleans Pelicans",
-        "Zion Williamson",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "New Orleans Pelicans @ Brooklyn Nets"
-      ]
-    },
-    {
-      "id": "50748316",
-      "title": "Toronto Raptors vs. Milwaukee Bucks: Game Highlights",
-      "summary": "Toronto Raptors vs. Milwaukee Bucks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50748316/game-highlights",
-      "publishedAt": "2026-12-11T05:09:05+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/051c18b2-9baf-4f1f-ac5e-703147d26708/051c18b2-9baf-4f1f-ac5e-703147d26708.jpg",
-      "author": "",
-      "categories": [
-        "Tyler Herro",
-        "Toronto Raptors",
-        "Alijah Martin",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Scottie Barnes",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Toronto Raptors @ Milwaukee Bucks"
-      ]
-    },
-    {
-      "id": "50748433",
-      "title": "Portland Trail Blazers vs. Dallas Mavericks: Game Highlights",
-      "summary": "Portland Trail Blazers vs. Dallas Mavericks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50748433/game-highlights",
-      "publishedAt": "2026-12-11T05:08:39+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/c92bd2c3-5bc4-423c-a8f5-b4399cd27dcc/c92bd2c3-5bc4-423c-a8f5-b4399cd27dcc.jpg",
-      "author": "",
-      "categories": [
-        "Deni Avdija",
-        "Portland Trail Blazers",
-        "Dallas Mavericks",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Toumani Camara",
-        "4 Star Rating",
-        "Cooper Flagg",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Portland Trail Blazers @ Dallas Mavericks"
-      ]
-    },
-    {
-      "id": "50748886",
-      "title": "Oklahoma City Thunder vs. Phoenix Suns: Game Highlights",
-      "summary": "Oklahoma City Thunder vs. Phoenix Suns: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50748886/game-highlights",
-      "publishedAt": "2026-12-11T05:08:23+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/dcfe38ce-6dcc-4ea6-894a-ff92734b5376/dcfe38ce-6dcc-4ea6-894a-ff92734b5376.jpg",
-      "author": "",
-      "categories": [
-        "Ajay Mitchell",
-        "Phoenix Suns",
-        "Bennett Stirtz",
-        "Oklahoma City Thunder",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Dillon Brooks",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Oklahoma City Thunder @ Phoenix Suns"
-      ]
-    },
-    {
-      "id": "50747922",
-      "title": "Cleveland Cavaliers vs. Miami Heat: Game Highlights",
-      "summary": "Cleveland Cavaliers vs. Miami Heat: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50747922/game-highlights",
-      "publishedAt": "2026-12-11T03:06:21+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/a4888016-dd29-4311-9f60-784f88535641/a4888016-dd29-4311-9f60-784f88535641.jpg",
-      "author": "",
-      "categories": [
-        "Jarrett Allen",
-        "Donovan Mitchell",
-        "Miami Heat",
-        "Giannis Antetokounmpo",
-        "SC4U - Full Highlight",
-        "Cleveland Cavaliers",
-        "NBA",
-        "SC4U  - Eligible",
-        "James Harden",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Cleveland Cavaliers @ Miami Heat"
-      ]
-    },
-    {
-      "id": "50747882",
-      "title": "Josh Giddey top scores, comes up clutch vs. Magic",
-      "summary": "Bulls guard Josh Giddey leads scoring for Chicago, with a clutch late bucket helping secure a 106-101 victory over the Orlando Magic.",
-      "url": "https://www.espn.com/video/clip/_/id/50747882/josh-giddey-top-scores-comes-clutch-vs-magic",
-      "publishedAt": "2026-12-11T02:57:35+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/Int_261210_NBA_Highlight_Josh_Giddey_top_scores_comes_up_clutch_vs_Magic_20261211_PACRIM/Int_261210_NBA_Highlight_Josh_Giddey_top_scores_comes_up_clutch_vs_Magic_20261211_PACRIM.jpg",
-      "author": "",
-      "categories": [
-        "Chicago Bulls",
-        "FIBA",
-        "Josh Giddey",
-        "NBA",
-        "Oklahoma City Thunder",
-        "Olympics - Men's Basketball",
-        "Orlando Magic",
-        "Chicago Bulls @ Orlando Magic"
-      ]
-    },
-    {
-      "id": "50747788",
-      "title": "New York Knicks vs. Charlotte Hornets: Game Highlights",
-      "summary": "New York Knicks vs. Charlotte Hornets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50747788/game-highlights",
-      "publishedAt": "2026-12-11T02:49:21+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/73bf4f78-6d14-4d93-9860-4667acdc3008/73bf4f78-6d14-4d93-9860-4667acdc3008.jpg",
-      "author": "",
-      "categories": [
-        "Karl-Anthony Towns",
-        "New York Knicks",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Naz Reid",
-        "Christian Anderson",
-        "Charlotte Hornets",
-        "4 Star Rating",
-        "Josh Hart",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "New York Knicks @ Charlotte Hornets"
       ]
     }
   ]
