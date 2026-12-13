@@ -1,14 +1,78 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-13T05:57:17.154571+00:00",
+  "updatedAt": "2026-12-13T21:34:38.231350+00:00",
   "articles": [
+    {
+      "id": "50766283",
+      "title": "Magic forward Franz Wagner exits vs. 76ers with ankle injury",
+      "summary": "Magic forward Franz Wagner suffered a left ankle sprain in the third quarter against the Sixers and was ruled out.",
+      "url": "https://www.espn.com/nba/story/_/id/50766283/magic-forward-franz-wagner-exits-vs-76ers-ankle-injury",
+      "publishedAt": "2026-12-13T20:20:54+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0416/r1644244_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "news",
+        "NBA",
+        "Orlando Magic",
+        "Franz Wagner",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50766986",
+      "title": "Hawks' Jalen Johnson hurts left ankle, exits vs. Trail Blazers",
+      "summary": "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter against the Trail Blazers.",
+      "url": "https://www.espn.com/nba/story/_/id/50766986/hawks-jalen-johnson-hurts-left-ankle-vs-blazers-ruled-out",
+      "publishedAt": "2026-12-13T19:31:04+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759310_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Atlanta Hawks",
+        "Jalen Johnson"
+      ]
+    },
+    {
+      "id": "50767516",
+      "title": "Cavaliers shrug off boos, have 'no doubt' they will overcome slump",
+      "summary": "The Cavaliers were booed by their fans after a fourth consecutive home loss, but the team maintained it has the ability to break out of this recent rut.",
+      "url": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump",
+      "publishedAt": "2026-12-13T16:59:21+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759326_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Cleveland Cavaliers",
+        "Donovan Mitchell",
+        "James Harden",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50767822",
+      "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
+      "summary": "The defending champion Knicks fell to 1-6 against the East's top six teams with Saturday's loss to Miami, but coach Mike Brown remains confident the team will \"figure it out.\"",
+      "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
+      "publishedAt": "2026-12-13T16:54:04+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759337_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "NBA",
+        "New York Knicks",
+        "news",
+        "Jalen Brunson",
+        "Vincent Goodwill"
+      ]
+    },
     {
       "id": "50767389",
       "title": "Scuffling 76ers booed after 'hard to watch' loss to Magic",
-      "summary": "The Sixers were booed for most of the night following another lifeless performance in Saturday's 118-100 loss to the Magic, their third straight defeat.",
+      "summary": "The Sixers were booed for most of the night following another lifeless performance in a 118-100 loss to the Magic, their third straight defeat.",
       "url": "https://www.espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic",
-      "publishedAt": "2026-12-13T05:55:59+00:00",
+      "publishedAt": "2026-12-13T16:31:32+00:00",
       "image": "https://a.espncdn.com/photo/2026/1213/r1759323_600x400_3-2.jpg",
       "author": "Kris Rhim",
       "categories": [
@@ -18,6 +82,39 @@
         "LeBron James",
         "news",
         "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50768792",
+      "title": "Fantasy basketball adds and NBA bets: New looks for Pelicans and Nets on display",
+      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50768792/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-13T15:54:02+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759436_576x324_16-9.jpg",
+      "author": "Jim McCormick",
+      "categories": [
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Jim McCormick"
+      ]
+    },
+    {
+      "id": "50765129",
+      "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+      "summary": "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
+      "publishedAt": "2026-12-13T06:20:58+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759241_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "Tobias Harris",
+        "news"
       ]
     },
     {
@@ -109,21 +206,6 @@
       ]
     },
     {
-      "id": "50766986",
-      "title": "Hawks' Jalen Johnson hurts left ankle, exits vs. Blazers",
-      "summary": "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter of Saturday's game against the Trail Blazers.",
-      "url": "https://www.espn.com/nba/story/_/id/50766986/hawks-jalen-johnson-hurts-left-ankle-vs-blazers-ruled-out",
-      "publishedAt": "2026-12-13T04:26:58+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759310_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "Atlanta Hawks",
-        "Jalen Johnson"
-      ]
-    },
-    {
       "id": "50766907",
       "title": "Heat down Knicks for 10th straight home win",
       "summary": "Heat down Knicks for 10th straight home win",
@@ -197,22 +279,6 @@
       ]
     },
     {
-      "id": "50766283",
-      "title": "Magic forward Franz Wagner exits vs. 76ers with ankle injury",
-      "summary": "Magic forward Franz Wagner suffered a left ankle sprain in the third quarter of Saturday night's game against the Sixers and was ruled out.",
-      "url": "https://www.espn.com/nba/story/_/id/50766283/magic-forward-franz-wagner-exits-vs-76ers-ankle-injury",
-      "publishedAt": "2026-12-13T03:10:49+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0416/r1644244_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "news",
-        "NBA",
-        "Orlando Magic",
-        "Franz Wagner",
-        "Kris Rhim"
-      ]
-    },
-    {
       "id": "50766257",
       "title": "Charlotte Hornets vs. Washington Wizards: Game Highlights",
       "summary": "Charlotte Hornets vs. Washington Wizards: Game Highlights",
@@ -235,36 +301,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Charlotte Hornets @ Washington Wizards"
-      ]
-    },
-    {
-      "id": "50765392",
-      "title": "The Knicks take on the Heat at Kaseya Center.",
-      "summary": "The Knicks take on the Heat at Kaseya Center.",
-      "url": "https://www.espn.com/video/clip/_/id/50765392/the-knicks-take-heat-kaseya-center",
-      "publishedAt": "2026-12-13T01:11:57+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/ss_20261212_194138582_3788022/ss_20261212_194138582_3788022.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA"
-      ]
-    },
-    {
-      "id": "50765129",
-      "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
-      "summary": "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
-      "publishedAt": "2026-12-13T00:35:25+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759241_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "San Antonio Spurs",
-        "Tobias Harris",
-        "news"
       ]
     },
     {
@@ -530,57 +566,6 @@
       ]
     },
     {
-      "id": "50743336",
-      "title": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets",
-      "summary": "Brian Windhorst and Tim MacMahon examine the trade markets surrounding AD, Zion and six more stars.",
-      "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
-      "publishedAt": "2026-12-11T23:03:30+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_1296x729_16-9.jpg",
-      "author": "Brian Windhorst and Tim MacMahon",
-      "categories": [
-        "NBA",
-        "Golden State Warriors",
-        "Washington Wizards",
-        "Chicago Bulls",
-        "Brooklyn Nets",
-        "Sacramento Kings",
-        "Cleveland Cavaliers",
-        "Los Angeles Lakers",
-        "Milwaukee Bucks",
-        "New Orleans Pelicans",
-        "NBA Draft",
-        "New York Knicks",
-        "Philadelphia 76ers",
-        "San Antonio Spurs",
-        "Boston Celtics",
-        "Anthony Davis",
-        "Domantas Sabonis",
-        "Jarrett Allen",
-        "Tyler Herro",
-        "Zion Williamson",
-        "Julius Randle",
-        "Norman Powell",
-        "Kristaps Porzingis",
-        "Brian Windhorst",
-        "Tim MacMahon"
-      ]
-    },
-    {
-      "id": "50754158",
-      "title": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
-      "summary": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas.",
-      "url": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
-      "publishedAt": "2026-12-11T22:01:37+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758774_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "NHL",
-        "Vegas Golden Knights"
-      ]
-    },
-    {
       "id": "50754528",
       "title": "Perk: Cavs 'are not serious about winning'",
       "summary": "Perk: Cavs 'are not serious about winning'",
@@ -595,85 +580,6 @@
         "James Harden",
         "Verts - Exclude Content",
         "NBA Today"
-      ]
-    },
-    {
-      "id": "50752484",
-      "title": "Sources: NBA slam dunk contest winner to be awarded $1M Topps trading card",
-      "summary": "Fanatics Studios -- the NBA's new event producer -- will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the dunk contest at All-Star Weekend in Phoenix in February, sources told ESPN on Friday.",
-      "url": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
-      "publishedAt": "2026-12-11T20:41:38+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0215/r1615342_600x400_3-2.jpg",
-      "author": "Shams Charania",
-      "categories": [
-        "NBA",
-        "news",
-        "Shams Charania"
-      ]
-    },
-    {
-      "id": "50754420",
-      "title": "Shams gives an update on new $1M slam dunk contest prize",
-      "summary": "Shams gives an update on new $1M slam dunk contest prize",
-      "url": "https://www.espn.com/video/clip/_/id/50754420/shams-gives-update-new-1m-slam-dunk-contest-prize",
-      "publishedAt": "2026-12-11T20:39:38+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_152721682_3786130937/ss_20261211_152721682_3786130937.jpg",
-      "author": "",
-      "categories": [
-        "NBA"
-      ]
-    },
-    {
-      "id": "50752523",
-      "title": "Notable pro sports trades between opponents on game day",
-      "summary": "A Brooklyn Nets-Pelicans trade swapped players who played each other earlier that evening.",
-      "url": "https://www.espn.com/nba/story/_/id/50752523/trades-opponents-game-day",
-      "publishedAt": "2026-12-11T20:25:13+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_005118094_378565058/ss_20261211_005118094_378565058.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "MLB",
-        "seo explainer"
-      ]
-    },
-    {
-      "id": "50753335",
-      "title": "Betting tips, picks to make for the Spurs-Celtics 2026 NBA Cup Final",
-      "summary": "Betting advice and picks to make before the NBA Cup Final between the San Antonio Spurs and Boston Celtics.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50753335/nba-cup-betting-advice-odds-spurs-celtics-props-lines",
-      "publishedAt": "2026-12-11T18:35:05+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758728_1296x729_16-9.jpg",
-      "author": "Andre Snellings",
-      "categories": [
-        "Sports Betting",
-        "news – sports betting",
-        "news - nba",
-        "NBA",
-        "Boston Celtics",
-        "San Antonio Spurs",
-        "Andre Snellings"
-      ]
-    },
-    {
-      "id": "50752383",
-      "title": "Which players benefit the most from the trade between the Pelicans and Nets?",
-      "summary": "Eric Moody thinks Trey Murphy III has the most to gain after the Brooklyn Nets-New Orleans Pelicans trade.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50752383/fantasy-basketball-trade-michael-porter-trey-murphy",
-      "publishedAt": "2026-12-11T17:18:02+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758676_576x324_16-9.jpg",
-      "author": "Eric Moody",
-      "categories": [
-        "Fantasy NBA",
-        "news - nba",
-        "news - fantasy basketball",
-        "news - fantasy",
-        "fantasy",
-        "NBA",
-        "Trey Murphy III",
-        "Jordan Poole",
-        "Michael Porter Jr",
-        "Terance Mann"
       ]
     }
   ]
