@@ -1,8 +1,428 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-12T14:47:19.771143+00:00",
+  "updatedAt": "2026-12-13T05:57:17.154571+00:00",
   "articles": [
+    {
+      "id": "50767389",
+      "title": "Scuffling 76ers booed after 'hard to watch' loss to Magic",
+      "summary": "The Sixers were booed for most of the night following another lifeless performance in Saturday's 118-100 loss to the Magic, their third straight defeat.",
+      "url": "https://www.espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic",
+      "publishedAt": "2026-12-13T05:55:59+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759323_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "Tyrese Maxey",
+        "LeBron James",
+        "news",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50767541",
+      "title": "Atlanta Hawks vs. Portland Trail Blazers: Game Highlights",
+      "summary": "Atlanta Hawks vs. Portland Trail Blazers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50767541/game-highlights",
+      "publishedAt": "2026-12-13T05:38:11+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/74629d02-08dd-4161-87ae-98d84d69b644/74629d02-08dd-4161-87ae-98d84d69b644.jpg",
+      "author": "",
+      "categories": [
+        "Dyson Daniels",
+        "Nickeil Alexander-Walker",
+        "Deni Avdija",
+        "Portland Trail Blazers",
+        "Atlanta Hawks",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Atlanta Hawks @ Portland Trail Blazers"
+      ]
+    },
+    {
+      "id": "50767350",
+      "title": "Denver Nuggets vs. Utah Jazz: Game Highlights",
+      "summary": "Denver Nuggets vs. Utah Jazz: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50767350/game-highlights",
+      "publishedAt": "2026-12-13T05:12:44+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/02f37c80-cf05-410c-b084-9d3d67d95a5d/02f37c80-cf05-410c-b084-9d3d67d95a5d.jpg",
+      "author": "",
+      "categories": [
+        "Jamal Murray",
+        "Cam Thomas",
+        "Jusuf Nurkic",
+        "Utah Jazz",
+        "Denver Nuggets",
+        "Brice Sensabaugh",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "Julian Strawther",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Denver Nuggets @ Utah Jazz"
+      ]
+    },
+    {
+      "id": "50767172",
+      "title": "Minnesota Timberwolves vs. Phoenix Suns: Game Highlights",
+      "summary": "Minnesota Timberwolves vs. Phoenix Suns: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50767172/game-highlights",
+      "publishedAt": "2026-12-13T05:02:00+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/62d7b52f8b894e188e3a920cb89be4a41/62d7b52f8b894e188e3a920cb89be4a41.jpg",
+      "author": "",
+      "categories": [
+        "Phoenix Suns",
+        "Minnesota Timberwolves",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "Bones Hyland",
+        "Ayo Dosunmu",
+        "Dillon Brooks",
+        "5 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Minnesota Timberwolves @ Phoenix Suns"
+      ]
+    },
+    {
+      "id": "50767233",
+      "title": "Shaq trolls Chuck over his lack of DJ Khaled lyrics knowledge",
+      "summary": "Shaq trolls Chuck over his lack of DJ Khaled lyrics knowledge",
+      "url": "https://www.espn.com/video/clip/_/id/50767233/shaq-trolls-chuck-lack-dj-khaled-lyrics-knowledge",
+      "publishedAt": "2026-12-13T05:01:04+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/ss_20261212_235457942_3788560/ss_20261212_235457942_3788560.jpg",
+      "author": "",
+      "categories": [
+        "2 Star Rating",
+        "NBA",
+        "Inside the NBA"
+      ]
+    },
+    {
+      "id": "50766986",
+      "title": "Hawks' Jalen Johnson hurts left ankle, exits vs. Blazers",
+      "summary": "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter of Saturday's game against the Trail Blazers.",
+      "url": "https://www.espn.com/nba/story/_/id/50766986/hawks-jalen-johnson-hurts-left-ankle-vs-blazers-ruled-out",
+      "publishedAt": "2026-12-13T04:26:58+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759310_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Atlanta Hawks",
+        "Jalen Johnson"
+      ]
+    },
+    {
+      "id": "50766907",
+      "title": "Heat down Knicks for 10th straight home win",
+      "summary": "Heat down Knicks for 10th straight home win",
+      "url": "https://www.espn.com/video/clip/_/id/50766907/heat-knicks-10th-straight-home-win",
+      "publishedAt": "2026-12-13T04:10:55+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/c64245f8-2e4c-4ca7-8fe2-6f558b39f474/c64245f8-2e4c-4ca7-8fe2-6f558b39f474.jpg",
+      "author": "",
+      "categories": [
+        "Miami Heat",
+        "Tyler Kolek",
+        "New York Knicks",
+        "Giannis Antetokounmpo",
+        "Jalen Brunson",
+        "Bobby Portis",
+        "Klay Thompson",
+        "NBA",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "SC4U - Full Highlight",
+        "SC4U  - Eligible",
+        "New York Knicks @ Miami Heat"
+      ]
+    },
+    {
+      "id": "50766651",
+      "title": "Golden State Warriors vs. Cleveland Cavaliers: Game Highlights",
+      "summary": "Golden State Warriors vs. Cleveland Cavaliers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50766651/game-highlights",
+      "publishedAt": "2026-12-13T03:43:24+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/733f1ca6-d053-4618-9c60-1fc35b4e8887/733f1ca6-d053-4618-9c60-1fc35b4e8887.jpg",
+      "author": "",
+      "categories": [
+        "Donovan Mitchell",
+        "Yaxel Lendeborg",
+        "Evan Mobley",
+        "SC4U - Full Highlight",
+        "Cleveland Cavaliers",
+        "Golden State Warriors",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Golden State Warriors @ Cleveland Cavaliers"
+      ]
+    },
+    {
+      "id": "50766522",
+      "title": "Orlando Magic vs. Philadelphia 76ers: Game Highlights",
+      "summary": "Orlando Magic vs. Philadelphia 76ers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50766522/game-highlights",
+      "publishedAt": "2026-12-13T03:24:26+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/72318626-fcb2-4bb6-bdc0-ce33dd5844d6/72318626-fcb2-4bb6-bdc0-ce33dd5844d6.jpg",
+      "author": "",
+      "categories": [
+        "Philadelphia 76ers",
+        "Orlando Magic",
+        "SC4U - Full Highlight",
+        "NBA",
+        "VJ Edgecombe",
+        "Jalen Suggs",
+        "SC4U  - Eligible",
+        "Tyrese Maxey",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Orlando Magic @ Philadelphia 76ers"
+      ]
+    },
+    {
+      "id": "50766283",
+      "title": "Magic forward Franz Wagner exits vs. 76ers with ankle injury",
+      "summary": "Magic forward Franz Wagner suffered a left ankle sprain in the third quarter of Saturday night's game against the Sixers and was ruled out.",
+      "url": "https://www.espn.com/nba/story/_/id/50766283/magic-forward-franz-wagner-exits-vs-76ers-ankle-injury",
+      "publishedAt": "2026-12-13T03:10:49+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0416/r1644244_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "news",
+        "NBA",
+        "Orlando Magic",
+        "Franz Wagner",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50766257",
+      "title": "Charlotte Hornets vs. Washington Wizards: Game Highlights",
+      "summary": "Charlotte Hornets vs. Washington Wizards: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50766257/game-highlights",
+      "publishedAt": "2026-12-13T03:04:51+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/0de9da32-5179-40ed-844a-f8ad677569e8/0de9da32-5179-40ed-844a-f8ad677569e8.jpg",
+      "author": "",
+      "categories": [
+        "Washington Wizards",
+        "Trae Young",
+        "SC4U - Full Highlight",
+        "NBA",
+        "Coby White",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Charlotte Hornets",
+        "Brandon Miller",
+        "Grayson Allen",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Charlotte Hornets @ Washington Wizards"
+      ]
+    },
+    {
+      "id": "50765392",
+      "title": "The Knicks take on the Heat at Kaseya Center.",
+      "summary": "The Knicks take on the Heat at Kaseya Center.",
+      "url": "https://www.espn.com/video/clip/_/id/50765392/the-knicks-take-heat-kaseya-center",
+      "publishedAt": "2026-12-13T01:11:57+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/ss_20261212_194138582_3788022/ss_20261212_194138582_3788022.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA"
+      ]
+    },
+    {
+      "id": "50765129",
+      "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+      "summary": "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
+      "publishedAt": "2026-12-13T00:35:25+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759241_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "Tobias Harris",
+        "news"
+      ]
+    },
+    {
+      "id": "50765291",
+      "title": "Milwaukee Bucks vs. Memphis Grizzlies: Game Highlights",
+      "summary": "Milwaukee Bucks vs. Memphis Grizzlies: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50765291/game-highlights",
+      "publishedAt": "2026-12-13T00:34:15+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/8bf4a94c-24d6-48d7-8c41-e8c1cd2fdd08/8bf4a94c-24d6-48d7-8c41-e8c1cd2fdd08.jpg",
+      "author": "",
+      "categories": [
+        "Cedric Coward",
+        "SC4U - Full Highlight",
+        "Memphis Grizzlies",
+        "NBA",
+        "Jaime Jaquez Jr",
+        "SC4U  - Eligible",
+        "Cam Spencer",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Milwaukee Bucks @ Memphis Grizzlies"
+      ]
+    },
+    {
+      "id": "50762210",
+      "title": "Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody",
+      "summary": "Draymond Green will miss a second consecutive game when the Warriors open a five-game road trip against the Cavaliers. Golden State says the forward has a right shoulder impingement.",
+      "url": "https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game",
+      "publishedAt": "2026-12-12T20:10:53+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753402_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "Draymond Green",
+        "Moses Moody",
+        "news",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50761975",
+      "title": "Mavs' Kyrie Irving has thumb fracture but won't need surgery",
+      "summary": "Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced.",
+      "url": "https://www.espn.com/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery",
+      "publishedAt": "2026-12-12T19:21:05+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1022/r1734397_2_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Dallas Mavericks",
+        "news",
+        "Kyrie Irving"
+      ]
+    },
+    {
+      "id": "50755458",
+      "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
+      "summary": "The NBA admitted it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, which Utah won with a 3-pointer before the final buzzer.",
+      "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
+      "publishedAt": "2026-12-12T18:53:15+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758841_600x400_3-2.jpg",
+      "author": "Dave McMenamin",
+      "categories": [
+        "news",
+        "NBA",
+        "Los Angeles Lakers",
+        "Utah Jazz",
+        "Jusuf Nurkic",
+        "Matisse Thybulle",
+        "Dave McMenamin"
+      ]
+    },
+    {
+      "id": "50761239",
+      "title": "Fantasy basketball adds and NBA bets: Wendell Carter Jr., Dillon Brooks stand out",
+      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50761239/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-12T18:00:22+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759059_1296x729_16-9.jpg",
+      "author": "Jim McCormick",
+      "categories": [
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Dillon Brooks",
+        "Bones Hyland",
+        "Brayden Burries",
+        "Wendell Carter Jr",
+        "Jim McCormick"
+      ]
+    },
+    {
+      "id": "50756601",
+      "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+      "summary": "NBA commissioner Adam Silver says the league's board of governors will meet next week to discuss the latest developments on the possible expansion to Las Vegas and Seattle in advance of a vote to approve a new franchise or franchises.",
+      "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+      "publishedAt": "2026-12-12T17:45:41+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758892_600x400_3-2.jpg",
+      "author": "Ben Golliver",
+      "categories": [
+        "news",
+        "NBA",
+        "Ben Golliver"
+      ]
+    },
+    {
+      "id": "50757102",
+      "title": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
+      "summary": "Spurs guard De'Aaron Fox was ruled out of the NBA Cup championship game after injuring his right hamstring in the third quarter.",
+      "url": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury",
+      "publishedAt": "2026-12-12T17:19:03+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758931_600x400_3-2.jpg",
+      "author": "Michael C. Wright",
+      "categories": [
+        "De'Aaron Fox",
+        "NBA",
+        "San Antonio Spurs",
+        "news",
+        "Michael C. Wright"
+      ]
+    },
+    {
+      "id": "50757826",
+      "title": "Luka Doncic gifts over 140 espresso machines to Lakers players and staff",
+      "summary": "The superstar guard was in a gift-giving mood on Friday.",
+      "url": "https://www.espn.com/nba/story/_/id/50757826/luka-doncic-espresso-machine-gifts-lakers",
+      "publishedAt": "2026-12-12T16:06:32+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758925_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "Los Angeles Lakers",
+        "Luka Doncic",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50758195",
+      "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+      "summary": "Jayson Tatum said the rafters at TD Garden are \"reserved for retired numbers and championships\" and is opposed to raising a banner to commemorate the Celtics' NBA Cup title.",
+      "url": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
+      "publishedAt": "2026-12-12T15:23:40+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1758930_600x400_3-2.jpg",
+      "author": "Ben Golliver",
+      "categories": [
+        "NBA",
+        "Boston Celtics",
+        "news",
+        "Jayson Tatum",
+        "Ben Golliver"
+      ]
+    },
     {
       "id": "50724364",
       "title": "Wetzel: Betting cases test leagues' fight against corruption",
@@ -33,38 +453,6 @@
         "Jayson Tatum",
         "Memphis Grizzlies",
         "Atlanta Hawks",
-        "Ben Golliver"
-      ]
-    },
-    {
-      "id": "50757102",
-      "title": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
-      "summary": "Spurs guard De'Aaron Fox was ruled out of the NBA Cup championship game after injuring his right hamstring in the third quarter Friday night.",
-      "url": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury",
-      "publishedAt": "2026-12-12T06:24:54+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1758931_600x400_3-2.jpg",
-      "author": "Michael C. Wright",
-      "categories": [
-        "De'Aaron Fox",
-        "NBA",
-        "San Antonio Spurs",
-        "news",
-        "Michael C. Wright"
-      ]
-    },
-    {
-      "id": "50758195",
-      "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
-      "summary": "Jayson Tatum said the rafters at TD Garden are \"reserved for retired numbers and championships\" and is opposed to raising a banner to commemorate the Celtics' NBA Cup title.",
-      "url": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
-      "publishedAt": "2026-12-12T06:13:37+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1758930_600x400_3-2.jpg",
-      "author": "Ben Golliver",
-      "categories": [
-        "NBA",
-        "Boston Celtics",
-        "news",
-        "Jayson Tatum",
         "Ben Golliver"
       ]
     },
@@ -122,38 +510,6 @@
         "nba highlight",
         "Fantasy NBA",
         "San Antonio Spurs @ Boston Celtics"
-      ]
-    },
-    {
-      "id": "50756601",
-      "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
-      "summary": "NBA commissioner Adam Silver said Friday that the league's board of governors will meet next week to discuss the latest developments on the possible expansion to Las Vegas and Seattle in advance of a vote to approve a new franchise or franchises.",
-      "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
-      "publishedAt": "2026-12-12T02:37:15+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1758892_600x400_3-2.jpg",
-      "author": "Ben Golliver",
-      "categories": [
-        "news",
-        "NBA",
-        "Ben Golliver"
-      ]
-    },
-    {
-      "id": "50755458",
-      "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
-      "summary": "The NBA admits it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the final buzzer.",
-      "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
-      "publishedAt": "2026-12-12T01:33:05+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758841_600x400_3-2.jpg",
-      "author": "Dave McMenamin",
-      "categories": [
-        "news",
-        "NBA",
-        "Los Angeles Lakers",
-        "Utah Jazz",
-        "Jusuf Nurkic",
-        "Matisse Thybulle",
-        "Dave McMenamin"
       ]
     },
     {
@@ -318,266 +674,6 @@
         "Jordan Poole",
         "Michael Porter Jr",
         "Terance Mann"
-      ]
-    },
-    {
-      "id": "50747479",
-      "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
-      "summary": "We determine the on-court impact, financial implications and beyond as the league barrels toward the Feb. 11 trade deadline.",
-      "url": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
-      "publishedAt": "2026-12-11T13:38:47+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758497_608x342_16-9.jpg",
-      "author": "Zach Kram",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "New Orleans Pelicans",
-        "Brooklyn Nets",
-        "Michael Porter Jr",
-        "Jordan Poole",
-        "Trey Murphy III",
-        "Terance Mann",
-        "Zach Kram"
-      ]
-    },
-    {
-      "id": "50433531",
-      "title": "NBA trade tracker: Every deal of the 2026-27 season",
-      "summary": "Here's every trade of the 2026-27 season ahead of the Feb. 11 trade deadline.",
-      "url": "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
-      "publishedAt": "2026-12-11T12:54:12+00:00",
-      "image": "https://a.espncdn.com/photo/2025/0318/r1465866_608x342_16-9.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "nba trade deadline"
-      ]
-    },
-    {
-      "id": "50744079",
-      "title": "Why a return to the NBA Cup Finals is step one for the Spurs",
-      "summary": "The Spurs are back in the NBA Cup final and they're ready to amend unfinished business.",
-      "url": "https://www.espn.com/nba/story/_/id/50744079/spurs-nba-cup-final-prize-money-revenge",
-      "publishedAt": "2026-12-11T12:22:58+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758366_1296x729_16-9.jpg",
-      "author": "Michael C. Wright",
-      "categories": [
-        "NBA",
-        "San Antonio Spurs",
-        "Victor Wembanyama",
-        "David Jones Garcia",
-        "Devin Vassell",
-        "Keldon Johnson",
-        "Harrison Barnes",
-        "Dylan Harper",
-        "Julian Champagnie",
-        "Michael C. Wright"
-      ]
-    },
-    {
-      "id": "50745002",
-      "title": "NBA betting: Should you bet on the Spurs, Celtics to also make the NBA Finals?",
-      "summary": "Andre Snellings looks at what recent history indicates and how it should impact NBA Cup Final betting.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50745002/betting-nba-cup-finals-spurs-celtics-futures-advice",
-      "publishedAt": "2026-12-11T11:47:33+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758375_1296x729_16-9.jpg",
-      "author": "Andre Snellings",
-      "categories": [
-        "Sports Betting",
-        "news – sports betting",
-        "news - nba",
-        "NBA",
-        "Boston Celtics",
-        "San Antonio Spurs",
-        "Andre Snellings"
-      ]
-    },
-    {
-      "id": "50749985",
-      "title": "Lakers' late-game woes resurface in last-minute collapse against lowly Jazz",
-      "summary": "Undone by costly turnovers and missed free throws, the Lakers blew an 18-point second-half lead and a six-point cushion in the final minute against the Jazz.",
-      "url": "https://www.espn.com/nba/story/_/id/50749985/lakers-late-game-woes-resurface-stunning-collapse-vs-jazz",
-      "publishedAt": "2026-12-11T08:26:31+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758567_600x400_3-2.jpg",
-      "author": "Dave McMenamin",
-      "categories": [
-        "NBA",
-        "Los Angeles Lakers",
-        "news",
-        "Utah Jazz",
-        "Dave McMenamin"
-      ]
-    },
-    {
-      "id": "50748959",
-      "title": "Nets acquiring Trey Murphy, Jordan Poole from Pelicans for Michael Porter, Terance Mann, two 1st-rounders, sources say",
-      "summary": "The Nets are trading Michael Porter Jr., Terance Mann, two first-rounders and two second-rounders to the Pelicans for Trey Murphy III and Jordan Poole, sources said.",
-      "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
-      "publishedAt": "2026-12-11T06:42:51+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758559_600x400_3-2.jpg",
-      "author": "Shams Charania",
-      "categories": [
-        "NBA",
-        "Brooklyn Nets",
-        "New Orleans Pelicans",
-        "Michael Porter Jr",
-        "Terance Mann",
-        "Trey Murphy III",
-        "Jordan Poole",
-        "news",
-        "Shams Charania"
-      ]
-    },
-    {
-      "id": "50749306",
-      "title": "Utah Jazz vs. Los Angeles Lakers: Game Highlights",
-      "summary": "Utah Jazz vs. Los Angeles Lakers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50749306/game-highlights",
-      "publishedAt": "2026-12-11T06:31:13+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/1793e35a-5c8d-464f-864b-803f675c112a/1793e35a-5c8d-464f-864b-803f675c112a.jpg",
-      "author": "",
-      "categories": [
-        "Utah Jazz",
-        "Los Angeles Lakers",
-        "SC4U - Full Highlight",
-        "Austin Reaves",
-        "NBA",
-        "SC4U  - Eligible",
-        "Keyonte George",
-        "5 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Utah Jazz @ Los Angeles Lakers"
-      ]
-    },
-    {
-      "id": "50749249",
-      "title": "Minnesota Timberwolves vs. Sacramento Kings: Game Highlights",
-      "summary": "Minnesota Timberwolves vs. Sacramento Kings: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50749249/game-highlights",
-      "publishedAt": "2026-12-11T06:30:57+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/f367a3c5-8d60-4249-8e98-37ccfcba7773/f367a3c5-8d60-4249-8e98-37ccfcba7773.jpg",
-      "author": "",
-      "categories": [
-        "Darius Acuff Jr",
-        "Minnesota Timberwolves",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Bones Hyland",
-        "De'Andre Hunter",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Minnesota Timberwolves @ Sacramento Kings"
-      ]
-    },
-    {
-      "id": "50423627",
-      "title": "2026-27 NBA trade grades: Michael Porter Jr., Jalen Green and more deals",
-      "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix.",
-      "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-      "publishedAt": "2026-12-11T06:14:41+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754887_608x342_16-9.jpg",
-      "author": "Zach Kram",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "Oklahoma City Thunder",
-        "Sacramento Kings",
-        "New Orleans Pelicans",
-        "Phoenix Suns",
-        "Zach Kram"
-      ]
-    },
-    {
-      "id": "50749432",
-      "title": "Houston Rockets vs. LA Clippers: Game Highlights",
-      "summary": "Houston Rockets vs. LA Clippers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50749432/game-highlights",
-      "publishedAt": "2026-12-11T06:11:58+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/96f56728-4ae9-44e9-a36a-afdab953cecb/96f56728-4ae9-44e9-a36a-afdab953cecb.jpg",
-      "author": "",
-      "categories": [
-        "Kevin Durant",
-        "Houston Rockets",
-        "SC4U - Full Highlight",
-        "Darius Garland",
-        "Marcus Smart",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "LA Clippers",
-        "Derrick Jones Jr",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Houston Rockets @ LA Clippers"
-      ]
-    },
-    {
-      "id": "50749194",
-      "title": "Sixers match season low in loss to short-handed Pistons",
-      "summary": "The Sixers tied their season low in points in the 110-93 loss to the short-handed Pistons.",
-      "url": "https://www.espn.com/nba/story/_/id/50749194/sixers-match-season-low-loss-short-handed-pistons",
-      "publishedAt": "2026-12-11T06:08:56+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758561_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "news",
-        "NBA",
-        "Philadelphia 76ers",
-        "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50749279",
-      "title": "SVP does his best to break down trade between Nets, Pelicans",
-      "summary": "SVP does his best to break down trade between Nets, Pelicans",
-      "url": "https://www.espn.com/video/clip/_/id/50749279/svp-does-best-break-trade-nets-pelicans",
-      "publishedAt": "2026-12-11T06:03:40+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_005118094_378565058/ss_20261211_005118094_378565058.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Michael Porter Jr",
-        "Terance Mann",
-        "Jordan Poole",
-        "Trey Murphy III",
-        "New Orleans Pelicans",
-        "Brooklyn Nets",
-        "SportsCenter with Scott Van Pelt",
-        "Scott Van Pelt"
-      ]
-    },
-    {
-      "id": "50749212",
-      "title": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
-      "summary": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50749212/game-highlights",
-      "publishedAt": "2026-12-11T05:39:06+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/6b62d523-467f-448e-a112-dca9253edd4e/6b62d523-467f-448e-a112-dca9253edd4e.jpg",
-      "author": "",
-      "categories": [
-        "Stephen Curry",
-        "DeMar DeRozan",
-        "Denver Nuggets",
-        "Yaxel Lendeborg",
-        "SC4U - Full Highlight",
-        "Golden State Warriors",
-        "NBA",
-        "Nikola Jokic",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Denver Nuggets @ Golden State Warriors"
       ]
     }
   ]
