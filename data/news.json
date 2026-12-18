@@ -1,14 +1,107 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-17T19:44:46.258335+00:00",
+  "updatedAt": "2026-12-18T00:34:19.592039+00:00",
   "articles": [
+    {
+      "id": "50789886",
+      "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
+      "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.",
+      "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+      "publishedAt": "2026-12-17T23:06:41+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1214/nba_clippers-kawhi-nba_16x9.jpg",
+      "author": "Baxter Holmes and Don Van Natta Jr.",
+      "categories": [
+        "NBA",
+        "Kawhi Leonard",
+        "LA Clippers",
+        "Toronto Raptors",
+        "Baxter Holmes",
+        "Don Van Natta Jr."
+      ]
+    },
+    {
+      "id": "50811668",
+      "title": "Raptors' Leonard out two months after undergoing knee procedure",
+      "summary": "Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday.",
+      "url": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure",
+      "publishedAt": "2026-12-17T22:42:12+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1025/r1736163_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "news",
+        "NBA",
+        "Toronto Raptors",
+        "Kawhi Leonard",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50812658",
+      "title": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+      "summary": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+      "url": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters",
+      "publishedAt": "2026-12-17T22:40:04+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "fantasy",
+        "Fantasy NBA",
+        "Shams Charania",
+        "Brian Windhorst",
+        "NBA Today"
+      ]
+    },
+    {
+      "id": "50812648",
+      "title": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
+      "summary": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
+      "url": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers",
+      "publishedAt": "2026-12-17T22:38:13+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173000738_37952431055/ss_20261217_173000738_37952431055.jpg",
+      "author": "",
+      "categories": [
+        "Toronto Raptors",
+        "2 Star Rating",
+        "NBA",
+        "Kawhi Leonard",
+        "LA Clippers",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Verts - Exclude Content"
+      ]
+    },
+    {
+      "id": "50812002",
+      "title": "Sources: NBA proposes part of expansion draft structure",
+      "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+      "publishedAt": "2026-12-17T22:29:58+00:00",
+      "image": "https://a.espncdn.com/photo/2025/0625/r1510913_2_1296x729_16-9.jpg",
+      "author": "Ben Golliver",
+      "categories": [
+        "Carter Bryant",
+        "Jayden Quaintance",
+        "Tarris Reed Jr",
+        "Jaylin Williams",
+        "Jared McCain",
+        "Bennett Stirtz",
+        "San Antonio Spurs",
+        "Oklahoma City Thunder",
+        "NBA",
+        "NBA Draft",
+        "news",
+        "Ben Golliver"
+      ]
+    },
     {
       "id": "50028196",
       "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
       "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
       "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "publishedAt": "2026-12-17T19:26:41+00:00",
+      "publishedAt": "2026-12-17T20:37:44+00:00",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761052_608x342_16-9.jpg",
       "author": "ESPN staff",
       "categories": [
@@ -94,23 +187,6 @@
         "Aaron Gordon",
         "Rui Hachimura",
         "Keaton Wagler"
-      ]
-    },
-    {
-      "id": "50789886",
-      "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
-      "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.",
-      "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
-      "publishedAt": "2026-12-17T16:47:49+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1214/nba_clippers-kawhi-nba_16x9.jpg",
-      "author": "Baxter Holmes and Don Van Natta Jr.",
-      "categories": [
-        "NBA",
-        "Kawhi Leonard",
-        "LA Clippers",
-        "Toronto Raptors",
-        "Baxter Holmes",
-        "Don Van Natta Jr."
       ]
     },
     {
@@ -526,70 +602,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Dallas Mavericks @ Brooklyn Nets"
-      ]
-    },
-    {
-      "id": "50805185",
-      "title": "Pistons' Jalen Duren returns from 23-game absence on minutes limit",
-      "summary": "Pistons star Jalen Duren played 17 minutes and hit his first career 3-pointer in his return from a 23-game absence due to a hamstring injury.",
-      "url": "https://www.espn.com/nba/story/_/id/50805185/pistons-duren-returns-23-game-absence-minutes-limit",
-      "publishedAt": "2026-12-17T03:17:16+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761035_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Detroit Pistons",
-        "news",
-        "Jalen Duren"
-      ]
-    },
-    {
-      "id": "50805391",
-      "title": "San Antonio Spurs vs. Toronto Raptors: Game Highlights",
-      "summary": "San Antonio Spurs vs. Toronto Raptors: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50805391/game-highlights",
-      "publishedAt": "2026-12-17T03:10:40+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/d86d1281-4a3c-4c44-ab3c-3c5ac3841c38/d86d1281-4a3c-4c44-ab3c-3c5ac3841c38.jpg",
-      "author": "",
-      "categories": [
-        "Jakob Poeltl",
-        "San Antonio Spurs",
-        "Victor Wembanyama",
-        "Toronto Raptors",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Stephon Castle",
-        "Julian Champagnie",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "San Antonio Spurs @ Toronto Raptors"
-      ]
-    },
-    {
-      "id": "50805272",
-      "title": "Celtics take down Wizards for 7th straight win",
-      "summary": "Celtics take down Wizards for 7th straight win",
-      "url": "https://www.espn.com/video/clip/_/id/50805272/celtics-take-wizards-7th-straight-win",
-      "publishedAt": "2026-12-17T02:57:55+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/9ad89a20-3b52-431d-9e36-c5ca431f50cc/9ad89a20-3b52-431d-9e36-c5ca431f50cc.jpg",
-      "author": "",
-      "categories": [
-        "Jayson Tatum",
-        "Washington Wizards",
-        "Boston Celtics",
-        "Sam Hauser",
-        "Kyshawn George",
-        "NBA",
-        "Anthony Davis",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "SC4U - Full Highlight",
-        "SC4U  - Eligible",
-        "Washington Wizards @ Boston Celtics"
       ]
     }
   ]
