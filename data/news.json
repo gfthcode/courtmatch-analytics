@@ -1,8 +1,148 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-18T00:34:19.592039+00:00",
+  "updatedAt": "2026-12-18T09:35:27.975470+00:00",
   "articles": [
+    {
+      "id": "50816045",
+      "title": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+      "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
+      "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+      "publishedAt": "2026-12-18T06:17:51+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761499_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "Joel Embiid",
+        "news",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50814632",
+      "title": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
+      "summary": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
+      "publishedAt": "2026-12-18T06:11:31+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/60ac26a5e0984d2b8179438810a83e9771/60ac26a5e0984d2b8179438810a83e9771.jpg",
+      "author": "",
+      "categories": [
+        "Philadelphia 76ers",
+        "Dallas Mavericks",
+        "SC4U - Full Highlight",
+        "NBA",
+        "VJ Edgecombe",
+        "SC4U  - Eligible",
+        "Tyrese Maxey",
+        "Joel Embiid",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Dallas Mavericks @ Philadelphia 76ers"
+      ]
+    },
+    {
+      "id": "50815512",
+      "title": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+      "summary": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815512/game-highlights",
+      "publishedAt": "2026-12-18T04:39:49+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/04615f88-ccab-43a0-8e31-bbb4e4851caf/04615f88-ccab-43a0-8e31-bbb4e4851caf.jpg",
+      "author": "",
+      "categories": [
+        "Nickeil Alexander-Walker",
+        "Jamal Murray",
+        "Denver Nuggets",
+        "Atlanta Hawks",
+        "Corey Kispert",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Atlanta Hawks @ Denver Nuggets"
+      ]
+    },
+    {
+      "id": "50812002",
+      "title": "Sources: NBA proposes part of expansion draft structure",
+      "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+      "publishedAt": "2026-12-18T03:53:51+00:00",
+      "image": "https://a.espncdn.com/photo/2025/0625/r1510913_2_1296x729_16-9.jpg",
+      "author": "Ben Golliver",
+      "categories": [
+        "Carter Bryant",
+        "Jayden Quaintance",
+        "Tarris Reed Jr",
+        "Jaylin Williams",
+        "Jared McCain",
+        "Bennett Stirtz",
+        "San Antonio Spurs",
+        "Oklahoma City Thunder",
+        "NBA",
+        "NBA Draft",
+        "news",
+        "Ben Golliver"
+      ]
+    },
+    {
+      "id": "50814666",
+      "title": "Portland Trail Blazers vs. Indiana Pacers: Game Highlights",
+      "summary": "Portland Trail Blazers vs. Indiana Pacers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814666/game-highlights",
+      "publishedAt": "2026-12-18T02:45:19+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/cddf0ae0-1f1b-43d9-8b17-b92f82763185/cddf0ae0-1f1b-43d9-8b17-b92f82763185.jpg",
+      "author": "",
+      "categories": [
+        "Deni Avdija",
+        "Pascal Siakam",
+        "Ja Morant",
+        "Portland Trail Blazers",
+        "Indiana Pacers",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Aaron Nesmith",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Portland Trail Blazers @ Indiana Pacers"
+      ]
+    },
+    {
+      "id": "50814303",
+      "title": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
+      "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.",
+      "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+      "publishedAt": "2026-12-18T02:24:40+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761412_2_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Denver Nuggets",
+        "Aaron Gordon",
+        "news"
+      ]
+    },
+    {
+      "id": "50813789",
+      "title": "NBA to hold preseason games in Doha amid Europe league ambitions",
+      "summary": "The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European league.",
+      "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
+      "publishedAt": "2026-12-18T02:08:00+00:00",
+      "image": "https://a.espncdn.com/photo/2022/1206/r1103138_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA"
+      ]
+    },
     {
       "id": "50789886",
       "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
@@ -71,29 +211,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50812002",
-      "title": "Sources: NBA proposes part of expansion draft structure",
-      "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
-      "publishedAt": "2026-12-17T22:29:58+00:00",
-      "image": "https://a.espncdn.com/photo/2025/0625/r1510913_2_1296x729_16-9.jpg",
-      "author": "Ben Golliver",
-      "categories": [
-        "Carter Bryant",
-        "Jayden Quaintance",
-        "Tarris Reed Jr",
-        "Jaylin Williams",
-        "Jared McCain",
-        "Bennett Stirtz",
-        "San Antonio Spurs",
-        "Oklahoma City Thunder",
-        "NBA",
-        "NBA Draft",
-        "news",
-        "Ben Golliver"
       ]
     },
     {
@@ -212,29 +329,6 @@
         "Jalen Green",
         "Dejounte Murray",
         "Zach Kram"
-      ]
-    },
-    {
-      "id": "50805584",
-      "title": "Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn",
-      "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
-      "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-      "publishedAt": "2026-12-17T16:22:52+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0928/r1723075_600x400_3-2.jpg",
-      "author": "Shams Charania and Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Denver Nuggets",
-        "LA Clippers",
-        "Aaron Gordon",
-        "Zeke Nnaji",
-        "Kris Dunn",
-        "Derrick Jones Jr",
-        "Rui Hachimura",
-        "nba trade deadline",
-        "Shams Charania",
-        "Anthony Slater"
       ]
     },
     {
@@ -377,23 +471,6 @@
       ]
     },
     {
-      "id": "50805800",
-      "title": "Luka Doncic returns to Lakers with 31-point first quarter vs. Timberwolves",
-      "summary": "Luka Doncic had a historic return to the Lakers lineup Wednesday, personally outscoring the Timberwolves 31-30 in the first quarter.",
-      "url": "https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves",
-      "publishedAt": "2026-12-17T08:10:00+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761047_600x400_3-2.jpg",
-      "author": "Dave McMenamin",
-      "categories": [
-        "news",
-        "NBA",
-        "Los Angeles Lakers",
-        "Minnesota Timberwolves",
-        "Luka Doncic",
-        "Dave McMenamin"
-      ]
-    },
-    {
       "id": "50806895",
       "title": "Shams breaks down details of Aaron Gordon's trade from Nuggets to Clippers",
       "summary": "Shams breaks down details of Aaron Gordon's trade from Nuggets to Clippers",
@@ -493,115 +570,6 @@
         "nba highlight",
         "Fantasy NBA",
         "New York Knicks @ New Orleans Pelicans"
-      ]
-    },
-    {
-      "id": "50805857",
-      "title": "Utah Jazz vs. Chicago Bulls: Game Highlights",
-      "summary": "Utah Jazz vs. Chicago Bulls: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50805857/game-highlights",
-      "publishedAt": "2026-12-17T03:59:01+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/ca87f193-0cd5-4d04-bd57-567a139b1fee/ca87f193-0cd5-4d04-bd57-567a139b1fee.jpg",
-      "author": "",
-      "categories": [
-        "Utah Jazz",
-        "SC4U - Full Highlight",
-        "Chicago Bulls",
-        "NBA",
-        "Matas Buzelis",
-        "SC4U  - Eligible",
-        "Keyonte George",
-        "Josh Giddey",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Utah Jazz @ Chicago Bulls"
-      ]
-    },
-    {
-      "id": "50433531",
-      "title": "NBA trade tracker: Every deal of the 2026-27 season",
-      "summary": "Here's every trade of the 2026-27 season ahead of the Feb. 11 trade deadline.",
-      "url": "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
-      "publishedAt": "2026-12-17T03:55:15+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761057_608x342_16-9.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "nba trade deadline"
-      ]
-    },
-    {
-      "id": "50805886",
-      "title": "Miami Heat vs. Memphis Grizzlies: Game Highlights",
-      "summary": "Miami Heat vs. Memphis Grizzlies: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50805886/game-highlights",
-      "publishedAt": "2026-12-17T03:49:53+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/fcb1cafb-5a88-4c76-b6d9-d829bc56a43e/fcb1cafb-5a88-4c76-b6d9-d829bc56a43e.jpg",
-      "author": "",
-      "categories": [
-        "Miami Heat",
-        "Zach Edey",
-        "Cedric Coward",
-        "Giannis Antetokounmpo",
-        "SC4U - Full Highlight",
-        "Memphis Grizzlies",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Bam Adebayo",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Miami Heat @ Memphis Grizzlies"
-      ]
-    },
-    {
-      "id": "50805781",
-      "title": "Sacramento Kings vs. Oklahoma City Thunder: Game Highlights",
-      "summary": "Sacramento Kings vs. Oklahoma City Thunder: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50805781/game-highlights",
-      "publishedAt": "2026-12-17T03:36:59+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/dcad395f-afe5-4755-a273-54dcbf68c5e7/dcad395f-afe5-4755-a273-54dcbf68c5e7.jpg",
-      "author": "",
-      "categories": [
-        "Zach LaVine",
-        "Ajay Mitchell",
-        "Oklahoma City Thunder",
-        "SC4U - Full Highlight",
-        "Precious Achiuwa",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Shai Gilgeous-Alexander",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Sacramento Kings @ Oklahoma City Thunder"
-      ]
-    },
-    {
-      "id": "50805461",
-      "title": "Dallas Mavericks vs. Brooklyn Nets: Game Highlights",
-      "summary": "Dallas Mavericks vs. Brooklyn Nets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50805461/game-highlights",
-      "publishedAt": "2026-12-17T03:18:23+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/ff10e179-819b-4c0e-9b36-3e6517eeb55d/ff10e179-819b-4c0e-9b36-3e6517eeb55d.jpg",
-      "author": "",
-      "categories": [
-        "Caleb Martin",
-        "Dallas Mavericks",
-        "Julius Randle",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "Cooper Flagg",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Dallas Mavericks @ Brooklyn Nets"
       ]
     }
   ]
