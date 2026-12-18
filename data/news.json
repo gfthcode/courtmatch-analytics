@@ -1,8 +1,117 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-18T17:42:58.362962+00:00",
+  "updatedAt": "2026-12-18T21:58:40.174839+00:00",
   "articles": [
+    {
+      "id": "50820071",
+      "title": "Does high usage equal high fantasy points? How play styles affect production",
+      "summary": "Andre looks at which players turn high usage into fantasy points, and how to spot the players likely to improve.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50820071/fantasy-basketball-usage-rate-points-player-doncic",
+      "publishedAt": "2026-12-18T20:45:58+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761684_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Andre Snellings"
+      ]
+    },
+    {
+      "id": "50820283",
+      "title": "Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain",
+      "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
+      "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
+      "publishedAt": "2026-12-18T20:16:55+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1760994_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "news",
+        "NBA",
+        "Indiana Pacers",
+        "Tyrese Haliburton",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50820370",
+      "title": "What do the Pacers do with Tyrese Haliburton missing extended time?",
+      "summary": "What do the Pacers do with Tyrese Haliburton missing extended time?",
+      "url": "https://www.espn.com/video/clip/_/id/50820370/what-do-pacers-do-tyrese-haliburton-missing-extended",
+      "publishedAt": "2026-12-18T20:16:37+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/ss_20261218_151144009_3796330/ss_20261218_151144009_3796330.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Fantasy NBA",
+        "Tyrese Haliburton",
+        "Indiana Pacers",
+        "Verts - Exclude Content",
+        "NBA Today"
+      ]
+    },
+    {
+      "id": "50817835",
+      "title": "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+      "summary": "André Snellings breaks down Friday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50817835/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-18T17:57:37+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761625_576x324_16-9.jpg",
+      "author": "André Snellings",
+      "categories": [
+        "Fantasy NBA",
+        "fantasy",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Aday Mara",
+        "Neemias Queta",
+        "Jalen Suggs",
+        "Brayden Burries",
+        "Austin Reaves",
+        "Luka Doncic",
+        "Cedric Coward",
+        "Andre Snellings"
+      ]
+    },
+    {
+      "id": "49960162",
+      "title": "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+      "summary": "Updated fantasy basketball rankings for points leagues: Wemby is No. 1, Clippers/Nuggets trade shakes things up.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/49960162/fantasy-basketball-points-league-rankings-2026-27-nba-season",
+      "publishedAt": "2026-12-18T17:50:43+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761269_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Fantasy NBA",
+        "Andre Snellings",
+        "NBA"
+      ]
+    },
+    {
+      "id": "49959975",
+      "title": "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5",
+      "summary": "Updated fantasy basketball rankings for H2H category and roto leagues reflect Donovan Mitchell's across-the-board contributions.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season",
+      "publishedAt": "2026-12-18T17:49:12+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761276_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "news - fantasy",
+        "Fantasy NBA",
+        "NBA",
+        "Nikola Jokic",
+        "Victor Wembanyama",
+        "Donovan Mitchell",
+        "Andre Snellings"
+      ]
+    },
     {
       "id": "50028196",
       "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
@@ -334,40 +443,6 @@
       ]
     },
     {
-      "id": "49960162",
-      "title": "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
-      "summary": "Updated fantasy basketball rankings for points leagues: Wemby is No. 1, Clippers/Nuggets trade shakes things up.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/49960162/fantasy-basketball-points-league-rankings-2026-27-nba-season",
-      "publishedAt": "2026-12-17T19:12:47+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761269_1296x729_16-9.jpg",
-      "author": "Andre Snellings",
-      "categories": [
-        "news - fantasy",
-        "news - fantasy basketball",
-        "Fantasy NBA",
-        "Andre Snellings",
-        "NBA"
-      ]
-    },
-    {
-      "id": "49959975",
-      "title": "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5",
-      "summary": "Updated fantasy basketball rankings for H2H category and roto leagues reflect Donovan Mitchell's across-the-board contributions.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season",
-      "publishedAt": "2026-12-17T19:07:38+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761276_1296x729_16-9.jpg",
-      "author": "Andre Snellings",
-      "categories": [
-        "news - fantasy",
-        "Fantasy NBA",
-        "NBA",
-        "Nikola Jokic",
-        "Victor Wembanyama",
-        "Donovan Mitchell",
-        "Andre Snellings"
-      ]
-    },
-    {
       "id": "50800784",
       "title": "Fantasy adds, NBA bets to make for Thursday: Flemings, Nesmith poised for bigger roles",
       "summary": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
@@ -602,52 +677,6 @@
         "Los Angeles Lakers",
         "2 Star Rating",
         "NBA"
-      ]
-    },
-    {
-      "id": "50806591",
-      "title": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-      "summary": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50806591/game-highlights",
-      "publishedAt": "2026-12-17T05:22:40+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/4f353844-c793-4d32-ae1f-d0b380fdcebc/4f353844-c793-4d32-ae1f-d0b380fdcebc.jpg",
-      "author": "",
-      "categories": [
-        "Luka Doncic",
-        "Minnesota Timberwolves",
-        "LaMelo Ball",
-        "Los Angeles Lakers",
-        "Austin Reaves",
-        "NBA",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "SC4U - Full Highlight",
-        "SC4U  - Eligible",
-        "Los Angeles Lakers @ Minnesota Timberwolves"
-      ]
-    },
-    {
-      "id": "50806066",
-      "title": "Milwaukee Bucks vs. Houston Rockets: Game Highlights",
-      "summary": "Milwaukee Bucks vs. Houston Rockets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50806066/game-highlights",
-      "publishedAt": "2026-12-17T04:22:35+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/9c150387-c12b-43c0-bbf5-dd931dd4401a/9c150387-c12b-43c0-bbf5-dd931dd4401a.jpg",
-      "author": "",
-      "categories": [
-        "Kevin Durant",
-        "Jabari Smith Jr",
-        "Houston Rockets",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Brayden Burries",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Milwaukee Bucks @ Houston Rockets"
       ]
     }
   ]
