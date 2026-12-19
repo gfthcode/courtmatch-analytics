@@ -53,6 +53,7 @@ export async function writeDuels({ root, dist, base, publicUrl, restoreScript })
       const t = (zh, english) => en ? english : zh;
       const path = pathFor(pair, en);
       const url = publicUrl + path;
+      const cardHost = en ? 'https://nucleus-cards.vercel.app' : 'https://nucleus-cards-gfthcode.netlify.app';
       const preview = (pair.slug.slice(0, -1) || 'courtmatch') + '-preview.png';
       const short = en ? pair.en : pair.zh;
       const title = short.join(' vs ') + ' · ' + t('NBA 双向对位', 'NBA head-to-head') + ' | CourtMatch';
@@ -136,7 +137,7 @@ export async function writeDuels({ root, dist, base, publicUrl, restoreScript })
   <p>${escape(updated)} · ${t('球员资料仍有映射缺口。对位数据只描述样本，不能单独衡量防守能力。', 'Player mapping is incomplete. These samples alone cannot measure defensive ability.')}</p></div>
   <div class="sources"><a href="${base}data/manifest.json">${t('数据清单', 'Manifest')} ↗</a>
   <a href="${base}methodology/">${t('指标口径','Methodology')} ↗</a>
-  ${pair === pairs[0] ? '<a href="https://nucleus-cards.vercel.app/examples/asking-vs-sold">' + t('文班亚马球星卡示例','Wembanyama card demo') + ' ↗</a>' : ''}</div>
+  ${pair === pairs[0] ? '<a href="' + cardHost + '/examples/asking-vs-sold">' + t('文班亚马球星卡示例','Wembanyama card demo') + ' ↗</a>' : ''}</div>
 </footer>
 </main>
 <script>${js}</script>

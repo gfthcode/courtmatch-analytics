@@ -16,7 +16,7 @@ Compare how two NBA players scored against each other on offense. Switch between
 
 **数据质量警告**　当前快照仍有球员 ID 与位置映射缺口。每百对位回合得分按得分 ÷ 对位回合 × 100 计算。请结合样本量解读，单个对位无法说明球员整体防守水平。
 
-If the comparisons are useful, **Star** this repository to find it again. For a companion example, [compare a Wembanyama rookie card listing with two demo sales](https://nucleus-cards.vercel.app/examples/asking-vs-sold).
+If the comparisons are useful, **Star** this repository to find it again. For a companion example, [compare a Wembanyama rookie card listing with two demo sales](https://nucleus-cards.vercel.app/examples/asking-vs-sold) · [球星卡示例备用入口](https://nucleus-cards-gfthcode.netlify.app/examples/asking-vs-sold).
 
 ## Run the site locally
 
