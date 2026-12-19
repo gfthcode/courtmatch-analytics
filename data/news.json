@@ -1,30 +1,52 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-19T12:05:41.051338+00:00",
+  "updatedAt": "2026-12-19T17:04:11.195304+00:00",
   "articles": [
     {
-      "id": "50825914",
-      "title": "Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte",
-      "summary": "Naz Reid has been at the center of rampant trade speculation in the past week, but the Hornets' veteran forward says he would prefer to stay in Charlotte.",
-      "url": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets",
-      "publishedAt": "2026-12-19T11:23:03+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761893_1296x729_16-9.jpg",
+      "id": "50827607",
+      "title": "Fantasy basketball adds, NBA bets: Jalen Suggs, Quentin Grimes are top streamers",
+      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50827607/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-19T16:43:11+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761962_2_1296x729_16-9.jpg",
+      "author": "Jim McCormick",
+      "categories": [
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Isaac Okoro",
+        "Kingston Flemings",
+        "Quentin Grimes",
+        "Santi Aldama",
+        "Jalen Suggs",
+        "Jim McCormick"
+      ]
+    },
+    {
+      "id": "50824076",
+      "title": "Lakers' Matisse Thybulle misses second half vs. Wolves with right knee contusion",
+      "summary": "Lakers forward Matisse Thybulle suffered a right knee contusion and missed the second half of Friday's win over the Timberwolves.",
+      "url": "https://www.espn.com/nba/story/_/id/50824076/lakers-matisse-thybulle-injures-knee-win-timberwolves",
+      "publishedAt": "2026-12-19T14:40:45+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1019/r1733118_600x400_3-2.jpg",
       "author": "",
       "categories": [
         "NBA",
-        "Charlotte Hornets",
-        "Naz Reid",
-        "news",
-        "nba trade deadline"
+        "Los Angeles Lakers",
+        "Matisse Thybulle",
+        "news"
       ]
     },
     {
       "id": "50825105",
       "title": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-      "summary": "The starting five for the New York Knicks, long a source of championship strength for the franchise, was called out Friday night, after coach Mike Brown watched his club lose to the short-handed Washington Wizards 108-105.",
+      "summary": "The Knicks' starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to the short-handed Wizards.",
       "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
-      "publishedAt": "2026-12-19T07:47:53+00:00",
+      "publishedAt": "2026-12-19T14:17:05+00:00",
       "image": "https://a.espncdn.com/photo/2026/1219/r1761876_600x600_1-1.jpg",
       "author": "Vincent Goodwill",
       "categories": [
@@ -33,6 +55,37 @@
         "Washington Wizards",
         "New York Knicks",
         "Vincent Goodwill"
+      ]
+    },
+    {
+      "id": "50822800",
+      "title": "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury",
+      "summary": "Already thin entering Friday's game against the Hornets, the Thunder lost guard Ajay Mitchell to an apparent left leg injury late in the second quarter.",
+      "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury",
+      "publishedAt": "2026-12-19T13:38:47+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761820_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Oklahoma City Thunder",
+        "Ajay Mitchell",
+        "news"
+      ]
+    },
+    {
+      "id": "50825914",
+      "title": "Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte",
+      "summary": "Naz Reid has been at the center of rampant trade speculation in the past week, but the Hornets' veteran forward says he would prefer to stay in Charlotte.",
+      "url": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets",
+      "publishedAt": "2026-12-19T13:06:03+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761893_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Charlotte Hornets",
+        "Naz Reid",
+        "news",
+        "nba trade deadline"
       ]
     },
     {
@@ -169,21 +222,6 @@
       ]
     },
     {
-      "id": "50822800",
-      "title": "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury",
-      "summary": "Already thin entering Friday's game against Charlotte, the Thunder lost guard Ajay Mitchell to an apparent left leg injury late in the second quarter.",
-      "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury",
-      "publishedAt": "2026-12-19T04:35:00+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761820_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Oklahoma City Thunder",
-        "Ajay Mitchell",
-        "news"
-      ]
-    },
-    {
       "id": "50823655",
       "title": "Chicago Bulls vs. San Antonio Spurs: Game Highlights",
       "summary": "Chicago Bulls vs. San Antonio Spurs: Game Highlights",
@@ -231,21 +269,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Los Angeles Lakers @ Minnesota Timberwolves"
-      ]
-    },
-    {
-      "id": "50824076",
-      "title": "Lakers' Matisse Thybulle misses second half vs. Wolves with right knee contusion",
-      "summary": "Lakers forward Matisse Thybulle suffered a right knee contusion and missed the second half in Friday's win over the Wolves.",
-      "url": "https://www.espn.com/nba/story/_/id/50824076/lakers-matisse-thybulle-injures-knee-win-timberwolves",
-      "publishedAt": "2026-12-19T04:23:04+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1019/r1733118_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Los Angeles Lakers",
-        "Matisse Thybulle",
-        "news"
       ]
     },
     {
@@ -504,22 +527,6 @@
         "news - fantasy basketball",
         "news - nba",
         "Andre Snellings"
-      ]
-    },
-    {
-      "id": "50820283",
-      "title": "Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain",
-      "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
-      "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-      "publishedAt": "2026-12-18T20:16:55+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1760994_600x400_3-2.jpg",
-      "author": "Jamal Collier",
-      "categories": [
-        "news",
-        "NBA",
-        "Indiana Pacers",
-        "Tyrese Haliburton",
-        "Jamal Collier"
       ]
     },
     {
