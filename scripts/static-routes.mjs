@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { writeDuels } from './duels.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const dist = resolve(root, 'dist');
@@ -62,15 +63,16 @@ for (const [path, title, description] of routes) {
     .replace(/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${escape(title)}">`)
     .replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${escape(description)}">`)
     .replace('</head>', `<link rel="canonical" href="${url}"><meta property="og:url" content="${url}">${restoreScript}</head>`);
-  html = html.replace(/(<meta property="og:image" content=")[^"]*(")/, `$1${publicUrl}social.png$2`);
+  html = html.replace(/(<meta property="og:image" content=")[^"]*(")/, `$1${publicUrl}courtmatch-preview.png$2`);
   const folder = resolve(dist, path);
   await mkdir(folder, { recursive: true });
   await writeFile(resolve(folder, 'index.html'), html);
 }
 
+const duelRoutes = await writeDuels({ root, dist, base, publicUrl, restoreScript });
 const notFound = `<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>正在打开分析页 | CourtMatch</title><script>var b=${JSON.stringify(base)};if(location.pathname.startsWith(b)){location.replace(b+'?__route='+encodeURIComponent(location.pathname+location.search+location.hash))}</script></head><body><p>正在打开 CourtMatch 分析页…</p><noscript>请启用 JavaScript 以使用分析工具。</noscript><a href="${base}">返回 CourtMatch 首页</a></body></html>`;
 await writeFile(resolve(dist, '404.html'), notFound);
 await writeFile(resolve(dist, '.nojekyll'), '');
-await writeFile(resolve(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map(([path]) => `  <url><loc>${publicUrl}${path ? `${path}/` : ''}</loc></url>`).join('\n')}\n</urlset>\n`);
+await writeFile(resolve(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...routes, ...duelRoutes].map(([path]) => `  <url><loc>${publicUrl}${path ? `${path}/` : ''}</loc></url>`).join('\n')}\n</urlset>\n`);
 await writeFile(resolve(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${publicUrl}sitemap.xml\n`);
-console.log(`Generated ${routes.length} direct-entry pages, 404 recovery and sitemap.`);
+console.log(`Generated ${routes.length + duelRoutes.length} direct-entry pages, 404 recovery and sitemap.`);

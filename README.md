@@ -1,6 +1,37 @@
-# CourtMatch Analytics
+# CourtMatch Analytics · NBA 直接对位
 
-NBA-only direct-matchup exploration published as a GitHub Pages static site.
+**文班亚马进攻、格林防守。两人换边后，得分和命中率会有什么变化？**
+
+[打开对位速览](https://gfthcode.github.io/courtmatch-analytics/duel/) · [English demo](https://gfthcode.github.io/courtmatch-analytics/duel/en/) · [完整比较](https://gfthcode.github.io/courtmatch-analytics/comparison/?a=1641705&b=203110&season=2025-26&type=regular&minPossessions=0) · [指标口径](https://gfthcode.github.io/courtmatch-analytics/methodology/)
+
+[![2025–26 常规赛历史快照。文班亚马和格林进攻面对彼此时每百对位回合得分为 32.8 和 23.2。数据映射仍待核验。](courtmatch-preview.png)](https://gfthcode.github.io/courtmatch-analytics/duel/)
+
+Compare how two NBA players scored against each other on offense. Switch between points per 100 matchup possessions, shooting percentage and total points. Share a link to the exact metric. The bilingual previews work without downloading the full catalogue.
+
+| 2025–26 常规赛历史快照 | 中文 | English |
+| --- | --- | --- |
+| 文班亚马 / 格林 | [看每百回合得分](https://gfthcode.github.io/courtmatch-analytics/duel/) | [Wembanyama vs Green](https://gfthcode.github.io/courtmatch-analytics/duel/en/) |
+| 约基奇 / 戈贝尔 | [看投篮命中率](https://gfthcode.github.io/courtmatch-analytics/duel/jokic-gobert/?metric=fg) | [Jokić vs Gobert](https://gfthcode.github.io/courtmatch-analytics/duel/jokic-gobert/en/?metric=fg) |
+| 詹姆斯 / 布鲁克斯 | [看总得分](https://gfthcode.github.io/courtmatch-analytics/duel/james-brooks/?metric=points) | [James vs Brooks](https://gfthcode.github.io/courtmatch-analytics/duel/james-brooks/en/?metric=points) |
+
+**数据质量警告**　当前快照仍有球员 ID 与位置映射缺口。每百对位回合得分按得分 ÷ 对位回合 × 100 计算。请结合样本量解读，单个对位无法说明球员整体防守水平。
+
+If the comparisons are useful, **Star** this repository to find it again. For a companion example, [compare a Wembanyama rookie card listing with two demo sales](https://nucleus-cards.vercel.app/examples/asking-vs-sold).
+
+## Run the site locally
+
+Use Node.js 22+ and pnpm from a clean working copy.
+
+```bash
+pnpm install --frozen-lockfile
+pnpm test
+pnpm run build
+pnpm preview
+```
+
+Open [the local preview](http://127.0.0.1:4173/courtmatch-analytics/duel/). The build also refreshes the repository-root Pages files. Review [the release scope guard](#production-release-scope-guard) before staging anything.
+
+[The generator](scripts/duels.mjs) aggregates both directions at build time from the published catalogue. [The tests](scripts/duels.test.mjs) cover season filters, weighting and invalid samples. For a correction, please include both player IDs, season, offensive direction, metric and a public source in the [issue tracker](https://github.com/gfthcode/courtmatch-analytics/issues).
 
 ## Current data state
 

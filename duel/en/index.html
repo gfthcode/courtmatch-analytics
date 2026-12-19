@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wembanyama vs Green · NBA head-to-head | CourtMatch</title>
+<meta name="description" content="Compare points, shooting and possessions in both directions. A 2025–26 regular season snapshot with data quality limitations.">
+<meta name="theme-color" content="#141619">
+<meta name="courtmatch-data-status" content="Historical snapshot from data/manifest.json. STALE DATA warnings apply.">
+<link rel="canonical" href="https://gfthcode.github.io/courtmatch-analytics/duel/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://gfthcode.github.io/courtmatch-analytics/duel/">
+<link rel="alternate" hreflang="en" href="https://gfthcode.github.io/courtmatch-analytics/duel/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CourtMatch Analytics">
+<meta property="og:title" content="Wembanyama vs Green · NBA head-to-head | CourtMatch">
+<meta property="og:description" content="Compare points, shooting and possessions in both directions. A 2025–26 regular season snapshot with data quality limitations.">
+<meta property="og:url" content="https://gfthcode.github.io/courtmatch-analytics/duel/en/">
+<meta property="og:image" content="https://gfthcode.github.io/courtmatch-analytics/courtmatch-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/courtmatch-analytics/favicon.svg">
+<style>:root { color-scheme: dark; --ink:#f7f5ed; --faint:#abb2b6; --line:#393d40; --orange:#ff7747; --base:#141619 }
+* { box-sizing: border-box }
+body { margin:0; background:var(--base); color:var(--ink); font:16px/1.5 'Helvetica Neue',Arial,'PingFang SC',sans-serif; font-variant-numeric:tabular-nums }
+main { width:min(1160px,90%); margin:0 auto; padding-bottom:36px }
+header, header div, nav, .labels, .metrics, .actions, footer, .sources, .star { display:flex; align-items:center }
+header, .labels, footer { justify-content:space-between }
+button,a { font:inherit; color:inherit; background:none; border:0; cursor:pointer; text-decoration:none; padding:0 }
+button:focus-visible,a:focus-visible,input:focus-visible { outline:3px solid #ffb192; outline-offset:4px }
+button:hover, a:hover { color:var(--orange) }
+header { padding:25px 0; border-bottom:1px solid var(--line) }
+.mark { font-weight:950; font-size:1.72rem; line-height:1; letter-spacing:-.075em; font-style:italic }
+.mark span, .star span { color:var(--orange) }
+header div { gap:23px; font-size:.85rem; font-weight:600 }
+.star { gap:6px; border:1px solid #626568; line-height:1; min-height:38px; padding:7px 12px; border-radius:5px }
+.star span { font-size:1.24rem }
+nav { gap:clamp(16px,4vw,44px); font-size:.92rem; font-weight:550; color:var(--faint) }
+nav a { padding:20px 0 14px; border-bottom:2px solid transparent }
+nav [aria-current] { border-color:var(--orange); color:var(--ink) }
+.matchup { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:7%; align-items:center; padding:clamp(42px,8vh,116px) 0 }
+.season, .line small, #status { font:600 .77rem/1.5 'SFMono-Regular',Consolas,monospace; letter-spacing:.04em }
+.season { color:var(--orange); display:flex; align-items:center; margin:0 0 26px }
+.season::before { content:''; height:11px; width:25px; margin-right:12px; background:repeating-linear-gradient(115deg,var(--orange) 0 4px,transparent 4px 8px) }
+h1, h2, p { margin:0 }
+h1 { font-size:clamp(3.25rem,6.8vw,5.9rem); line-height:1.12; letter-spacing:-.065em; font-weight:800 }
+:lang(en) h1 {font-size:clamp(2.5rem,5.23vw,4.5rem); letter-spacing:-.065em}
+h1 em { font-size:.62em; color:var(--orange); font-weight:800; letter-spacing:-.07em }
+.question { color:var(--faint); font-size:1rem; line-height:1.8; margin:24px 0; max-width:38ch }
+.actions { flex-wrap:wrap; gap:10px }
+.actions a, .actions button { display:inline-flex; justify-content:center; align-items:center; min-height:46px; padding:10px 18px; font-size:.9rem; font-weight:650; border-radius:5px }
+.actions a { background:var(--orange); color:#20130f; gap:15px }
+.actions a:hover { background:#ff966c }
+.actions button { border:1px solid #66696b }
+.actions button:hover, .star:hover { border-color:var(--orange) }
+#status { display:block; margin-top:9px; color:var(--orange); min-height:20px }
+#permalink { width:100%; padding:9px; margin-top:10px; color:var(--ink); background:#202429; border:1px solid var(--line) }
+.chart { padding:clamp(24px,3.2vw,40px); border-top:3px solid var(--orange); background:#1f2226 }
+.metrics { gap:4px; background:var(--base); padding:5px; border-radius:5px }
+.metrics button { font-size:.86rem; font-weight:550; flex:1; color:var(--faint); min-height:38px; padding:5px 3px; border-radius:3px }
+.metrics button:hover { color:white }
+.metrics [aria-pressed=true] { background:#383c41; color:var(--ink) }
+.line { padding-top:28px }
+.labels { gap:6px; align-items:flex-end }
+.labels h2 { font-size:clamp(1.15rem,2vw,1.66rem); line-height:1.15; letter-spacing:-.035em; font-weight:650 }
+.labels p { font-size:.86rem; color:var(--faint); margin-top:6px }
+.labels strong { font-size:clamp(2.2rem,4.5vw,4rem); line-height:.95; font-weight:700; letter-spacing:-.052em }
+.line:first-child strong { color:var(--orange) }
+.track { margin:14px 0 8px; width:100%; height:9px; background:#393d42 }
+.track i { display:block; height:100%; background:var(--ink) }
+.line:first-child .track i { background:var(--orange) }
+.line small { color:#c3c8cb; letter-spacing:0; font-weight:400 }
+.note { margin-top:26px; padding-top:17px; color:var(--faint); font-size:.81rem; line-height:1.65; border-top:1px solid #42454a; min-height:62px }
+footer { gap:22px; border-top:1px solid var(--line); padding-top:23px; color:var(--faint); font-size:.8rem }
+footer b { display:block; color:#ffd1ac; margin-bottom:6px }
+footer p { max-width:62ch; line-height:1.65 }
+.sources { gap:14px; flex-wrap:wrap; color:var(--ink); justify-content:flex-end }
+.sources a { white-space:nowrap; padding:7px 0 }
+@media(max-width:860px) {
+  main { width:min(550px,90%) }
+  .matchup { display:flex; flex-direction:column; gap:26px; align-items:stretch; padding:34px 0 24px }
+  header { padding:19px 0; gap:10px }
+  .mark { font-size:1.35rem }
+  header div { gap:13px; font-size:.78rem }
+  .star { padding:6px 9px }
+  nav { font-size:.81rem; gap:18px; flex-wrap:wrap }
+  nav a { padding:13px 0 10px }
+  html:lang(en) nav { font-size:clamp(.65rem,2.65vw,.87rem); gap:12px }
+  .lead { position:relative }
+  h1 { font-size:clamp(2.15rem,9.5vw,3.75rem) }
+  h1 br { display:none }
+  h1 em { margin:0 .14em 0 .28em }
+  :lang(en) h1 { font-size:clamp(1.6rem,7.2vw,2.65rem) }
+  .season { margin-bottom:15px; font-size:.7rem }
+  .question { margin:13px 0 17px; font-size:.9rem }
+  .actions a, .actions button { min-height:42px; font-size:.83rem; padding:10px 14px }
+  #status:empty { display:none }
+  .chart { padding:20px }
+  .metrics button { font-size:.78rem }
+  .line { padding-top:24px }
+  .line small { font-size:.71rem }
+  .note { min-height:0; margin-top:18px; padding-top:13px }
+  footer { flex-direction:column; align-items:flex-start; gap:10px; font-size:.76rem }
+  .sources { justify-content:flex-start; gap:12px }
+}
+@media(max-width:385px) {
+  .mark { font-size:1.1rem }
+  header div { gap:8px; font-size:.72rem }
+  nav { gap:10px; font-size:.73rem }
+  .chart { padding:16px }
+  .line small { font-size:.65rem }
+  .labels h2 { font-size:1rem }
+  .labels strong { font-size:1.9rem }
+  .metrics button { font-size:.72rem }
+}
+</style><script>(function(){var u=new URL(location.href),r=u.searchParams.get('__route');if(r&&r.startsWith("/courtmatch-analytics/")&&!r.startsWith('//')){history.replaceState(null,'',r)}})();</script>
+</head>
+<body><main>
+<header>
+<a class="mark" href="/courtmatch-analytics/">COURT<span>MATCH</span></a>
+<div><a class="switch" href="/courtmatch-analytics/duel/" lang="zh-CN">中文</a>
+<a class="star" href="https://github.com/gfthcode/courtmatch-analytics" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☆</span> Star on GitHub</a></div>
+</header>
+<nav aria-label="Choose a matchup"><a href="/courtmatch-analytics/duel/en/" aria-current="page">Wembanyama / Green</a><a href="/courtmatch-analytics/duel/jokic-gobert/en/">Jokić / Gobert</a><a href="/courtmatch-analytics/duel/james-brooks/en/">James / Brooks</a></nav>
+<section class="matchup">
+  <div class="lead">
+    <p class="season">2025–26 &nbsp; / &nbsp; NBA REGULAR SEASON</p>
+    <h1>Wembanyama<br><em>vs</em> Green</h1>
+    <p class="question">How did each player score when the other guarded him?</p>
+    <div class="actions">
+      <a href="/courtmatch-analytics/comparison/?a=1641705&amp;b=203110&amp;season=2025-26&amp;type=regular&amp;minPossessions=0">Full comparison <span aria-hidden="true">↗</span></a>
+      <button id="copy" type="button" data-success="Link copied" data-fallback="Copy manually">Copy link</button>
+    </div>
+    <input id="permalink" readonly hidden aria-label="Matchup link">
+    <span role="status" id="status"></span>
+  </div>
+  <div class="chart">
+    <div class="metrics" role="group" aria-label="Metric"><button type="button" aria-controls="rate" aria-pressed="true">Points / 100</button><button type="button" aria-controls="fg" aria-pressed="false">FG %</button><button type="button" aria-controls="points" aria-pressed="false">Points</button></div>
+    <div aria-live="polite"><section class="lines" id="rate"><article class="line"><div class="labels"><div><h2>Victor Wembanyama</h2><p>Offense vs Green</p></div><strong>32.8</strong></div><div class="track" aria-hidden="true"><i style="width:100.00%"></i></div><small>134.0 poss &nbsp; · &nbsp; 44 pts &nbsp; · &nbsp; 17/35 FG</small></article><article class="line"><div class="labels"><div><h2>Draymond Green</h2><p>Offense vs Wembanyama</p></div><strong>23.2</strong></div><div class="track" aria-hidden="true"><i style="width:70.64%"></i></div><small>116.4 poss &nbsp; · &nbsp; 27 pts &nbsp; · &nbsp; 9/30 FG</small></article><p class="note">Points scored against this defender per 100 matchup possessions. Possessions are shown to one decimal place.</p></section><section class="lines" id="fg" hidden><article class="line"><div class="labels"><div><h2>Victor Wembanyama</h2><p>Offense vs Green</p></div><strong>48.6%</strong></div><div class="track" aria-hidden="true"><i style="width:48.57%"></i></div><small>134.0 poss &nbsp; · &nbsp; 44 pts &nbsp; · &nbsp; 17/35 FG</small></article><article class="line"><div class="labels"><div><h2>Draymond Green</h2><p>Offense vs Wembanyama</p></div><strong>30.0%</strong></div><div class="track" aria-hidden="true"><i style="width:30.00%"></i></div><small>116.4 poss &nbsp; · &nbsp; 27 pts &nbsp; · &nbsp; 9/30 FG</small></article><p class="note">Field goals made divided by attempts against this defender.</p></section><section class="lines" id="points" hidden><article class="line"><div class="labels"><div><h2>Victor Wembanyama</h2><p>Offense vs Green</p></div><strong>44</strong></div><div class="track" aria-hidden="true"><i style="width:100.00%"></i></div><small>134.0 poss &nbsp; · &nbsp; 44 pts &nbsp; · &nbsp; 17/35 FG</small></article><article class="line"><div class="labels"><div><h2>Draymond Green</h2><p>Offense vs Wembanyama</p></div><strong>27</strong></div><div class="track" aria-hidden="true"><i style="width:61.36%"></i></div><small>116.4 poss &nbsp; · &nbsp; 27 pts &nbsp; · &nbsp; 9/30 FG</small></article><p class="note">Points scored against this defender. Each player had a different number of possessions.</p></section></div>
+  </div>
+</section>
+<footer>
+  <div><b>Historical snapshot · Data quality warning</b>
+  <p>2026-09-27 · Player mapping is incomplete. These samples alone cannot measure defensive ability.</p></div>
+  <div class="sources"><a href="/courtmatch-analytics/data/manifest.json">Manifest ↗</a>
+  <a href="/courtmatch-analytics/methodology/">Methodology ↗</a>
+  <a href="https://nucleus-cards.vercel.app/examples/asking-vs-sold">Wembanyama card demo ↗</a></div>
+</footer>
+</main>
+<script>(() => {
+  const controls = Array.from(document.querySelectorAll('.metrics button'));
+  const status = document.querySelector('#status');
+  const manual = document.querySelector('#permalink');
+  const language = document.querySelector('.switch');
+  const link = new URL(document.querySelector('[rel="canonical"]').href);
+  function select(control) {
+    for (const button of controls) {
+      const active = button === control;
+      button.setAttribute('aria-pressed', String(active));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
+    }
+    const metric = control.getAttribute('aria-controls');
+    link.search = metric === 'rate' ? '' : '?metric=' + metric;
+    const otherLanguage = new URL(language.href);
+    otherLanguage.search = link.search;
+    language.href = otherLanguage.href;
+    status.textContent = '';
+    manual.hidden = true;
+  }
+  const metric = new URL(location.href).searchParams.get('metric');
+  select(controls.find(button => button.getAttribute('aria-controls') === metric) || controls[0]);
+  for (const button of controls) button.addEventListener('click', () => {
+    select(button);
+    history.replaceState(null, '', location.pathname + link.search);
+  });
+  const copy = document.querySelector('#copy');
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(link.href);
+      status.textContent = copy.dataset.success;
+      manual.hidden = true;
+    } catch {
+      manual.value = link.href;
+      manual.hidden = false;
+      manual.select();
+      status.textContent = copy.dataset.fallback;
+    }
+  });
+})();
+</script>
+</body></html>

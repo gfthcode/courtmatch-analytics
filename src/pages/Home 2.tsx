@@ -29,7 +29,7 @@ const summaryChoices = [
 
 export function HomePage({ onSearch }: { onSearch: () => void }) {
   const data = useData();
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const season = data.seasons[0];
   const [chartMetric, setChartMetric] = useState<ChartMetric>('offense');
   const chartConfig = {
@@ -72,6 +72,7 @@ export function HomePage({ onSearch }: { onSearch: () => void }) {
           <div className="hero-secondary-actions">
             <Button variant="secondary" className="hero-agent-entry" onClick={() => openScoutAgent()}><Sparkles size={15}/>{t('打开数据 Agent')}</Button>
             <Link className="text-link" to="/comparison">{t('比较两名球员')} <ArrowUpRight size={17} /></Link>
+            <a className="text-link hero-duel" href={import.meta.env.BASE_URL + (language === 'en' ? 'duel/en/' : 'duel/')}>{language === 'en' ? 'Wembanyama vs Green' : '文班亚马 vs 格林 · 对位速览'} <ArrowUpRight size={16} /></a>
           </div>
         </div>
         <div className="hero-board">
