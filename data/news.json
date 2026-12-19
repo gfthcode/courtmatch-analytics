@@ -1,8 +1,23 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-19T21:17:11.599804+00:00",
+  "updatedAt": "2026-12-19T23:55:03.079668+00:00",
   "articles": [
+    {
+      "id": "50830798",
+      "title": "Sources: Knicks coaches, staffers have now all received rings",
+      "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
+      "publishedAt": "2026-12-19T23:20:21+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762119_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "news",
+        "New York Knicks",
+        "NBA",
+        "Vincent Goodwill"
+      ]
+    },
     {
       "id": "50829048",
       "title": "Thunder lose Ajay Mitchell for season with torn ACL, MCL",
@@ -472,31 +487,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Cleveland Cavaliers @ Detroit Pistons"
-      ]
-    },
-    {
-      "id": "50823092",
-      "title": "Oklahoma City Thunder vs. Charlotte Hornets: Game Highlights",
-      "summary": "Oklahoma City Thunder vs. Charlotte Hornets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50823092/game-highlights",
-      "publishedAt": "2026-12-19T03:23:51+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/bc5f4054-0f44-4682-b92e-63c9a8f98a68/bc5f4054-0f44-4682-b92e-63c9a8f98a68.jpg",
-      "author": "",
-      "categories": [
-        "Moussa Diabate",
-        "Jared McCain",
-        "Oklahoma City Thunder",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Charlotte Hornets",
-        "Ryan Kalkbrenner",
-        "Grayson Allen",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Oklahoma City Thunder @ Charlotte Hornets"
       ]
     },
     {
