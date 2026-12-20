@@ -24,6 +24,12 @@ for (const [example, file, change, message] of [
   ['wrong game ID', results, d => d.games['1'].gameId='0022600003', /incorrect NBA game ID/],
   ['inconsistent team score', results, d => d.games['1'].awayScore+=100, /team score mismatch/],
   ['inconsistent player points', results, d => d.games['1'].players[0].points++, /player scoring mismatch/],
+  ['another game’s report', results, d => d.games['396'].sourceUrl=d.games['397'].sourceUrl, /mismatched official report URL/],
+  ['lost report fingerprint', results, d => delete d.games['396'].sourceSHA256, /report hash/],
+  ['missing official plus/minus', results, d => d.games['396'].players[0].plusMinus=null, /invalid plus\/minus/],
+  ['unbalanced plus/minus', results, d => d.games['206'].players[0].plusMinus--, /team plus\/minus mismatch/],
+  ['invalid game clock', results, d => d.games['396'].players[0].minutes='12:61', /invalid report minutes/],
+  ['inconsistent overtime minutes', results, d => d.games['396'].players[0].minutes='0:00', /team minutes mismatch/],
   ['fractional made shots', results, d => d.games['1'].players[0].fgm=1.5, /invalid fgm/],
 ]) test('rejects '+example, async t => {
   const dir = await mkdtemp(join(tmpdir(),'courtmatch-results-'));

@@ -32,7 +32,7 @@ type BoxScorePlayer = {
   rebounds: number; assists: number; steals: number; blocks: number; turnovers: number;
   fgm: number; fga: number; fg3m: number; fg3a: number; ftm: number; fta: number; plusMinus: number | null;
 };
-type GameDetail = { source?: string; scheduleId: number; gameId: string; status: 'final'; updatedAt: string; awayScore: number; homeScore: number; players: BoxScorePlayer[] };
+type GameDetail = { source?: string; sourceUrl?: string; scheduleId: number; gameId: string; status: 'final'; updatedAt: string; awayScore: number; homeScore: number; players: BoxScorePlayer[] };
 type GameDetailsData = { season: string; source: string; updatedAt: string; gamesUpdated: number; games: Record<string, GameDetail> };
 
 function beijingToday() {
@@ -47,6 +47,13 @@ function dateHeading(value: string, english: boolean) {
   return new Intl.DateTimeFormat(english ? 'en-US' : 'zh-CN', {
     timeZone: 'Asia/Shanghai', month: 'long', day: 'numeric', weekday: 'long',
   }).format(new Date(`${value}T12:00:00+08:00`));
+}
+
+function BoxSource({detail, english}: {detail: GameDetail; english: boolean}) {
+  if (detail.sourceUrl && detail.sourceUrl.startsWith('https://statsdmz.nba.com/pdfs/')) {
+    return <a href={detail.sourceUrl} target="_blank" rel="noopener noreferrer">{english ? 'Official NBA box score (PDF)' : 'NBA 官方技术统计（PDF）'} ↗</a>;
+  }
+  return detail.source?.startsWith('PBPStats') ? 'PBPStats' : (english ? 'NBA Stats' : 'NBA 统计');
 }
 
 function BoxScore({label,children,onOpen}: {label:string; children:()=>React.ReactNode; onOpen:()=>void}) {
@@ -100,7 +107,7 @@ export function Schedule202627({onReady}: {onReady?: (ready: boolean) => void}) 
         return response.json() as Promise<GameDetailsData>;
       })
       .then((value) => {
-        if (value?.season !== '2026-27' || !value.games || value.gamesUpdated < 410 || Object.keys(value.games).length !== value.gamesUpdated)
+        if (value?.season !== '2026-27' || !value.games || value.gamesUpdated < 414 || Object.keys(value.games).length !== value.gamesUpdated)
           throw new Error('Incomplete box scores');
         setGameDetails(value);
       })
@@ -199,7 +206,7 @@ export function Schedule202627({onReady}: {onReady?: (ready: boolean) => void}) 
                     </tr>;
                   })}</tbody>
                 </table></div>
-                <small className="lab-schedule-boxscore-source">{gameDetails.games[String(game.id)].source?.startsWith('PBPStats') ? 'PBPStats' : (english ? 'NBA Stats' : 'NBA 统计')}
+                <small className="lab-schedule-boxscore-source"><BoxSource detail={gameDetails.games[String(game.id)]} english={english} />
                   {english ? ' · Updated ' : ' · 更新于 '} {new Intl.DateTimeFormat(english ? 'en-US' : 'zh-CN', { timeZone: 'Asia/Shanghai', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(gameDetails.games[String(game.id)].updatedAt))}</small>
               </div>
             }</BoxScore>}

@@ -83,6 +83,10 @@ and Agent retain their own catalogue and status.
   against [ESPN](https://www.espn.com/nba/schedule/_/date/20261204) and PBPStats.
   Updated games carry ESPN event IDs. [NBA player game logs](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs)
   and [PBPStats](https://www.pbpstats.com/) supply completed box scores.
+  When available, the player table links to the [NBA official scorer report](https://statsdmz.nba.com/pdfs/20261219/20261219_LALDEN_book.pdf).
+  Games imported from these reports store the PDF's SHA-256 and use the scorer's
+  shooting splits, clock and plus/minus. Validation reconciles each side's
+  plus/minus with five times the margin and checks regulation and overtime minutes.
   The knockout final does not count toward the 82-game regular season.
 
 To refresh manually, install DuckDB in a Python environment and use Node 22+.
