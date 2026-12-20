@@ -41,22 +41,52 @@ export function validatePeriod(doc, ref, teamIds) {
       seen.add(team);
     }
   }
-  let prevOff = 0, prevDef = 0;
-  const used = new Set();
-  for (const row of doc.rows) {
-    assert.ok(Array.isArray(row) && row.length === layout.length && row.every(count), 'Invalid tracking metric');
-    const [off, def, gp, poss, pts, , , , fgm, fga, m3, a3, ftm, fta, time, teamPoints] = row;
-    assert.ok(players.has(off) && players.has(def) && off !== def, 'Invalid offense/defense ID pair');
-    assert.ok(off > prevOff || (off === prevOff && def > prevDef), 'Duplicate or unsorted matchup');
-    prevOff = off;
-    prevDef = def;
-    used.add(off);
-    used.add(def);
-    assert.ok(gp && poss && time, 'No tracked exposure');
-    assert.ok(fgm <= fga && m3 <= a3 && m3 <= fgm && a3 <= fga && fgm - m3 <= fga - a3 && ftm <= fta, 'Impossible shot totals');
-    assert.ok(pts === 2 * fgm + m3 + ftm && pts <= teamPoints, 'Invalid scoring identity');
+  const used = new Set(), pairs = new Set();
+  assert.ok(Array.isArray(doc.zeroPossessionEvents) && doc.zeroPossessionEvents.length === ref.excludedZeroPossessions,
+    'Missing zero-possession events or incorrect count');
+  for (const [rows, audit] of [[doc.rows, false], [doc.zeroPossessionEvents, true]]) {
+    let prevOff = 0, prevDef = 0;
+    for (const row of rows) {
+      assert.ok(Array.isArray(row) && row.length === layout.length && row.every(count), 'Invalid tracking metric');
+      const [off, def, gp, poss, pts, , , , fgm, fga, m3, a3, ftm, fta, time, teamPoints] = row;
+      assert.ok(players.has(off) && players.has(def) && off !== def, 'Invalid offense/defense ID pair');
+      assert.ok(off > prevOff || (off === prevOff && def > prevDef), 'Duplicate or unsorted matchup');
+      prevOff = off;
+      prevDef = def;
+      const pair = off + '/' + def;
+      assert.ok(!pairs.has(pair), 'Repeated player pair across event groups');
+      pairs.add(pair);
+      if (!audit) {
+        used.add(off);
+        used.add(def);
+      }
+      assert.ok(gp && time && (audit ? poss === 0 : poss > 0), 'Incorrect tracked exposure');
+      assert.ok(fgm <= fga && m3 <= a3 && m3 <= fgm && a3 <= fga && fgm - m3 <= fga - a3 && ftm <= fta, 'Impossible shot totals');
+      assert.ok(pts === 2 * fgm + m3 + ftm && pts <= teamPoints, 'Invalid scoring identity');
+    }
   }
   assert.equal(used.size, players.size, 'Unreferenced tracking player');
+  return players;
+}
+
+export function validatePortraits(manifest, playerIds) {
+  const ids = manifest.matchupPortraitIds;
+  assert.ok(Array.isArray(ids) && positive(ids.length) && ids.length === manifest.matchupPortraitRecordCount, 'Portrait ID count mismatch');
+  const remote = new Set();
+  let previous = 0;
+  for (const row of ids) {
+    assert.ok(Array.isArray(row) && row.length === 2 && row.every(positive), 'Invalid portrait ID');
+    const [nba, espn] = row;
+    assert.ok(nba > previous && playerIds.has(nba) && !remote.has(espn), 'Unknown or conflicting portrait identity');
+    previous = nba;
+    remote.add(espn);
+  }
+  const sources = manifest.matchupPortraitSources;
+  assert.ok(Array.isArray(sources) && sources.length === 4, 'Missing portrait sources');
+  sources.forEach((ref, i) => {
+    assert.ok(ref.year === 2024+i && validStamp(ref.updatedAt), 'Invalid portrait source');
+    assert.match(ref.digest, /^sha256:[a-f0-9]{64}$/);
+  });
 }
 
 export async function validateMatchupSeasons(path, manifest, teamIds) {
@@ -66,6 +96,7 @@ export async function validateMatchupSeasons(path, manifest, teamIds) {
   assert.equal(manifest.matchupSeasonsSource, 'NBA Stats via SportsDataverse');
   assert.ok(Array.isArray(manifest.matchupSeasons) && manifest.matchupSeasons.length === periods.size, 'Missing matchup season');
   let countAll = 0;
+  const identities = new Set();
   for (const ref of manifest.matchupSeasons) {
     assert.ok(remaining.has(ref.file), 'Unknown, duplicate or unsafe matchup filename');
     assert.deepEqual(remaining.get(ref.file), [ref.season, ref.type]);
@@ -78,9 +109,11 @@ export async function validateMatchupSeasons(path, manifest, teamIds) {
     assert.equal(dirname(filename), directory, 'Tracking file escaped data directory');
     const bytes = gunzipSync(await readFile(filename), { maxOutputLength: 32 * 1024 * 1024 });
     assert.equal(createHash('sha256').update(bytes).digest('hex'), ref.sha256, 'Tracking digest mismatch');
-    validatePeriod(JSON.parse(bytes.toString('utf8')), ref, teamIds);
+    const players = validatePeriod(JSON.parse(bytes.toString('utf8')), ref, teamIds);
+    for (const id of players) identities.add(id);
     countAll += ref.recordCount;
   }
+  validatePortraits(manifest, identities);
   assert.equal(countAll, manifest.matchupSeasonsRecordCount, 'Total tracking count mismatch');
   console.log('Validated ' + countAll + ' directional NBA matchups in ' + periods.size + ' separate season files.');
 }

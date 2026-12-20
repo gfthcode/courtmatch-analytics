@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { photoFields, photoIds } from './player-photos';
 import { calculateMatchupMetrics } from './api';
 import { playerSchema, teamSchema } from './providers/schemas';
 import type { Player, SeasonType } from './types';
@@ -45,6 +46,7 @@ const refSchema = z.object({
   sourceRecordCount: z.number().int().positive(), excludedZeroPossessions: z.number().int().nonnegative(),
 });
 const catalogue = z.object({
+  ...photoFields,
   provider: z.literal('github-json'), league: z.literal('NBA'), isDemo: z.literal(false),
   status: z.enum(['live', 'stale', 'recently-updated']), players: z.literal('players.json'),
   teams: z.literal('teams.json'), playerCount: z.number().int().positive(), teamCount: z.literal(30),
@@ -53,12 +55,12 @@ const catalogue = z.object({
 });
 export type SeasonRef = z.infer<typeof refSchema>;
 type Entry = [number, string, [number, number][]];
-export type TrackedPlayer = { id: number; name: string; teams: string[]; profile?: Player };
+export type TrackedPlayer = { id: number; name: string; teams: string[]; profile?: Player; espnId?: number };
 type Raw = {
-  rows: number[][]; players: Entry[]; fields: string[]; version: number;
+  rows: number[][]; zeroPossessionEvents: number[][]; players: Entry[]; fields: string[]; version: number;
   season: string; type: SeasonType; sourceUpdatedAt: string;
 };
-export type TrackingFile = { ref: SeasonRef; players: Entry[]; offense: Map<number, number[][]>; defense: Map<number, number[][]> };
+export type TrackingFile = { ref: SeasonRef; zeroPossessionEvents: number[][]; players: Entry[]; offense: Map<number, number[][]>; defense: Map<number, number[][]> };
 export type Directory = Awaited<ReturnType<typeof fetchDirectory>>;
 const base = (import.meta.env?.VITE_GITHUB_DATA_BASE_URL || (import.meta.env?.BASE_URL || '/') + 'data').replace(/\/$/, '');
 
@@ -97,7 +99,7 @@ export async function fetchDirectory(signal: AbortSignal) {
       [...codes].some(([id,abbr]) => !Number.isSafeInteger(id) || id <= 0 || !/^[A-Z]{3}$/.test(abbr)) ||
       new Set(codes.values()).size !== codes.size ||
       [...profiles.keys()].some(id => !Number.isSafeInteger(id) || id <= 0)) throw new Error('NBA directory mismatch');
-  return { refs, codes, profiles, status: manifest.status };
+  return { refs, codes, profiles, photos:photoIds(manifest), status: manifest.status };
 }
 
 export async function fetchTracking(ref: SeasonRef, signal: AbortSignal, codes: ReadonlyMap<number,string>): Promise<TrackingFile> {
@@ -130,7 +132,18 @@ export async function fetchTracking(ref: SeasonRef, signal: AbortSignal, codes: 
     offense.get(row[0])!.push(row);
     defense.get(row[1])!.push(row);
   }
-  return { ref, players: file.players, offense, defense };
+  const zero = file.zeroPossessionEvents;
+  if (!Array.isArray(zero) || zero.length !== ref.excludedZeroPossessions) throw new Error('Invalid event directory');
+  previous = undefined;
+  for (const row of zero) {
+    if (row.length !== fields.length || row[0] === row[1] || row[3] !== 0 ||
+        !offense.has(row[0]) || !defense.has(row[1]) || offense.get(row[0])!.some(x => x[1] === row[1]) ||
+        (previous && (previous[0] > row[0] || (previous[0] === row[0] && previous[1] >= row[1])))) {
+      throw new Error('Unexpected zero-possession event');
+    }
+    previous = row;
+  }
+  return { ref, players: file.players, offense, defense, zeroPossessionEvents: zero };
 }
 
 export function roster(files: TrackingFile[], directory: Directory) {
@@ -147,14 +160,25 @@ export function roster(files: TrackingFile[], directory: Directory) {
     }
   }
   return [...identities].map(([id, { name, games }]) => ({
-    id, name, teams: [...games].sort((a,b) => b[1] - a[1]).map(([code]) => code), profile: directory.profiles.get(id),
+    id, name, teams: [...games].sort((a,b) => b[1] - a[1]).map(([code]) => code), profile: directory.profiles.get(id), espnId:directory.photos.get(id),
   })).sort((a, b) => a.name.localeCompare(b.name, 'en'));
+}
+
+// Keep raw events with no exposure out of every efficiency denominator and ranking.
+export function untrackedEvents(files: TrackingFile[], offense?: number, defense?: number) {
+  return files.flatMap(file => file.zeroPossessionEvents
+    .filter(row => (offense === undefined || row[0] === offense) && (defense === undefined || row[1] === defense))
+    .map(row => ({season:file.ref.season, offense:row[0], defense:row[1], games:row[2], points:row[4],
+      assists:row[5], turnovers:row[6], blocks:row[7], fg:row[8]+'/'+row[9], three:row[10]+'/'+row[11], ft:row[12]+'/'+row[13]})));
 }
 
 // Accumulate integer tenths and made/attempted shots first. Never average percentages or PPP.
 export function summarize(rows: number[][]) {
   const totals = Array<number>(fields.length).fill(0);
-  for (const row of rows) for (let i = 2; i < fields.length; i++) totals[i] += row[i];
+  for (const row of rows) {
+    if (!(row[3] > 0)) throw new Error('Cannot aggregate a zero-possession event');
+    for (let i = 2; i < fields.length; i++) totals[i] += row[i];
+  }
   const [, , games, tenths, points, assists, turnovers, blocks, fgm, fga, fg3m, fg3a, ftm, fta, time, teamPoints, fouls] = totals;
   const possessions = tenths / 10;
   const metrics = calculateMatchupMetrics({

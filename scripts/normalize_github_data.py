@@ -220,7 +220,8 @@ def main() -> None:
             raise ValueError("existing verified Synergy source timestamp is required; refusing a partial catalog release")
         stage = work_path / "stage"; stage.mkdir()
         # Keep the separately verified season snapshots in a full catalogue refresh.
-        for field in ("matchupSeasons", "matchupSeasonsRecordCount", "matchupSeasonsSource"):
+        for field in ("matchupSeasons", "matchupSeasonsRecordCount", "matchupSeasonsSource",
+                      "matchupPortraitIds", "matchupPortraitRecordCount", "matchupPortraitSources"):
             manifest[field] = previous_manifest[field]
         for snapshot in manifest["matchupSeasons"]:
             name = snapshot["file"]

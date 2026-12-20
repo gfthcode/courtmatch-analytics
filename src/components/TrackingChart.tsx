@@ -1,23 +1,15 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
+import { PlayerPhoto } from './PlayerPhoto';
 import { ArrowUpRight, Copy, Download, Share2, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { distribution, format, type Opponent, type TrackedPlayer } from '../lib/tracking';
 import { Button } from './ui/button';
 import { useLanguage } from '../i18n';
 
-export function Portrait({ player, size = 36 }: { player: TrackedPlayer; size?: number }) {
-  const [failure, setFailure] = useState<{ id: number; tries: number }>();
-  const tries = failure?.id === player.id ? failure.tries : 0;
-  const portraits = [
-    'https://ak-static.cms.nba.com/wp-content/uploads/headshots/nba/latest/260x190/',
-    'https://cdn.nba.com/headshots/nba/latest/1040x760/',
-  ];
+export function Portrait({ player, size = 36, pending = false }: { player: TrackedPlayer; size?: number; pending?: boolean }) {
   return <span className="mt-face" style={{ width: size, height: size, fontSize: Math.max(10, size * .33) }} aria-hidden>
     {player.name.split(' ').map(part => part[0]).slice(0,2).join('')}
-    {tries < portraits.length && <img key={player.id + '-' + tries} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer"
-      src={portraits[tries] + player.id + '.png'}
-      onLoad={event => event.currentTarget.classList.add('is-loaded')}
-      onError={() => setFailure({id:player.id,tries:tries+1})} />}
+    {!pending && <PlayerPhoto nba={player.id} espn={player.espnId}/>}
   </span>;
 }
 
@@ -38,6 +30,7 @@ export function TrackingChart(props: ChartProps) {
   const { rows, owner, metric, size, onSize, focus, onFocus, pairUrl, defense } = props;
   const en = useLanguage().language === 'en';
   const [hover, setHover] = useState<number>();
+  const plot = useRef<HTMLDivElement>(null);
   const { dots, xMean, yMean, xMax, yMax, high, low } = distribution(rows, metric);
   const xEnd = niceMax(xMax), yEnd = niceMax(yMax);
   const peek = rows.find(row => row.player.id === focus) ?? rows.find(row => row.player.id === hover);
@@ -54,14 +47,14 @@ export function TrackingChart(props: ChartProps) {
     if (!c) throw new Error('Canvas unavailable');
     c.fillStyle = '#f5f2ea';
     c.fillRect(0, 0, 1600, 1000);
-    function label(text: string, x: number, y: number, font: number, color = '#202528', align: CanvasTextAlign = 'left') {
+    function label(text: string, x: number, y: number, font: number, color = '#202528', align: CanvasTextAlign = 'left', maxWidth = 1460) {
       c!.font = 'bold ' + font + 'px sans-serif';
       c!.textAlign = align;
       c!.fillStyle = color;
-      c!.fillText(text, x, y);
+      c!.fillText(text, x, y, maxWidth);
     }
-    label('COURTMATCH   /   NBA   ·   ' + props.season + '   /   ' + perspective, 65, 64, 28, '#c44016');
-    label(owner.name + '   ·   ' + axis, 65, 134, 48);
+    label('COURTMATCH   /   NBA   ·   ' + props.season + '   /   ' + perspective, 65, 64, 28, '#c44016', 'left', 850);
+    label(owner.name + '   ·   ' + axis, 65, 134, 48, '#202528', 'left', 850);
     label(xLabel + ' →', 1510, 917, 23, '#51575b', 'right');
     const px = (value: number) => 140 + 1350 * value / xEnd;
     const py = (value: number) => 813 - 590 * value / yEnd;
@@ -70,7 +63,7 @@ export function TrackingChart(props: ChartProps) {
       c.fillStyle = '#d8d3c9';
       c.fillRect(x, 223, 2, 590);
       c.fillRect(140, y, 1350, 2);
-      label(String(+(xEnd * i / 4).toFixed(2)), x, 866, 22, '#50565a', 'center');
+      label(String(+(xEnd * i / 4).toFixed(2)), x, 881, 22, '#50565a', 'center');
       label(String(+(yEnd * i / 4).toFixed(2)), 93, y + 6, 22, '#50565a', 'right');
     }
     c.strokeStyle = '#b78a76';
@@ -85,11 +78,26 @@ export function TrackingChart(props: ChartProps) {
     const featured = focus ?? high?.player.id ?? low?.player.id ?? dots[0]?.r.player.id;
     for (const {r, x, y} of [...dots].reverse().sort((a,b) => Number(a.r.player.id === featured) - Number(b.r.player.id === featured))) {
       const chosen = r.player.id === featured;
-      c.fillStyle = chosen ? '#dd491b' : '#293943';
-      c.beginPath(); c.arc(px(x), py(y), chosen ? 30 : 19, 0, Math.PI * 2); c.fill();
-      label(r.player.name.split(' ').map(s => s[0]).slice(0, 2).join(''), px(x), py(y)+6, chosen ? 20 : 15, '#fff', 'center');
-      if (chosen) label(r.player.name + '  ' + format(y, metric), px(x) + (x > xEnd / 2 ? -43 : 43), py(y) + 8,
-        26, '#96320e', x > xEnd / 2 ? 'right' : 'left');
+      const image = plot.current?.querySelector<HTMLImageElement>('[data-player="'+r.player.id+'"] img.is-loaded');
+      const radius = Math.max(15, size * .45) + (chosen ? 8 : 0);
+      // Draw only ready, CORS-enabled images. An unsupported CDN must never taint a downloadable canvas.
+      const photographed = image?.crossOrigin === 'anonymous' && image.complete && image.naturalWidth > 0;
+      c.fillStyle = photographed ? '#f7ece0' : chosen ? '#dd491b' : '#293943';
+      c.beginPath(); c.arc(px(x), py(y), radius, 0, Math.PI * 2); c.fill();
+      if (photographed) {
+        const side = Math.min(image.naturalWidth, image.naturalHeight);
+        c.save(); c.clip();
+        c.drawImage(image,(image.naturalWidth-side)/2,0,side,side,px(x)-radius,py(y)-radius,radius*2,radius*2);
+        c.restore();
+      } else {
+        label(r.player.name.split(' ').map(s => s[0]).slice(0, 2).join(''), px(x), py(y)+6, chosen ? 20 : 15, '#fff', 'center');
+      }
+      c.strokeStyle = chosen ? '#dd491b' : '#879097'; c.lineWidth = chosen ? 4 : 1.5; c.stroke();
+      if (chosen) {
+        const caption = focus ? (en ? 'Pinned opponent' : '选中对手') : (en ? 'Featured opponent' : '重点对手');
+        label(caption, 1530, 64, 26, '#c44016', 'right', 560);
+        label(r.player.name + '  ·  ' + format(y, metric), 1530, 134, 34, '#96320e', 'right', 560);
+      }
     }
     label('NBA Stats via SportsDataverse   ·   ' + props.date + '   ·   ' + dots.length + (en ? ' opponents' : ' 名对手'), 65, 954, 22, '#555e63');
     return canvas;
@@ -156,7 +164,7 @@ export function TrackingChart(props: ChartProps) {
         value={size} onChange={e => onSize(Number(e.target.value))} /><output>{size}</output></label>
     </div>
     {dots.length ? <div className="mt-chart-bed" style={{ padding: (size/2 + 8) + 'px ' + (size/2 + 12) + 'px ' + (size/2 + 36) + 'px 52px' }}>
-      <div className="mt-plot">
+      <div className="mt-plot" ref={plot}>
         {ticks.map(i => <div key={i}>
           <i className="mt-grid-x" style={{left: i * 25 + '%'}}><span>{+(xEnd*i/4).toFixed(2)}</span></i>
           <i className="mt-grid-y" style={{bottom: i * 25 + '%'}}><span>{+(yEnd*i/4).toFixed(2)}</span></i>
@@ -168,7 +176,7 @@ export function TrackingChart(props: ChartProps) {
         {dots.map(({ r, x, y }, i) => {
           const { id, name } = r.player;
           const label = name + ' · ' + format(x, 'possessions') + (en ? ' poss. · ' : ' 回合 · ') + axis + ' ' + format(y,metric);
-          return <button key={id} className={'mt-point' + (peek?.player.id === id ? ' is-pinned' : '')}
+          return <button key={id} data-player={id} className={'mt-point' + (peek?.player.id === id ? ' is-pinned' : '')}
             aria-pressed={focus === id} aria-label={label} title={label} style={{ left: x/xEnd*100+'%', bottom: y/yEnd*100+'%',
               zIndex: peek?.player.id === id ? dots.length+1 : dots.length-i }}
             onMouseEnter={() => setHover(id)} onMouseLeave={() => setHover(undefined)}

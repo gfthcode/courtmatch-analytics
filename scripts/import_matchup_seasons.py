@@ -17,6 +17,8 @@ import subprocess
 import tempfile
 from urllib.request import Request, urlopen
 
+from portrait_ids import download_crosswalk, photo_catalogue
+
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/"
 TAGS = ("nba_stats_matchups", "nba_stats_game_matchups")
@@ -48,6 +50,7 @@ def download(cache: Path) -> None:
                     raise ValueError("Unexpected release URL")
                 (cache / asset["name"]).write_bytes(get_bytes(asset["browser_download_url"]))
                 releases.append({key: asset[key] for key in ("name", "browser_download_url", "size", "digest", "updated_at")})
+    download_crosswalk(cache, get_bytes)
     (cache / "releases.json").write_text(json.dumps(releases), encoding="utf8")
 
 
@@ -70,7 +73,7 @@ def verified_assets(cache: Path) -> dict:
     return assets
 
 
-def build_period(db, year: int, kind: str, cache: Path, stage: Path, assets: dict, teams: dict) -> dict:
+def build_period(db, year: int, kind: str, cache: Path, stage: Path, assets: dict, teams: dict, rosters: dict) -> dict:
     totals, roster = filenames(year, kind)
     db.read_parquet(str(cache / totals)).create_view("totals", replace=True)
     db.read_parquet(str(cache / roster)).create_view("games", replace=True)
@@ -102,22 +105,23 @@ def build_period(db, year: int, kind: str, cache: Path, stage: Path, assets: dic
     if len(dict(names)) != len(names):
         raise ValueError(f"Ambiguous player identity in {totals}")
     players = [[pid, name, memberships[pid]] for pid, name in names]
+    if kind == "regular":
+        rosters[year] = {pid: (name, {teams[str(tid)] for tid, _ in periods}) for pid, name, periods in players}
     records = db.sql("""
         SELECT off_player_id,def_player_id,gp,partial_poss*10,player_pts,matchup_ast,
           matchup_tov,matchup_blk,matchup_fgm,matchup_fga,matchup_fg3_m,matchup_fg3_a,
           matchup_ftm,matchup_fta,matchup_time_sec*10,team_pts,sfl
         FROM totals ORDER BY off_player_id,def_player_id
     """).fetchall()
-    rows = []
+    rows, zero = [], []
     for values in records:
         if any(val is None or not float(val).is_integer() or val < 0 for val in values):
             raise ValueError(f"Invalid numeric field in {totals}: {values[:4]}")
-        if values[3] == 0:
-            continue  # No tracked exposure. Never infer or manufacture possessions from scoring.
-        rows.append(list(map(int, values)))
+        # Keep zero-exposure events visible for audit without treating them as matchup samples.
+        (zero if values[3] == 0 else rows).append(list(map(int, values)))
     source = assets[totals]["updated_at"]
     doc = {"version": 1, "season": season, "type": kind, "sourceUpdatedAt": source,
-           "fields": FIELDS, "players": players, "rows": rows}
+           "fields": FIELDS, "players": players, "rows": rows, "zeroPossessionEvents": zero}
     raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":"), allow_nan=False).encode()
     file = f"tracking-{year}-{kind}.json.gz"
     (stage / file).write_bytes(gzip.compress(raw, compresslevel=7, mtime=0))
@@ -137,8 +141,16 @@ def build(cache: Path, stage: Path, directory: Path, apply: bool) -> None:
     teams = {team["id"]: team["abbreviation"] for team in json.loads((directory / "teams.json").read_text(encoding="utf8"))}
     if len(teams) != 30:
         raise ValueError("Expected all 30 NBA teams")
+    rosters = {}
     with duckdb.connect() as db:
-        periods = [build_period(db, year, kind, cache, stage, assets, teams) for year, kind in PERIODS]
+        periods = [build_period(db, year, kind, cache, stage, assets, teams, rosters) for year, kind in PERIODS]
+    photos = photo_catalogue(cache, rosters)
+    known = dict(manifest.get("matchupPortraitIds", []))
+    identities = dict(photos["matchupPortraitIds"])
+    if any(identities.get(pid) != eid for pid, eid in known.items()):
+        raise ValueError("Photo identity mapping changed or lost. Check source before publishing.")
+    manifest.update(photos)
+    print("Verified photo ID links:", photos["matchupPortraitRecordCount"])
     previous = {x["file"]: x for x in manifest.get("matchupSeasons", [])}
     for p in periods:
         prior = previous.get(p["file"])

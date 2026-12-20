@@ -1,19 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import {
   columnRanks, distribution, featuredMatchups, format, opponents, orderRows, roster,
-  summarize, threshold, trackingParams, type Directory, type Opponent, type TrackingFile,
+  untrackedEvents, summarize, threshold, trackingParams, type Directory, type Opponent, type TrackingFile,
 } from './tracking';
 
 const forward = [1,2,3,1007,14,2,0,1,3,10,3,9,5,8,900,90,3];
 const reverse = [2,1,3,1274,39,2,4,1,15,23,3,6,6,11,960,102,4];
 const old = [1,2,3,647,2,1,1,0,1,4,0,1,0,0,750,80,1];
 const directory: Directory = {
-  refs:[], codes:new Map([[11,'DEN'],[12,'NOP'],[13,'ORL']]), profiles:new Map(), status:'stale',
+  refs:[], photos:new Map([[1,124]]), codes:new Map([[11,'DEN'],[12,'NOP'],[13,'ORL']]), profiles:new Map(), status:'stale',
 };
 const file: TrackingFile = {
   ref:{season:'2026-27',type:'regular',file:'tracking-2027-regular.json.gz',sourceUpdatedAt:'2026-12-18T00:00:00Z',
     rosterUpdatedAt:'2026-12-18T00:00:00Z', sha256:'a'.repeat(64), playerCount:2, recordCount:2,sourceRecordCount:2, excludedZeroPossessions:0},
-  players:[[1,'A',[[11,22],[13,4]]],[2,'B',[[12,28]]]],
+  zeroPossessionEvents:[], players:[[1,'A',[[11,22],[13,4]]],[2,'B',[[12,28]]]],
   offense:new Map([[1,[forward]],[2,[reverse]]]), defense:new Map([[2,[forward]],[1,[reverse]]]),
 };
 const players = roster([file],directory);
@@ -34,6 +34,19 @@ describe('NBA matchup snapshots', () => {
     expect(stats.per100).toBeCloseTo(1400/100.7);
     expect(format(stats.three,'three')).toBe('33.3%');
     expect(stats.minutes).toBe(1.5);
+  });
+  it('quarantines zero-possession events even when points were credited', () => {
+    const event = [1,3,1,0,5,0,0,0,2,2,1,1,0,0,860,5,0];
+    const sample = { ...file, zeroPossessionEvents:[event] };
+    expect(untrackedEvents([sample],1,3)).toMatchObject([{season:'2026-27',points:5,fg:'2/2'}]);
+    expect(untrackedEvents([sample],3,1)).toEqual([]);
+    expect(untrackedEvents([sample],undefined,3)).toHaveLength(1);
+    expect(opponents([sample],players,1,false)).toHaveLength(1);
+    expect(() => summarize([forward,event])).toThrow(/zero-possession/);
+  });
+  it('associates a photo only with its verified player', () => {
+    expect(players.find(p=>p.id===1)?.espnId).toBe(124);
+    expect(players.find(p=>p.id===2)?.espnId).toBeUndefined();
   });
   it('pools integers before computing percentages and rates', () => {
     const stats = summarize([forward,old]);

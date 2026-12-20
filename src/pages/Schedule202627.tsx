@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowUpRight, CalendarDays, Clock3, MapPin, Radio } from 'lucide-react';
 import { useLanguage } from '../i18n';
 import { Portrait } from '../components/TrackingChart';
+import { useTrackingDirectory } from '../lib/use-tracking';
 
 type ScheduleGame = {
   id: number;
@@ -48,9 +49,9 @@ function dateHeading(value: string, english: boolean) {
   }).format(new Date(`${value}T12:00:00+08:00`));
 }
 
-function BoxScore({label,children}: {label:string; children:()=>React.ReactNode}) {
+function BoxScore({label,children,onOpen}: {label:string; children:()=>React.ReactNode; onOpen:()=>void}) {
   const [expanded,setExpanded] = useState(false);
-  return <details className="lab-schedule-boxscore" onToggle={event=>setExpanded(event.currentTarget.open)}>
+  return <details className="lab-schedule-boxscore" onToggle={event=>{setExpanded(event.currentTarget.open);if (event.currentTarget.open) onOpen();}}>
     <summary>{label} <span aria-hidden="true">＋</span></summary>
     {expanded && children()}
   </details>;
@@ -63,6 +64,8 @@ export function Schedule202627({onReady}: {onReady?: (ready: boolean) => void}) 
   const [gameDetails, setGameDetails] = useState<GameDetailsData | null>(null);
   const [failed, setFailed] = useState(false);
   const [detailsFailed, setDetailsFailed] = useState(false);
+  const [showFaces, setShowFaces] = useState(false);
+  const directory = useTrackingDirectory(showFaces);
   const [team, setTeam] = useState('all');
   const [month, setMonth] = useState('all');
 
@@ -182,7 +185,7 @@ export function Schedule202627({onReady}: {onReady?: (ready: boolean) => void}) 
                 <div className={game.venueType === 'home' ? 'is-home' : 'is-neutral'}><span>{game.venueType === 'home' ? labels.home : labels.neutral}</span><strong>{teamName(game.home, english)}</strong></div>
               </div>}
             <span className={`lab-schedule-venue ${game.venueType}`}><MapPin size={14} />{game.venueType === 'home' ? `${labels.home} · ${teamName(game.home, english)}` : labels.neutral}</span>
-            {gameDetails?.games[String(game.id)] && <BoxScore label={labels.boxScore}>{()=>
+            {gameDetails?.games[String(game.id)] && <BoxScore label={labels.boxScore} onOpen={() => setShowFaces(true)}>{()=>
               <div className="lab-schedule-boxscore-content">
                 <h4>{labels.boxScoreTitle}</h4>
                 <small>{english?'Select a player to explore season matchups.':'点击球员姓名查看赛季对位。'}</small>
@@ -190,7 +193,7 @@ export function Schedule202627({onReady}: {onReady?: (ready: boolean) => void}) 
                   <thead><tr><th>{english ? 'PLAYER' : '球员'}</th><th>{labels.min}</th><th>{labels.pts}</th><th>{labels.reb}</th><th>{labels.ast}</th><th>{labels.stl}</th><th>{labels.blk}</th><th>{labels.tov}</th><th>{labels.fg}</th><th>{labels.three}</th><th>{labels.ft}</th><th>{labels.plusMinus}</th></tr></thead>
                   <tbody>{gameDetails.games[String(game.id)].players.map((box) => {
                     return <tr key={`${box.playerId}-${box.team}`}>
-                      <th scope="row"><span className="lab-schedule-boxscore-player"><Portrait player={{id:Number(box.playerId),name:box.name,teams:[box.team]}} size={32} /><span><Link to={'/matchups/?season=2026-27&type=regular&player='+encodeURIComponent(box.playerId)}
+                      <th scope="row"><span className="lab-schedule-boxscore-player"><Portrait player={{id:Number(box.playerId),name:box.name,teams:[box.team],espnId:directory.data?.photos.get(Number(box.playerId))}} size={32} pending={directory.isPending} /><span><Link to={'/matchups/?season=2026-27&type=regular&player='+encodeURIComponent(box.playerId)}
                         title={english?'Season matchups':'查看赛季对位'}>{box.name} ↗</Link><small>{teamName(box.team, english)}</small></span></span></th>
                       <td>{box.minutes || '—'}</td><td className="is-emphasis">{box.points}</td><td>{box.rebounds}</td><td>{box.assists}</td><td>{box.steals}</td><td>{box.blocks}</td><td>{box.turnovers}</td><td>{box.fgm}-{box.fga}</td><td>{box.fg3m}-{box.fg3a}</td><td>{box.ftm}-{box.fta}</td><td>{box.plusMinus == null ? '—' : (box.plusMinus > 0 ? '+' : '') + box.plusMinus}</td>
                     </tr>;

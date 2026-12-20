@@ -10,11 +10,15 @@ function combine(parts: Part[]) {
   };
 }
 
+export function useTrackingDirectory(enabled: boolean) {
+  return useQuery({queryKey:['tracking-catalogue'],queryFn:({signal}) => fetchDirectory(signal),
+    staleTime:300000,retry:1,enabled});
+}
+
 // Home, deep links and comparisons share one verified file per season.
 // Keep the query key tied to the full digest, even if a source file is replaced in place.
 export function useTrackingData(season: string, type: string, enabled = true) {
-  const directory = useQuery({queryKey:['tracking-catalogue'],queryFn:({signal}) => fetchDirectory(signal),
-    staleTime:300000,retry:1,enabled});
+  const directory = useTrackingDirectory(enabled);
   const refs = enabled ? directory.data?.refs.filter(r => r.type===type &&
     (season===ROLLUP ? SEASONS.slice(1,4).includes(r.season) : r.season===season)) ?? [] : [];
   const snapshots = useQueries({queries:refs.map(ref => ({

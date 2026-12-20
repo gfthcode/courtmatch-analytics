@@ -60,9 +60,14 @@ and Agent retain their own catalogue and status.
   informed the filters and scoring formula. Source revisions can differ.
 - The importer reads NBA Stats [season totals](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_matchups)
   and [game rosters](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_game_matchups)
-  from SportsDataverse. Only positive tracked exposure enters the dataset.
-  Each file's source digests, date, excluded rows, player count, matchup count
+  from SportsDataverse. Only positive tracked exposure enters chart and ranking
+  calculations. Zero-possession rows are searchable and exportable separately,
+  including any scoring events reported by the source.
+  Each file's source digests, date, zero-possession count, player count, matchup count
   and decompressed SHA-256 are recorded in `data/manifest.json`.
+- Verified NBA IDs are linked to [SportsDataverse player IDs](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_crosswalk)
+  only for rendering portraits. Missing photos fall back to NBA headshots
+  and then initials. The chart export draws only CORS-enabled images.
 - Matchup PPP uses points divided by FGA + 0.44 × FTA + turnovers. Points per
   100 uses tracked possessions, which can be fractional. A missing rate is
   shown as a dash. A player traded midseason retains a full sample when
@@ -77,8 +82,8 @@ and Agent retain their own catalogue and status.
 
 To refresh manually, install DuckDB in a Python environment and use Node 22+.
 Omit `--apply` for a validation-only dry run. A cache directory with the
-original Parquet files and their release metadata in `releases.json` can be
-passed with `--cache`. Refreshing these files never promotes the base catalogue.
+original Parquet files, `releases.json`, four annual crosswalk CSVs and
+`crosswalk-releases.json` can be passed with `--cache`. Refreshing these files never promotes the base catalogue.
 
 ```sh
 python3 scripts/import_matchup_seasons.py --apply
