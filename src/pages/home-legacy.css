@@ -810,3 +810,26 @@
 @media (max-width: 680px) {
   .home-v2 .lab-schedule { margin-inline: -14px; }
 }
+
+.home-v2 {
+  --mt-tint: color-mix(in srgb, var(--home-accent) 14%, var(--panel));
+}
+.home-v2 .hero-players .player-identity .mt-face {
+  display: inline-grid;
+  color: var(--text);
+  font-family: 'Barlow Condensed', sans-serif;
+}
+.home-v2 .player-identity .avatar > span:first-child {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  color: white;
+  font-size: inherit;
+}
+.home-v2 .hero-board .skeleton { min-height:220px; }
+.home-v2 .data-strip a { margin-left:auto; }
+@media (max-width: 720px) {
+  .home-v2 .hero-players .mt-face { width:58px!important; height:58px!important; }
+  .home-v2 .data-strip { gap:6px 14px; }
+  .home-v2 .data-strip a { margin-left:0; }
+}

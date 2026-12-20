@@ -22,7 +22,9 @@ export function searchPlayers(data: Dataset, query: string, team?: string): Play
 }
 
 /** Efficiency is a scoring-event ratio; pointsPer100 uses the recorded possession count. */
-export function calculateMatchupMetrics(record: MatchupRecord, leagueAverage: number | null = null): MatchupMetrics {
+type ScoringInputs = Pick<MatchupRecord, 'points' | 'matchupPossessions' | 'fieldGoalAttempts' | 'fieldGoalsMade'
+  | 'threePointAttempts' | 'threePointMade' | 'freeThrowAttempts' | 'turnovers'>;
+export function calculateMatchupMetrics(record: ScoringInputs, leagueAverage: number | null = null): MatchupMetrics {
   const denominator = record.fieldGoalAttempts + 0.44 * record.freeThrowAttempts + record.turnovers;
   const pointsPer100 = record.matchupPossessions > 0 ? record.points / record.matchupPossessions * 100 : null;
   return {

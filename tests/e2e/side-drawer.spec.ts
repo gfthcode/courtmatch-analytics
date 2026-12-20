@@ -1,5 +1,9 @@
 import { expect, test } from '@playwright/test';
 
+test.beforeEach(async ({page}) => {
+  await page.addInitScript(() => localStorage.setItem('cm-language', 'zh'));
+});
+
 test.describe('CourtMatch side drawer', () => {
   test('opens, highlights the current route, and closes with Escape', async ({ page }) => {
     await page.goto('methodology/');

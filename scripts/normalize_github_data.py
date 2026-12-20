@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import subprocess
 import ssl
@@ -218,6 +219,14 @@ def main() -> None:
         if not manifest["playerPlaytypesSourceUpdatedAt"]:
             raise ValueError("existing verified Synergy source timestamp is required; refusing a partial catalog release")
         stage = work_path / "stage"; stage.mkdir()
+        # Keep the separately verified season snapshots in a full catalogue refresh.
+        for field in ("matchupSeasons", "matchupSeasonsRecordCount", "matchupSeasonsSource"):
+            manifest[field] = previous_manifest[field]
+        for snapshot in manifest["matchupSeasons"]:
+            name = snapshot["file"]
+            if not isinstance(name, str) or not re.fullmatch(r"tracking-202[4-7]-(regular|playoffs)\.json\.gz", name):
+                raise ValueError("Invalid tracking snapshot filename")
+            shutil.copyfile(PREVIOUS_PUBLISHED / name, stage / name)
         validate_stage(players, teams, matchups, playtypes)
         for name, payload in (("players.json", players), ("teams.json", teams), ("matchups.json", matchups), ("player-stats.json", player_stats), ("daily.json", daily), ("playtypes.json", playtypes)):
             write_json(stage / name, payload)
@@ -227,6 +236,9 @@ def main() -> None:
         # Data files first, manifest last: clients observe either the old complete dataset or the new complete dataset.
         PUBLISHED.mkdir(parents=True, exist_ok=True)
         for name in ("players.json", "teams.json", "matchups.json", "player-stats.json", "daily.json", "playtypes.json"):
+            shutil.move(str(stage / name), str(PUBLISHED / name))
+        for snapshot in manifest["matchupSeasons"]:
+            name = snapshot["file"]
             shutil.move(str(stage / name), str(PUBLISHED / name))
         published_mappings = PUBLISHED / "mappings"
         published_mappings.mkdir(parents=True, exist_ok=True)

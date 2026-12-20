@@ -27,7 +27,7 @@ const modules: Module[] = [
   ] },
   { label: '对位杀手', href: '/matchups', icon: Activity, links: [
     { label: '联盟对位', href: '/matchups', detail: '筛选直接攻防对位记录' },
-    { label: '球员对位', href: '/matchup/player', detail: '查看单名球员的对位样本' },
+    { label: '球员对位', href: '/matchup/player', detail: '查看双向攻防明细' },
     { label: '球员比较', href: '/comparison', detail: '比较两名球员的攻防结果' },
     { label: '对位效率榜', href: '/rankings', detail: '按每 100 对位回合排序' },
   ] },

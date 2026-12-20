@@ -46,6 +46,48 @@ A manifest with `status: "stale"` keeps the published JSON available for inspect
 but it is not presented as Live data. Only `status: "live"` may receive the Live
 label, and only after the validation gates below pass.
 
+## NBA matchup explorer
+
+[League matchups](https://gfthcode.github.io/courtmatch-analytics/matchups/) and
+[head-to-head](https://gfthcode.github.io/courtmatch-analytics/matchups/player/?season=2026-27&type=regular&leftPlayer=1629627&rightPlayer=203932)
+open in English for first-time visitors and remember an explicit language choice.
+The [classic explorer](https://gfthcode.github.io/courtmatch-analytics/matchups/?view=classic)
+and Agent retain their own catalogue and status.
+
+- Seven independent snapshots cover the 2023–24 through 2026–27 regular seasons
+  and the first three postseasons. The three-season view pools 2023–24 through
+  2025–26, recomputing rates from totals. The [reference explorer](https://www.surennba.com/matchup)
+  informed the filters and scoring formula. Source revisions can differ.
+- The importer reads NBA Stats [season totals](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_matchups)
+  and [game rosters](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_game_matchups)
+  from SportsDataverse. Only positive tracked exposure enters the dataset.
+  Each file's source digests, date, excluded rows, player count, matchup count
+  and decompressed SHA-256 are recorded in `data/manifest.json`.
+- Matchup PPP uses points divided by FGA + 0.44 × FTA + turnovers. Points per
+  100 uses tracked possessions, which can be fractional. A missing rate is
+  shown as a dash. A player traded midseason retains a full sample when
+  filtering by any team they represented.
+- The [2026–27 schedule](https://gfthcode.github.io/courtmatch-analytics/schedule/)
+  uses the [NBA schedule PDF](https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf)
+  with 30 regular-season additions and two December date changes verified
+  against [ESPN](https://www.espn.com/nba/schedule/_/date/20261204) and PBPStats.
+  Updated games carry ESPN event IDs. [NBA player game logs](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_player_game_logs)
+  and [PBPStats](https://www.pbpstats.com/) supply completed box scores.
+  The knockout final does not count toward the 82-game regular season.
+
+To refresh manually, install DuckDB in a Python environment and use Node 22+.
+Omit `--apply` for a validation-only dry run. A cache directory with the
+original Parquet files and their release metadata in `releases.json` can be
+passed with `--cache`. Refreshing these files never promotes the base catalogue.
+
+```sh
+python3 scripts/import_matchup_seasons.py --apply
+node scripts/validate-matchup-seasons.mjs data
+node scripts/validate-game-details.mjs data
+pnpm exec vitest run src/lib/tracking.test.ts
+node --test scripts/validate-matchup-seasons.test.mjs scripts/validate-game-details.test.mjs
+```
+
 ## Data release policy
 
 - `data/manifest.json` is the only browser-visible catalogue entry point.

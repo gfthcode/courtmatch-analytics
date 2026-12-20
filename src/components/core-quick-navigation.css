@@ -60,7 +60,8 @@
 
 /* The core shortcuts share the original cream header instead of adding a second bar. */
 .site-header .core-quick-nav--top {
-  flex: 1 1 auto;
+  container-type: inline-size;
+  flex: 1 1 0;
   min-width: 0;
   min-height: 0;
   gap: 0;
@@ -83,6 +84,29 @@
   border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
   background: color-mix(in srgb, var(--accent) 9%, var(--bg));
   color: var(--text);
+}
+
+/* Fit the English labels to the available header space at laptop widths. */
+@media (min-width: 761px) {
+  header.site-header { column-gap: clamp(8px, 1vw, 16px); }
+  .site-header .core-quick-nav--top .core-quick-nav-link { padding-inline: 6px; gap: 5px; }
+  @container (max-width: 620px) {
+    .site-header .core-quick-nav--top .core-quick-nav-link svg { display: none; }
+    .site-header .core-quick-nav--top .core-quick-nav-link { padding-inline: 5px; }
+  }
+  @container (max-width: 498px) {
+    .site-header .core-quick-nav--top .core-quick-nav-link { font-size: 11px; padding-inline: 3px; }
+    .site-header .core-quick-nav--top .core-quick-nav-links { gap: 1px; }
+  }
+}
+@media (min-width: 761px) and (max-width: 1230px) {
+  .site-header .brand small, .site-header .header-actions kbd { display:none; }
+  .site-header > .header-actions { gap:2px; }
+}
+@media (min-width: 761px) and (max-width: 1020px) {
+  .site-header .header-actions :is(.nba-badge,.agent-header-entry span),
+  .site-header .navigation-toggle .navigation-toggle-label { display:none; }
+  .site-header .header-actions .button { padding-inline:5px; min-width:34px; }
 }
 
 /* Keep every secondary module reachable from one compact menu on all screens. */
@@ -122,6 +146,9 @@
   .site-header > .header-actions :is(.nba-badge, kbd, .agent-header-entry span),
   .site-header > .brand small { display: none; }
   .site-header .core-quick-nav--top { order: 2; flex: 1 1 65%; min-width: 0; margin: 0; }
+  .site-header .core-quick-nav--top .core-quick-nav-links { scroll-snap-type:x proximity; }
+  .site-header .core-quick-nav--top .core-quick-nav-link { scroll-snap-align:start; }
+  .site-header .core-quick-nav--top .core-quick-nav-link:not(.is-active) svg { display:none; }
   .site-header > .module-nav { order: 3; }
   .site-header > .navigation-toggle { margin: 0; width: 40px; height: 40px; padding: 0; }
   .site-header > .navigation-toggle .navigation-toggle-label { display: none; }

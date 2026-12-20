@@ -1,0 +1,84 @@
+import { describe, expect, it } from 'vitest';
+import {
+  columnRanks, distribution, featuredMatchups, format, opponents, orderRows, roster,
+  summarize, threshold, trackingParams, type Directory, type Opponent, type TrackingFile,
+} from './tracking';
+
+const forward = [1,2,3,1007,14,2,0,1,3,10,3,9,5,8,900,90,3];
+const reverse = [2,1,3,1274,39,2,4,1,15,23,3,6,6,11,960,102,4];
+const old = [1,2,3,647,2,1,1,0,1,4,0,1,0,0,750,80,1];
+const directory: Directory = {
+  refs:[], codes:new Map([[11,'DEN'],[12,'NOP'],[13,'ORL']]), profiles:new Map(), status:'stale',
+};
+const file: TrackingFile = {
+  ref:{season:'2026-27',type:'regular',file:'tracking-2027-regular.json.gz',sourceUpdatedAt:'2026-12-18T00:00:00Z',
+    rosterUpdatedAt:'2026-12-18T00:00:00Z', sha256:'a'.repeat(64), playerCount:2, recordCount:2,sourceRecordCount:2, excludedZeroPossessions:0},
+  players:[[1,'A',[[11,22],[13,4]]],[2,'B',[[12,28]]]],
+  offense:new Map([[1,[forward]],[2,[reverse]]]), defense:new Map([[2,[forward]],[1,[reverse]]]),
+};
+const players = roster([file],directory);
+function opponent(id: number, possessions:number, ppp:number|null):Opponent {
+  return { ...summarize([forward]), ppp, possessions, player:{id,name:String(id),teams:['DEN']}, rows:[forward] };
+}
+
+describe('NBA matchup snapshots', () => {
+  it('normalizes incoming player links without overriding explicit CourtMatch selections', () => {
+    const p = trackingParams(new URLSearchParams('year=2027&season=regular&left=1&right=2&rightPlayer=3'));
+    expect(Object.fromEntries(p)).toEqual({season:'2026-27',type:'regular',leftPlayer:'1',rightPlayer:'3'});
+    expect(trackingParams(new URLSearchParams('year=2023-2026&season=playoffs')).get('season')).toBe('2023-26');
+    expect(trackingParams(new URLSearchParams('year=2022')).get('season')).toBe('2022');
+  });
+  it('distinguishes fractional tracking possessions from scoring events', () => {
+    const stats = summarize([forward]);
+    expect(stats.ppp).toBeCloseTo(14/(10+0.44*8));
+    expect(stats.per100).toBeCloseTo(1400/100.7);
+    expect(format(stats.three,'three')).toBe('33.3%');
+    expect(stats.minutes).toBe(1.5);
+  });
+  it('pools integers before computing percentages and rates', () => {
+    const stats = summarize([forward,old]);
+    expect(stats).toMatchObject({possessions:165.4,points:16,fgm:4,fga:14,turnovers:1});
+    expect(format(stats.fg,'fg')).toBe('28.6%');
+    expect(stats.ppp).toBeCloseTo(16/(14+0.44*8+1));
+  });
+  it('keeps empty attempts missing without dropping the tracked sample', () => {
+    const stats = summarize([[1,2,1,5,...Array(10).fill(0),10,0,0]]);
+    expect(stats).toMatchObject({ppp:null,fg:null,three:null,per100:0,possessions:0.5});
+    expect(format(stats.fg,'fg')).toBe('—');
+  });
+  it('retains traded players, and separates offense from defense by NBA ID', () => {
+    expect(players[0].teams).toEqual(['DEN','ORL']);
+    expect(opponents([file],players,1,false)[0]).toMatchObject({points:14,player:{id:2}});
+    expect(opponents([file],players,1,true)[0]).toMatchObject({points:39,player:{id:2}});
+    expect(opponents([file],players,3,false)).toEqual([]);
+    expect(() => roster([file],{...directory,codes:new Map()})).toThrow(/team ID/);
+  });
+  it('keeps one featured direction and a restorable link per pair', () => {
+    const picks = featuredMatchups(file,directory);
+    expect(picks).toHaveLength(1);
+    expect(picks[0].href).toContain('leftPlayer=2&rightPlayer=1');
+  });
+  it('chooses sensible automatic thresholds and respects an explicit minimum', () => {
+    expect(threshold(64.5,null,false)).toEqual({minimum:17,quartiles:[0,17,33,49,64.5]});
+    expect(threshold(0.4,null,false).minimum).toBe(0.4);
+    expect(threshold(64.5,null,true).minimum).toBe(0);
+    expect(threshold(64.5,'70',false).minimum).toBe(70);
+    expect(threshold(64.5,'0',false).minimum).toBe(0);
+  });
+  it('gives ties equal color and rank, omits missing values even in ascending order', () => {
+    const ranks=columnRanks([1,3,3,null]);
+    expect(ranks.get(3)).toEqual({rank:1,count:3,intensity:1});
+    expect(ranks.get(1)).toEqual({rank:3,count:3,intensity:-1});
+    expect(columnRanks([1,1]).get(1)?.intensity).toBe(0);
+    const rows=[opponent(1,5,null),opponent(2,25,1),opponent(3,36,1),opponent(4,40,2)];
+    expect(orderRows(rows,'ppp',true).map(r=>[r.player.id,r.rank])).toEqual([[3,1],[2,1],[4,3],[1,null]]);
+  });
+  it('picks high-volume extremes and never invents a pick for an empty quadrant', () => {
+    const rows=[opponent(1,1,1),opponent(2,100,3),opponent(3,99,0),opponent(4,500,null)];
+    const chart=distribution(rows,'ppp');
+    expect(chart.dots).toHaveLength(3);
+    expect(chart.high?.player.id).toBe(2);
+    expect(chart.low?.player.id).toBe(3);
+    expect(distribution([rows[0]],'ppp').high).toBeUndefined();
+  });
+});

@@ -25,7 +25,7 @@ const translations: Record<string, string> = {
   '支持 CourtMatch': 'Support CourtMatch', '反馈与建议': 'Feedback & suggestions', '社交媒体': 'Social media', '按 Escape 关闭导航': 'Press Escape to close navigation',
   '主页板块': 'Home sections', '选择功能入口': 'CHOOSE A MODULE', '球员数据表': 'Player stats table', '赛季基础与高阶数据表': 'Season base and advanced stats', '并排比较球员表现': 'Compare player performance side by side', '进攻打法': 'Offensive play types', '查看 Synergy 进攻方式': 'Explore Synergy play types', '按比赛日期浏览球员表现': 'Browse player performances by game date', '查看已核验的球员来源字段': 'View verified player origin fields',
   '球队目录': 'Team directory', '搜索球队并进入球队档案': 'Search teams and open team profiles', '浏览球队效率分布': 'Explore team efficiency distribution', '切换进攻、防守与回合类型': 'Switch offense, defense and play types', '对照两支球队的已发布指标': 'Compare published metrics for two teams', '按指标与样本门槛筛选': 'Filter by metric and sample threshold',
-  '筛选直接攻防对位记录': 'Filter direct offensive and defensive matchups', '查看单名球员的对位样本': 'Review matchup samples for one player', '比较两名球员的攻防结果': 'Compare offensive and defensive results', '按每 100 对位回合排序': 'Rank points per 100 matchup possessions',
+  '筛选直接攻防对位记录': 'Filter direct offensive and defensive matchups', '查看双向攻防明细': 'Compare both scoring directions', '比较两名球员的攻防结果': 'Compare offensive and defensive results', '按每 100 对位回合排序': 'Rank points per 100 matchup possessions',
   '球员薪资页': 'Player salary fields', '查看球员薪资字段规划': 'Review planned player salary fields', '球员薪资比较': 'Player salary comparison', '查看可用字段与数据门槛': 'Review available fields and data requirements', '球队薪资比较': 'Team salary comparison', '查看球队薪资字段规划': 'Review planned team salary fields',
   '查看已完成、计划与产品边界': 'Review shipped work, plans and product boundaries', '查看数据新鲜度和发布检查': 'Review data freshness and release checks', '阅读指标定义与样本说明': 'Read metric definitions and sample notes', '追溯来源、日期与覆盖范围': 'Trace sources, dates and coverage', '调整显示与语言偏好': 'Adjust display and language preferences',
   '并列查看进攻、防守与差值': 'Compare offense, defense and the gap', '按当前数据覆盖查看效率差': 'Rank efficiency gaps in current coverage', '切换到球队防守打法': 'Switch to team defensive play types', '从防守方角度检查对位': 'Inspect matchups from the defender perspective',
@@ -62,13 +62,13 @@ const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguageState] = useState<Language>(() => {
-    try { return localStorage.getItem('cm-language') === 'en' ? 'en' : 'zh'; } catch { return 'zh'; }
+    try { return localStorage.getItem('cm-language') === 'zh' ? 'zh' : 'en'; } catch { return 'en'; }
   });
   const setLanguage = useCallback((next: Language) => { setLanguageState(next); try { localStorage.setItem('cm-language', next); } catch { /* keep session-only */ } }, []);
   useEffect(() => {
     const syncLanguage = (event: StorageEvent) => {
-      if (event.key !== 'cm-language') return;
-      setLanguageState(event.newValue === 'en' ? 'en' : 'zh');
+      if (event.key !== null && event.key !== 'cm-language') return;
+      setLanguageState(event.newValue === 'zh' ? 'zh' : 'en');
     };
     window.addEventListener('storage', syncLanguage);
     return () => window.removeEventListener('storage', syncLanguage);

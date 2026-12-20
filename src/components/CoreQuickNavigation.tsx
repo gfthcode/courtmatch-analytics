@@ -1,5 +1,5 @@
 import { Activity, BarChart3, CalendarDays, Home, Newspaper, UsersRound, UserRoundSearch } from 'lucide-react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import { useLanguage } from '../i18n';
 import './core-quick-navigation.css';
 
@@ -15,6 +15,9 @@ const shortcuts = [
 
 export function CoreQuickNavigation() {
   const { language, t } = useLanguage();
+  const { pathname } = useLocation();
+  const compact: Record<string, string> = { '球员总览': 'Players', '球员比较': 'Compare', '新赛季赛程': 'Schedule' };
+  const isMatchupAlias = /^\/matchup(?:\/|$)/.test(pathname);
 
   return <nav className="core-quick-nav core-quick-nav--top" aria-label={language === 'en' ? 'Core features' : '核心功能快捷入口'}>
     <div className="core-quick-nav-links">
@@ -22,10 +25,10 @@ export function CoreQuickNavigation() {
         key={href}
         to={href}
         end={href === '/'}
-        className={({ isActive }) => `core-quick-nav-link${isActive ? ' is-active' : ''}`}
+        className={({ isActive }) => `core-quick-nav-link${isActive || (href === '/matchups' && isMatchupAlias) ? ' is-active' : ''}`}
       >
         <Icon size={15} aria-hidden="true" />
-        <span>{t(label)}</span>
+        <span>{language === 'en' ? compact[label] ?? t(label) : t(label)}</span>
       </NavLink>)}
     </div>
   </nav>;

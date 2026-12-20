@@ -1,4 +1,5 @@
 /** Fail-closed validation for browser-facing NBA-only CourtMatch data. */
+import { validateMatchupSeasons } from './validate-matchup-seasons.mjs';
 import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { resolve, sep } from 'node:path';
@@ -57,4 +58,5 @@ if(manifest.teamStats){const records=await json(manifest.teamStats);assert(Array
 const sourceFields={球员目录:'playerDirectorySourceUpdatedAt',对位记录:'matchupSourceUpdatedAt',球员统计与比赛日志:'playerStatsSourceUpdatedAt',每日球员日志:'dailySourceUpdatedAt',球员打法快照:'playerPlaytypesSourceUpdatedAt',球队打法快照:'teamPlaytypesSourceUpdatedAt',球队统计快照:'teamStatsSourceUpdatedAt'};const checkedAt=Date.parse(manifest.dataQualityCheckedAt);for(const [label,field] of Object.entries(sourceFields)){assert(Number.isInteger(manifest.sourceAgeDays[label])&&manifest.sourceAgeDays[label]>=0,`invalid source age for ${label}`);const age=Math.max(0,Math.floor((checkedAt-Date.parse(manifest[field]))/86400000));assert(Math.abs(age-manifest.sourceAgeDays[label])<=1,`source age does not match ${field}`);if(manifest.sourceAgeDays[label]>30){assert(manifest.status==='stale',`${field} is stale but manifest is not stale`);assert(manifest.staleReasons.some(reason=>reason.includes(label)),`${field} is stale but its stale reason is missing`)}}
 assert(typeof manifest.nbaStatsDataThrough==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(manifest.nbaStatsDataThrough)&&Number.isInteger(manifest.nbaStatsDataAgeDays)&&manifest.nbaStatsDataAgeDays>=0,'NBA Stats game-log cutoff metadata is invalid');const gameLogAge=Math.max(0,Math.floor((checkedAt-Date.parse(`${manifest.nbaStatsDataThrough}T00:00:00Z`))/86400000));assert(Math.abs(gameLogAge-manifest.nbaStatsDataAgeDays)<=1,'NBA Stats game-log age does not match cutoff date');if(manifest.nbaStatsDataAgeDays>7)assert(manifest.status==='stale'&&manifest.staleReasons.some(reason=>reason.includes('球员比赛日志')),'old game logs must be disclosed and mark data stale');
 assert(matchups.length===manifest.matchupRecordCount,'matchup count mismatch');
+await validateMatchupSeasons(directory, manifest, teamIds);
 console.log(`Validated ${manifest.provider} ${manifest.status} NBA dataset ${manifest.version}: ${players.length} players, ${matchups.length} matchups.`);
