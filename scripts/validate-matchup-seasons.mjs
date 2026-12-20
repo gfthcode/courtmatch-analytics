@@ -18,6 +18,42 @@ const validStamp = value => typeof value === 'string' && /^\d{4}-\d\d-\d\dT\d\d:
 const positive = value => Number.isSafeInteger(value) && value > 0;
 const count = value => Number.isSafeInteger(value) && value >= 0;
 
+function validateTeamSplits(doc, ref) {
+  const data = doc.offenseTeamSplits;
+  assert.ok(Array.isArray(data) && count(ref.splitPairCount) && count(ref.splitRowCount)
+    && data.length === ref.splitRowCount, 'Invalid team split counts');
+  const memberships = new Map(doc.players.map(([pid,,teams])=>[pid,new Map(teams)]));
+  const groups = new Map();
+  for (const row of data) {
+    assert.ok(Array.isArray(row) && row.length === layout.length + 1 && row.every(count), 'Invalid team split');
+    const [off, def, team, gp, , pts, , , , fgm, fga, m3, a3, ftm, fta, time, teamPts] = row;
+    assert.ok(gp && time && (memberships.get(off)?.get(team) ?? 0) >= gp, 'Unknown team stint or invalid games');
+    assert.ok(fgm <= fga && m3 <= a3 && m3 <= fgm && a3 <= fga && fgm - m3 <= fga - a3 && ftm <= fta
+      && pts === 2*fgm + m3 + ftm && pts <= teamPts, 'Invalid scoring in team split');
+    const key = off + '/' + def;
+    if (!groups.has(key)) groups.set(key, new Map());
+    const group = groups.get(key);
+    assert.ok(!group.has(team), 'Duplicate team split');
+    group.set(team, row);
+  }
+  assert.equal(groups.size, ref.splitPairCount, 'Split pair count mismatch');
+  assert.equal(ref.byOffenseTeamRecordCount, doc.rows.length + doc.zeroPossessionEvents.length + data.length - groups.size,
+    'Expanded record count mismatch');
+  for (const row of doc.rows) {
+    const key = row[0] + '/' + row[1];
+    const group = groups.get(key);
+    if (!group) continue;
+    assert.ok(group.size >= 2, 'A split must contain multiple teams');
+    for (let i = 2; i < layout.length; ++i) {
+      let sum = 0;
+      for (const part of group.values()) sum += part[i+1];
+      assert.equal(sum, row[i], 'Team splits disagree with ' + layout[i] + ' for ' + key);
+    }
+    groups.delete(key);
+  }
+  assert.equal(groups.size, 0, 'Split without a corresponding positive season sample');
+}
+
 export function validatePeriod(doc, ref, teamIds) {
   assert.equal(doc.version, 1);
   assert.deepEqual(doc.fields, layout, 'Unexpected matchup metric order');
@@ -66,6 +102,7 @@ export function validatePeriod(doc, ref, teamIds) {
     }
   }
   assert.equal(used.size, players.size, 'Unreferenced tracking player');
+  validateTeamSplits(doc,ref);
   return players;
 }
 

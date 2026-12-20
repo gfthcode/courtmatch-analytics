@@ -9,7 +9,7 @@ import { Portrait, TrackingChart } from '../components/TrackingChart';
 import { useLanguage } from '../i18n';
 import { copyLink, downloadCSV } from '../lib/export';
 import { teamName } from '../lib/nba-teams';
-import { columnRanks, untrackedEvents, threshold, trackingParams, format, opponents, orderRows, roster, ROLLUP, SEASONS, summarize,
+import { columnRanks, teamStints, untrackedEvents, threshold, trackingParams, format, opponents, orderRows, roster, ROLLUP, SEASONS, summarize,
   type Directory, type Metric, type Opponent, type Stats, type TrackedPlayer, type TrackingFile } from '../lib/tracking';
 import './tracking.css';
 
@@ -183,6 +183,76 @@ function MatchupTable({ rows, ctx, focus, onFocus, pairUrl, owner, defense }: {
   </section>;
 }
 
+function TeamStints({ctx, player, other, defense = false}: {
+  ctx: Context; player: TrackedPlayer; other?: TrackedPlayer; defense?: boolean;
+}) {
+  const { en, files, players, period } = ctx;
+  const [open, setOpen] = useState(!!other || window.location.hash==='#team-stints');
+  const [queryText, setQueryText] = useState('');
+  const [team, setTeam] = useState('');
+  const names = useMemo(()=>new Map(players.map(p=>[p.id,p])),[players]);
+  const entries = useMemo(()=>teamStints(files,player.id,defense,other?.id),[files,player.id,defense,other?.id]);
+  if (!entries.length) return null;
+  const teams = [...new Set(entries.map(x=>x.team))].sort();
+  const singleDirection = !!other && entries.every(x=>x.row[0]===entries[0].row[0]);
+  const scope = singleDirection ? names.get(entries[0].row[0])!.name + (en?' on offense vs ':' 进攻，对位 ') + names.get(entries[0].row[1])!.name :
+    other ? player.name+' ↔ '+other.name : player.name + ' · ' + (defense ? (en?'Defense':'防守') : (en?'Offense':'进攻'));
+  const matching = entries.filter(x=>(!team || x.team===team) &&
+    (!queryText || matches(names.get(x.row[0])!,queryText) || matches(names.get(x.row[1])!,queryText)));
+  const headings = en ? ['Season','Offense','Team','Defense','Poss','Matchup PPP','GP','PTS','FG','3PT','FT','AST','TOV','BLK','Min','Team PTS','Shooting fouls'] :
+    ['赛季','进攻方','效力球队','防守方','回合','对位效率','场次','得分','投篮','三分','罚球','助攻','失误','盖帽','分钟','球队得分','投篮犯规'];
+  const values = ({row,team,season}:typeof entries[number]) => [
+    season,names.get(row[0])!.name,en?team:teamName(team,false),names.get(row[1])!.name,
+    (row[3]/10).toFixed(1),row[3] ? format(summarize([row]).ppp,'ppp') : '—',row[2],row[4],
+    row[8]+'/'+row[9],row[10]+'/'+row[11],row[12]+'/'+row[13],row[5],row[6],row[7],
+    (row[14]/600).toFixed(1),row[15],row[16]
+  ];
+  // Keep the team and key stats visible on phones. The heading already names
+  // both players for one-direction pairs. The download always keeps every ID.
+  const opponentCol = other || defense ? 1 : 3;
+  const visible = [2, ...(singleDirection?[]:[opponentCol]), 4,5,7,6,8,9,10,11,12,13,14,15,16];
+  return <details id="team-stints" className="mt-box mt-audit mt-stints" open={open} onToggle={e=>setOpen(e.currentTarget.open)}>
+    <summary><span>{en?'Team splits after a trade':'换队前后对位明细'} · {entries.length}
+      <small>{scope}</small></span><ChevronDown size={15}/></summary>
+    {open && <>
+      <p>{en?'Same opponent, different offensive teams. The season totals already include these stints. Filters here affect only this table.':
+        '同赛季，同一防守人，按进攻球员当时效力的球队拆分。赛季合计已包含这些记录，筛选只影响本表。'}</p>
+      <div className="mt-between">
+        <div className="mt-actions">
+          <select aria-label={en?'Offensive team for split':'按进攻方效力球队筛选'} value={team} onChange={e=>setTeam(e.target.value)}>
+            <option value="">{en?'All offensive teams':'进攻方全部球队'}</option>
+            {teams.map(t=><option key={t} value={t}>{teamName(t,en)}</option>)}
+          </select>
+          {!other && <input type="search" value={queryText} onChange={e=>setQueryText(e.target.value)}
+            aria-label={en?'Find a player in team splits':'搜索换队明细'} placeholder={en?'Search players':'搜索球员'}/>}
+        </div>
+        <div className="mt-actions">
+          <small aria-live="polite">{matching.length} / {entries.length}</small>
+          <Button disabled={!matching.length} onClick={()=>downloadCSV('CourtMatch-'+ctx.season+'-'+ctx.type+'-team-splits.csv',
+            [...headings,en?'Offense ID':'进攻方编号',en?'Defense ID':'防守方编号',en?'Team code':'球队代码',en?'Game file updated':'逐场文件更新'],
+            matching.map(r=>[...values(r),r.row[0],r.row[1],r.team,r.source]))}><Download size={15}/>CSV</Button>
+        </div>
+      </div>
+      {matching.length ? <div className="mt-scroll" tabIndex={0}>
+        <table><caption className="sr-only">{period} · {en?'By offensive team':'按进攻方效力球队拆分'}</caption>
+          <thead><tr>{visible.map(i=><th scope="col" key={i}>{headings[i]}</th>)}</tr></thead>
+          <tbody>{matching.map(item=>{
+            const cells = values(item);
+            return <tr key={[item.season,item.team,item.row[0],item.row[1]].join('/')}>
+              {visible.map(i=>i===2 ? <th scope="row" key={i}><b>{cells[i]}</b>
+                {files.length>1 && <small>{item.season}</small>}</th> :
+                <td key={i} className={i===opponentCol?'mt-stint-player':undefined}>
+                  {i===opponentCol && !other ?
+                    <Link to={'/matchups/player/?'+new URLSearchParams({season:item.season,type:ctx.type,
+                      leftPlayer:String(item.row[0]),rightPlayer:String(item.row[1])})+'#team-stints'}>{cells[i]} ↗</Link> : cells[i]}
+                </td>)}
+            </tr>;
+          })}</tbody>
+        </table></div> : <p>{en?'No matching team splits.':'没有符合条件的换队明细。'}</p>}
+    </>}
+  </details>;
+}
+
 function ZeroEvents({ ctx, player, other, defense = false, initiallyOpen = false }: {
   ctx: Context; player: TrackedPlayer; other?: TrackedPlayer; defense?: boolean; initiallyOpen?: boolean;
 }) {
@@ -338,6 +408,7 @@ function Explorer({ ctx, pathId }: { ctx: Context; pathId?: string }) {
       <MatchupTable rows={rows} ctx={ctx} focus={pinned} onFocus={focus} owner={owner} defense={defense} pairUrl={pairUrl}/>
     </> : <div className="mt-box mt-empty"><h2>{en?'No matchups meet these filters':'暂无符合条件的对位'}</h2>
       <Button onClick={resetView}>{en?'Show all opponents':'显示全部对手'}</Button></div>}
+    <TeamStints ctx={ctx} player={owner} defense={defense} key={'stints-'+owner.id+'-'+defense+'-'+ctx.season+ctx.type}/>
     <ZeroEvents ctx={ctx} player={owner} defense={defense} key={owner.id+'-'+defense+'-'+period}/>
   </>;
 }
@@ -423,6 +494,7 @@ function Pair({ ctx }: { ctx: Context }) {
         </Link>)}
       </div>}
     </section>)}
+    {first && second && <TeamStints ctx={ctx} player={first} other={second} key={'stints-'+first.id+'-'+second.id+'-'+ctx.season+ctx.type}/>}
     {first && second && <ZeroEvents ctx={ctx} player={first} other={second} initiallyOpen={onlyEvents} key={first.id+'-'+second.id+'-'+period}/>}
   </>;
 }
@@ -434,7 +506,8 @@ function SnapshotView({ files, directory, season, type, pair, pathId, update, pa
   const en = useLanguage().language==='en';
   const players = useMemo(() => roster(files,directory),[files,directory]);
   useEffect(() => {
-    if (window.location.hash === '#tracking-notes') document.getElementById('tracking-notes')?.scrollIntoView();
+    const hash = window.location.hash;
+    if (hash === '#tracking-notes' || hash === '#team-stints') document.getElementById(hash.slice(1))?.scrollIntoView();
   },[]);
   const teams = useMemo(() => [...new Set(players.flatMap(p => p.teams))].sort(),[players]);
   const codes = (key: string) => params.get(key)?.split(',').map(value =>
@@ -445,11 +518,14 @@ function SnapshotView({ files, directory, season, type, pair, pathId, update, pa
   const period = season+' · '+(type==='regular'?(en?'Regular season':'常规赛'):(en?'Playoffs':'季后赛'));
   const excluded = files.reduce((sum,x) => sum + x.ref.excludedZeroPossessions,0);
   const sourceRows = files.reduce((sum,x) => sum + x.ref.recordCount,0);
+  const expandedRows = files.reduce((sum,x) => sum + x.ref.byOffenseTeamRecordCount,0);
+  const splitPairs = files.reduce((sum,x) => sum + x.ref.splitPairCount,0);
   const ctx = {files,players,teams,en,season,type,period,date,params,update};
   return <>
     <div className="mt-meta">
       <span>{en?'Snapshot':'数据快照'} · {date}</span>
-      <span>{players.length} {en?'players':'位球员'} · {sourceRows.toLocaleString('en-US')} {en?'season records':'条单季记录'}</span>
+      <span>{players.length} {en?'players':'位球员'} · {sourceRows.toLocaleString('en-US')} {en?'positive samples':'条有效对位'}</span>
+      <span>{expandedRows.toLocaleString('en-US')} {en?'rows by offensive team':'条按进攻球队拆分的记录'}</span>
       {directory.status === 'stale' && <Link to="/sources/">{en?'Base catalogue · stale data':'基础目录 · 数据已过期'}</Link>}
       <a href="#tracking-notes">{en?'Source & formulas':'数据来源和口径'} ↓</a>
     </div>
@@ -468,9 +544,11 @@ function SnapshotView({ files, directory, season, type, pair, pathId, update, pa
       <details><summary>{en?'Sources and coverage':'来源和覆盖范围'}</summary>
         <p>{en?'NBA Stats via SportsDataverse. Dates refer to file updates. The separate zero-possession table contains ' :
           '数据来自 SportsDataverse 发布的 NBA 统计。日期为文件更新时间，零回合表单独保留 '}{excluded}{en?' rows.':' 条记录。'}</p>
+        {splitPairs>0 && <p>{en?'Breaking down '+splitPairs+' multi-team matchups by offensive team gives '+expandedRows.toLocaleString('en-US')+' rows including zero-possession records. Each pair counts once in the season rankings.' :
+          '按进攻球队展开 '+splitPairs+' 组跨队对位后，共 '+expandedRows.toLocaleString('en-US')+' 条记录，包含零回合记录。单季排名中每组对位只计一次。'}</p>}
         {files.map(({ref}) => <p key={ref.file}>{ref.season} · {ref.recordCount.toLocaleString('en-US')} ·
           {' '}<a href="https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_matchups" target="_blank" rel="noreferrer">{en?'Season totals':'赛季统计'} {ref.sourceUpdatedAt.slice(0,10)} ↗</a>
-          {' / '}<a href="https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_game_matchups" target="_blank" rel="noreferrer">{en?'Rosters':'逐场名单'} {ref.rosterUpdatedAt.slice(0,10)} ↗</a></p>)}
+          {' / '}<a href="https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_stats_game_matchups" target="_blank" rel="noreferrer">{en?'Game logs and rosters':'逐场记录与名单'} {ref.rosterUpdatedAt.slice(0,10)} ↗</a></p>)}
         <p>{en?'This view uses NBA season totals. Different releases of tracking data can revise possessions or shot assignments for the same matchup.' :
           '本页使用 NBA 赛季汇总。不同批次的追踪数据可能调整回合数或投篮归属，同一对位的统计会有差异。'}</p>
         <p><a href="https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_crosswalk" target="_blank" rel="noreferrer">

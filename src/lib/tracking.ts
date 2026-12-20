@@ -44,6 +44,8 @@ const refSchema = z.object({
   sourceUpdatedAt: z.iso.datetime(), rosterUpdatedAt: z.iso.datetime(),
   playerCount: z.number().int().positive(), recordCount: z.number().int().positive(),
   sourceRecordCount: z.number().int().positive(), excludedZeroPossessions: z.number().int().nonnegative(),
+  splitPairCount: z.number().int().nonnegative(), splitRowCount: z.number().int().nonnegative(),
+  byOffenseTeamRecordCount: z.number().int().positive(),
 });
 const catalogue = z.object({
   ...photoFields,
@@ -57,10 +59,11 @@ export type SeasonRef = z.infer<typeof refSchema>;
 type Entry = [number, string, [number, number][]];
 export type TrackedPlayer = { id: number; name: string; teams: string[]; profile?: Player; espnId?: number };
 type Raw = {
-  rows: number[][]; zeroPossessionEvents: number[][]; players: Entry[]; fields: string[]; version: number;
+  rows: number[][]; zeroPossessionEvents: number[][]; offenseTeamSplits: number[][]; players: Entry[]; fields: string[]; version: number;
   season: string; type: SeasonType; sourceUpdatedAt: string;
 };
-export type TrackingFile = { ref: SeasonRef; zeroPossessionEvents: number[][]; players: Entry[]; offense: Map<number, number[][]>; defense: Map<number, number[][]> };
+export type TeamStint = { team: string; row: number[] };
+export type TrackingFile = { ref: SeasonRef; stints: TeamStint[]; zeroPossessionEvents: number[][]; players: Entry[]; offense: Map<number, number[][]>; defense: Map<number, number[][]> };
 export type Directory = Awaited<ReturnType<typeof fetchDirectory>>;
 const base = (import.meta.env?.VITE_GITHUB_DATA_BASE_URL || (import.meta.env?.BASE_URL || '/') + 'data').replace(/\/$/, '');
 
@@ -89,6 +92,8 @@ export async function fetchDirectory(signal: AbortSignal) {
       !SEASONS.slice(0, 4).includes(ref.season) ||
       ref.file !== 'tracking-' + (Number(ref.season.slice(0, 4)) + 1) + '-' + ref.type + '.json.gz' ||
       (ref.season === SEASONS[0] && ref.type === 'playoffs') ||
+      ref.splitRowCount < 2 * ref.splitPairCount || ref.splitPairCount > ref.recordCount ||
+      ref.sourceRecordCount + ref.splitRowCount - ref.splitPairCount !== ref.byOffenseTeamRecordCount ||
       ref.recordCount + ref.excludedZeroPossessions !== ref.sourceRecordCount)) throw new Error('Incomplete tracking catalogue');
   const [teams, players] = await Promise.all([json(manifest.teams).then(v => z.array(teamSchema).parse(v)),
     json(manifest.players).then(v => z.array(playerSchema).parse(v))]);
@@ -143,7 +148,48 @@ export async function fetchTracking(ref: SeasonRef, signal: AbortSignal, codes: 
     }
     previous = row;
   }
-  return { ref, players: file.players, offense, defense, zeroPossessionEvents: zero };
+  const stints = readStints(file.offenseTeamSplits,ref,codes,offense,file.players);
+  return { ref, players: file.players, offense, defense, zeroPossessionEvents: zero, stints };
+}
+
+// The canonical table always has one row per directional pair. Verify the optional
+// drill-down against it before displaying either dataset.
+export function readStints(parts: number[][], ref: SeasonRef, codes: ReadonlyMap<number,string>,
+  offense: Map<number,number[][]>, players: Entry[]): TeamStint[] {
+  if (!Array.isArray(parts) || parts.length !== ref.splitRowCount) throw new Error('Wrong team split count');
+  const teams = new Map(players.map(([id,,memberships])=>[id,new Map(memberships)]));
+  const groups = new Map<string,{ parent: number[]; sums: number[]; teams: Set<number> }>();
+  const stints: TeamStint[] = [];
+  for (const part of parts) {
+    if (!Array.isArray(part) || part.length !== fields.length+1 || part.some(x=>!Number.isSafeInteger(x) || x<0)) {
+      throw new Error('Invalid stint row');
+    }
+    const [off,def,id,...metrics] = part;
+    const team = codes.get(id);
+    if (!team || !metrics[0] || (teams.get(off)?.get(id) ?? 0) < metrics[0]) throw new Error('Wrong stint team');
+    const key = off+'/'+def;
+    let group = groups.get(key);
+    if (!group) {
+      const parent = offense.get(off)?.find(r=>r[1]===def);
+      if (!parent) throw new Error('Missing tracking pair');
+      group = {parent, sums:metrics.map(()=>0), teams:new Set()};
+      groups.set(key,group);
+    }
+    if (group.teams.has(id)) throw new Error('Repeated team split');
+    group.teams.add(id);
+    for (let i=0; i<metrics.length; i++) group.sums[i]+=metrics[i];
+    stints.push({team,row:[off,def,...metrics]});
+  }
+  if (groups.size!==ref.splitPairCount || [...groups.values()].some(g=>g.teams.size<2 ||
+    g.sums.some((s,i)=>s!==g.parent[i+2]))) throw new Error('Team split totals mismatch');
+  return stints;
+}
+
+export function teamStints(files: TrackingFile[], player: number, defense: boolean, other?: number) {
+  return files.flatMap(({ref,stints}) => stints.filter(({row}) =>
+    other !== undefined ? ((row[0]===player && row[1]===other) || (row[0]===other && row[1]===player)) :
+      row[defense ? 1 : 0]===player
+  ).map(({row,team})=>({row,team,season:ref.season,source:ref.rosterUpdatedAt})));
 }
 
 export function roster(files: TrackingFile[], directory: Directory) {

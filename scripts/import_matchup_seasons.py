@@ -2,7 +2,8 @@
 
 Use --cache PATH to replay a previously verified release or omit it to download
 the public SportsDataverse releases. Only --apply changes the published set.
-Requires duckdb. Game-level files supply roster membership, never scoring totals.
+Requires duckdb. Game files supply roster membership and team splits. Season
+totals are authoritative and must match all additive fields for every split.
 """
 from __future__ import annotations
 
@@ -18,6 +19,7 @@ import tempfile
 from urllib.request import Request, urlopen
 
 from portrait_ids import download_crosswalk, photo_catalogue
+from matchup_team_splits import offense_team_splits
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/"
@@ -119,14 +121,19 @@ def build_period(db, year: int, kind: str, cache: Path, stage: Path, assets: dic
             raise ValueError(f"Invalid numeric field in {totals}: {values[:4]}")
         # Keep zero-exposure events visible for audit without treating them as matchup samples.
         (zero if values[3] == 0 else rows).append(list(map(int, values)))
+    stints = offense_team_splits(db, digit, rows)
+    split_pairs = len({(r[0], r[1]) for r in stints})
     source = assets[totals]["updated_at"]
     doc = {"version": 1, "season": season, "type": kind, "sourceUpdatedAt": source,
-           "fields": FIELDS, "players": players, "rows": rows, "zeroPossessionEvents": zero}
+           "fields": FIELDS, "players": players, "rows": rows, "zeroPossessionEvents": zero,
+           "offenseTeamSplits": stints}
     raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":"), allow_nan=False).encode()
     file = f"tracking-{year}-{kind}.json.gz"
     (stage / file).write_bytes(gzip.compress(raw, compresslevel=7, mtime=0))
     return {"season": season, "type": kind, "file": file, "sha256": hashlib.sha256(raw).hexdigest(),
             "playerCount": len(players), "recordCount": len(rows), "sourceRecordCount": len(records),
+            "splitPairCount": split_pairs, "splitRowCount": len(stints),
+            "byOffenseTeamRecordCount": len(records) + len(stints) - split_pairs,
             "excludedZeroPossessions": len(records) - len(rows), "sourceUpdatedAt": source,
             "rosterUpdatedAt": assets[roster]["updated_at"], "sourceDigest": assets[totals]["digest"],
             "rosterDigest": assets[roster]["digest"]}
@@ -155,7 +162,9 @@ def build(cache: Path, stage: Path, directory: Path, apply: bool) -> None:
     for p in periods:
         prior = previous.get(p["file"])
         if prior and (p["sourceUpdatedAt"] < prior["sourceUpdatedAt"] or p["rosterUpdatedAt"] < prior["rosterUpdatedAt"]
-                      or p["recordCount"] < prior["recordCount"] or p["playerCount"] < prior["playerCount"]):
+                      or p["recordCount"] < prior["recordCount"] or p["playerCount"] < prior["playerCount"]
+                      or p["splitPairCount"] < prior.get("splitPairCount", 0)
+                      or p["splitRowCount"] < prior.get("splitRowCount", 0)):
             raise ValueError(f"Unexpected regression in {p['file']}. Review upstream revisions before publishing.")
         print(p["season"], p["type"], p["playerCount"], p["recordCount"], "excluded", p["excludedZeroPossessions"])
     manifest["matchupSeasons"] = periods

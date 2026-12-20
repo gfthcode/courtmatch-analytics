@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   columnRanks, distribution, featuredMatchups, format, opponents, orderRows, roster,
-  untrackedEvents, summarize, threshold, trackingParams, type Directory, type Opponent, type TrackingFile,
+  readStints, teamStints, untrackedEvents, summarize, threshold, trackingParams, type Directory, type Opponent, type TrackingFile,
 } from './tracking';
 
 const forward = [1,2,3,1007,14,2,0,1,3,10,3,9,5,8,900,90,3];
@@ -12,8 +12,9 @@ const directory: Directory = {
 };
 const file: TrackingFile = {
   ref:{season:'2026-27',type:'regular',file:'tracking-2027-regular.json.gz',sourceUpdatedAt:'2026-12-18T00:00:00Z',
-    rosterUpdatedAt:'2026-12-18T00:00:00Z', sha256:'a'.repeat(64), playerCount:2, recordCount:2,sourceRecordCount:2, excludedZeroPossessions:0},
-  zeroPossessionEvents:[], players:[[1,'A',[[11,22],[13,4]]],[2,'B',[[12,28]]]],
+    rosterUpdatedAt:'2026-12-18T00:00:00Z', sha256:'a'.repeat(64), playerCount:2, recordCount:2,sourceRecordCount:2, excludedZeroPossessions:0,
+    splitPairCount:0,splitRowCount:0,byOffenseTeamRecordCount:2},
+  stints:[], zeroPossessionEvents:[], players:[[1,'A',[[11,22],[13,4]]],[2,'B',[[12,28]]]],
   offense:new Map([[1,[forward]],[2,[reverse]]]), defense:new Map([[2,[forward]],[1,[reverse]]]),
 };
 const players = roster([file],directory);
@@ -27,6 +28,24 @@ describe('NBA matchup snapshots', () => {
     expect(Object.fromEntries(p)).toEqual({season:'2026-27',type:'regular',leftPlayer:'1',rightPlayer:'3'});
     expect(trackingParams(new URLSearchParams('year=2023-2026&season=playoffs')).get('season')).toBe('2023-26');
     expect(trackingParams(new URLSearchParams('year=2022')).get('season')).toBe('2022');
+  });
+  it('drills into both team stints without duplicating chart or ranking samples', () => {
+    const parts = [[1,2,11,2,1007,14,2,0,1,3,10,3,9,5,8,890,90,3],[1,2,13,1,0,0,0,0,0,0,0,0,0,0,0,10,0,0]];
+    const ref = {...file.ref,splitRowCount:2,splitPairCount:1,byOffenseTeamRecordCount:3};
+    const parse = (data:number[][]) => readStints(data,ref,directory.codes,file.offense,file.players);
+    const copy = {...file,ref,stints:parse(parts)};
+    expect(teamStints([copy],1,false).map(x=>[x.team,x.row[3]])).toEqual([['DEN',1007],['ORL',0]]);
+    expect(teamStints([copy],2,false)).toHaveLength(0);
+    expect(teamStints([copy],2,true)).toHaveLength(2);
+    expect(teamStints([copy],2,false,1)).toHaveLength(2);
+    expect(opponents([copy],players,1,false)).toEqual(opponents([file],players,1,false));
+    for (const index of [0,1,2,3,4,15]) {
+      const updated = structuredClone(parts);
+      updated[0][index]++;
+      expect(()=>parse(updated)).toThrow();
+    }
+    expect(()=>parse([parts[0],parts[0]])).toThrow();
+    expect(()=>parse([])).toThrow();
   });
   it('distinguishes fractional tracking possessions from scoring events', () => {
     const stats = summarize([forward]);

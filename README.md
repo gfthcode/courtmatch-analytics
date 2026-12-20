@@ -71,7 +71,12 @@ and Agent retain their own catalogue and status.
 - Matchup PPP uses points divided by FGA + 0.44 × FTA + turnovers. Points per
   100 uses tracked possessions, which can be fractional. A missing rate is
   shown as a dash. A player traded midseason retains a full sample when
-  filtering by any team they represented.
+  filtering by any team they represented. For players who faced the same
+  defender while representing different teams, the team splits table and
+  CSV show each offensive stint. The importer requires one unique set of
+  games matching all 15 additive season fields. It rejects ambiguous totals.
+  The expanded count replaces each split pair with its team rows and includes
+  zero-possession records. Season rankings count the original pair once.
 - The [2026–27 schedule](https://gfthcode.github.io/courtmatch-analytics/schedule/)
   uses the [NBA schedule PDF](https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf)
   with 30 regular-season additions and two December date changes verified

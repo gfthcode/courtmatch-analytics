@@ -159,7 +159,14 @@
 .mt-audit .mt-scroll thead th { position:sticky; top:0; z-index:3; }
 .mt-audit .mt-scroll thead th:first-child { z-index:4; }
 .mt-audit .mt-scroll :is(td,th):is(:nth-child(2),:nth-child(3)) { text-align:left; }
-.mt-notes { scroll-margin-top:130px; }
+.mt-page .mt-stints .mt-scroll tr > th:first-child { min-width:60px; width:auto; }
+.mt-stints .mt-scroll tr > :is(td,th):not(:first-child) { text-align:right; }
+.mt-stints .mt-scroll tr > td.mt-stint-player:not(:first-child) { text-align:left; white-space:normal; min-width:90px; }
+.mt-stints th b, .mt-stints td a { color:var(--mt-mark); }
+.mt-stints th small { display:block; font-weight:500; }
+.mt-stints .mt-actions { max-width:100%; }
+.mt-stints select { max-width:min(100%,245px); }
+.mt-notes, .mt-stints { scroll-margin-top:130px; }
 .mt-notes details { margin-top:14px; }
 .mt-notes summary { border-width:1px 0 0; padding-inline:0; }
 .mt-notes summary::after { content:'+'; color:var(--accent); font-size:18px; }

@@ -6,10 +6,10 @@ import { validatePeriod, validateMatchupSeasons, validatePortraits } from './val
 
 const fields = ['offense','defense','games','possTenths','points','assists','turnovers','blocks',
   'fgm','fga','fg3m','fg3a','ftm','fta','timeTenths','teamPoints','shootingFouls'];
-const ref = { season:'2026-27',type:'regular',sourceUpdatedAt:'2026-12-18T00:00:00Z',playerCount:2,recordCount:1,excludedZeroPossessions:0 };
+const ref = { season:'2026-27',type:'regular',sourceUpdatedAt:'2026-12-18T00:00:00Z',playerCount:2,recordCount:1,excludedZeroPossessions:0,splitPairCount:0,splitRowCount:0,byOffenseTeamRecordCount:1 };
 const teams = new Set(['11','12']);
 const row = [1,2,3,1007,14,2,0,1,3,10,3,9,5,8,900,90,3];
-const doc = {version:1, fields, ...ref, rows:[row], zeroPossessionEvents:[], players:[[1,'A',[[11,4]]],[2,'B',[[12,9]]]]};
+const doc = {version:1, fields, ...ref, rows:[row], zeroPossessionEvents:[], offenseTeamSplits:[], players:[[1,'A',[[11,4]]],[2,'B',[[12,9]]]]};
 test('validates NBA tracking pairs including fractional possessions', () => validatePeriod(doc,ref,teams));
 for (const [name,mutate] of [
   ['wrong schema', x=>x.fields.reverse()],
@@ -38,7 +38,7 @@ test('rejects duplicate directional pairs even if counts match', () =>
 test('separates raw zero-possession scoring events from the matching sample', () => {
   const extra = [2,1,1,0,3,0,0,0,1,1,1,1,0,0,20,3,0];
   const withEvents = {...doc,zeroPossessionEvents:[extra]};
-  const refWithEvents = {...ref,excludedZeroPossessions:1};
+  const refWithEvents = {...ref,excludedZeroPossessions:1,byOffenseTeamRecordCount:2};
   validatePeriod(withEvents,refWithEvents,teams);
   assert.throws(()=>validatePeriod(withEvents,ref,teams),/zero-possession/);
   for (const [index,val] of [[1,3],[3,1],[4,4],[10,2],[14,0]]) {
@@ -47,6 +47,28 @@ test('separates raw zero-possession scoring events from the matching sample', ()
     assert.throws(()=>validatePeriod(changed,refWithEvents,teams));
   }
   assert.throws(()=>validatePeriod({...doc,zeroPossessionEvents:[[1,2,...extra.slice(2)]]},refWithEvents,teams),/Repeated/);
+});
+
+test('team stints reconcile every statistic and never count a matchup twice', () => {
+  const data={...doc,players:[[1,'A',[[11,4],[13,2]]],doc.players[1]],offenseTeamSplits:[
+    [1,2,11,2,1007,14,2,0,1,3,10,3,9,5,8,890,90,3],
+    [1,2,13,1,0,0,0,0,0,0,0,0,0,0,0,10,0,0],
+  ]};
+  const counts={...ref,splitPairCount:1,splitRowCount:2,byOffenseTeamRecordCount:2};
+  const ids=new Set([...teams,'13']);
+  validatePeriod(data,counts,ids);
+  for (let i=0;i<18;i++) {
+    const changed=structuredClone(data);
+    changed.offenseTeamSplits[0][i]++;
+    assert.throws(()=>validatePeriod(changed,counts,ids));
+  }
+  for (const k of ['splitPairCount','splitRowCount','byOffenseTeamRecordCount']) {
+    assert.throws(()=>validatePeriod(data,{...counts,[k]:0},ids));
+  }
+  const duplicate=structuredClone(data);
+  duplicate.offenseTeamSplits[1][2]=11;
+  assert.throws(()=>validatePeriod(duplicate,counts,ids), /Duplicate team split/);
+  assert.throws(()=>validatePeriod({...data,offenseTeamSplits:undefined},counts,ids));
 });
 
 const path=fileURLToPath(new URL('../data/',import.meta.url));
