@@ -1,8 +1,66 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-20T04:59:08.432968+00:00",
+  "updatedAt": "2026-12-20T12:14:56.414915+00:00",
   "articles": [
+    {
+      "id": "50835675",
+      "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
+      "summary": "Down two starters including league MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Los Angeles Lakers outlasted the Nuggets 114-106 on Saturday, with coach JJ Redick calling his team \"a very connected group.\"",
+      "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
+      "publishedAt": "2026-12-20T07:30:25+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762260_600x400_3-2.jpg",
+      "author": "Dave McMenamin",
+      "categories": [
+        "news",
+        "NBA",
+        "Denver Nuggets",
+        "Los Angeles Lakers",
+        "Dave McMenamin"
+      ]
+    },
+    {
+      "id": "50835272",
+      "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks' win",
+      "summary": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center.",
+      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+      "publishedAt": "2026-12-20T06:21:34+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762249_600x600_1-1.jpg",
+      "author": "Tim MacMahon",
+      "categories": [
+        "news",
+        "NBA",
+        "Dallas Mavericks",
+        "Chicago Bulls",
+        "Cooper Flagg",
+        "Tim MacMahon"
+      ]
+    },
+    {
+      "id": "50835099",
+      "title": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
+      "summary": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50835099/game-highlights",
+      "publishedAt": "2026-12-20T05:22:31+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/1e5778e6-7c4c-4937-bc50-2f8c35c219fa/1e5778e6-7c4c-4937-bc50-2f8c35c219fa.jpg",
+      "author": "",
+      "categories": [
+        "Jamal Murray",
+        "Denver Nuggets",
+        "Los Angeles Lakers",
+        "Christian Braun",
+        "SC4U - Full Highlight",
+        "Austin Reaves",
+        "Ziaire Williams",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Los Angeles Lakers @ Denver Nuggets"
+      ]
+    },
     {
       "id": "50834268",
       "title": "Chicago Bulls vs. Dallas Mavericks: Game Highlights",
@@ -446,32 +504,6 @@
       ]
     },
     {
-      "id": "50823572",
-      "title": "Houston Rockets vs. Memphis Grizzlies: Game Highlights",
-      "summary": "Houston Rockets vs. Memphis Grizzlies: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50823572/game-highlights",
-      "publishedAt": "2026-12-19T04:06:35+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/83fa974d-d505-470e-bf55-f6f2c9f149cc/83fa974d-d505-470e-bf55-f6f2c9f149cc.jpg",
-      "author": "",
-      "categories": [
-        "Tari Eason",
-        "Kevin Durant",
-        "Jabari Smith Jr",
-        "Houston Rockets",
-        "SC4U - Full Highlight",
-        "Memphis Grizzlies",
-        "NBA",
-        "SC4U  - Eligible",
-        "Alperen Sengun",
-        "Cam Spencer",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Houston Rockets @ Memphis Grizzlies"
-      ]
-    },
-    {
       "id": "50823741",
       "title": "Golden State Warriors vs. Toronto Raptors: Game Highlights",
       "summary": "Golden State Warriors vs. Toronto Raptors: Game Highlights",
@@ -517,31 +549,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Sacramento Kings @ New Orleans Pelicans"
-      ]
-    },
-    {
-      "id": "50823620",
-      "title": "Phoenix Suns vs. Milwaukee Bucks: Game Highlights",
-      "summary": "Phoenix Suns vs. Milwaukee Bucks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50823620/game-highlights",
-      "publishedAt": "2026-12-19T03:38:02+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/d28764a2-833d-4864-b25c-bb87ea7b92c3/d28764a2-833d-4864-b25c-bb87ea7b92c3.jpg",
-      "author": "",
-      "categories": [
-        "Khaman Maluach",
-        "Phoenix Suns",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Kel'el Ware",
-        "Jamaree Bouyea",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Kyle Kuzma",
-        "Devin Booker",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Phoenix Suns @ Milwaukee Bucks"
       ]
     }
   ]
