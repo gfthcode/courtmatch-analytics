@@ -833,3 +833,33 @@
   .home-v2 .data-strip { gap:6px 14px; }
   .home-v2 .data-strip a { margin-left:0; }
 }
+
+.home-v2 .hero-intro {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-bottom: 18px;
+}
+.home-v2 .hero-intro .eyebrow { margin: 0; }
+.home-v2 .hero-intro .hero-github {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 7px 13px;
+  background: #1d2226;
+  border: 1px solid #596168;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.home-v2 .hero-github svg:last-child { fill: var(--home-accent); }
+.home-v2 .hero-github:is(:hover,:focus-visible) {
+  outline: 2px solid var(--home-accent);
+  outline-offset: 2px;
+}
+@media (max-width: 540px) {
+  .home-v2 .hero-intro .hero-github { order: -1; min-height: 44px; }
+}

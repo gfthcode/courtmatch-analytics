@@ -184,7 +184,16 @@ function HomeContents({onSearch, demo}: HomeProps & {demo?:Dataset}) {
       </div>}
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">BASKETBALL, UNDER THE SURFACE.</p>
+          <div className="hero-intro">
+            <p className="eyebrow">BASKETBALL, UNDER THE SURFACE.</p>
+            <Button asChild variant="secondary" className="hero-github">
+              <a href="https://github.com/gfthcode/courtmatch-analytics" target="_blank" rel="noopener noreferrer">
+                <Github size={15} aria-hidden="true" />
+                {en ? 'Star on GitHub' : '去 GitHub 点星'}
+                <Star size={14} color="var(--home-accent)" aria-hidden="true" />
+              </a>
+            </Button>
+          </div>
           <h1>{t('读懂每一次')}<br /><em>{t('正面对位。')}</em></h1>
           <p className="hero-description">{t('用直接对位数据，看清谁在攻防回合中真正占据上风。')}</p>
           <Button variant="default" className="hero-search" onClick={onSearch}>
@@ -195,13 +204,6 @@ function HomeContents({onSearch, demo}: HomeProps & {demo?:Dataset}) {
           </Button>
           <div className="hero-secondary-actions">
             <Button variant="secondary" className="hero-agent-entry" onClick={() => openScoutAgent()}><Sparkles size={15}/>{t('打开数据 Agent')}</Button>
-            <Button asChild variant="secondary" className="hero-agent-entry">
-              <a href="https://github.com/gfthcode/courtmatch-analytics" target="_blank" rel="noopener noreferrer">
-                <Github size={15} aria-hidden="true" />
-                {en ? 'Star on GitHub' : '去 GitHub 点星'}
-                <Star size={14} color="var(--home-accent)" aria-hidden="true" />
-              </a>
-            </Button>
             <Link className="text-link" to="/comparison">{t('比较两名球员')} <ArrowUpRight size={17} /></Link>
             <a className="text-link hero-duel" href={import.meta.env.BASE_URL + (language === 'en' ? 'duel/en/' : 'duel/')}>{language === 'en' ? 'Wembanyama vs Green' : '文班亚马 vs 格林 · 对位速览'} <ArrowUpRight size={16} /></a>
           </div>
