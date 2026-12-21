@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Search, Sparkles } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Github, Search, Sparkles, Star } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { PlayerIdentity, Quality, number, signed, Empty } from '../components/Common';
 import { useLanguage } from '../i18n';
@@ -195,6 +195,13 @@ function HomeContents({onSearch, demo}: HomeProps & {demo?:Dataset}) {
           </Button>
           <div className="hero-secondary-actions">
             <Button variant="secondary" className="hero-agent-entry" onClick={() => openScoutAgent()}><Sparkles size={15}/>{t('打开数据 Agent')}</Button>
+            <Button asChild variant="secondary" className="hero-agent-entry">
+              <a href="https://github.com/gfthcode/courtmatch-analytics" target="_blank" rel="noopener noreferrer">
+                <Github size={15} aria-hidden="true" />
+                {en ? 'Star on GitHub' : '去 GitHub 点星'}
+                <Star size={14} color="var(--home-accent)" aria-hidden="true" />
+              </a>
+            </Button>
             <Link className="text-link" to="/comparison">{t('比较两名球员')} <ArrowUpRight size={17} /></Link>
             <a className="text-link hero-duel" href={import.meta.env.BASE_URL + (language === 'en' ? 'duel/en/' : 'duel/')}>{language === 'en' ? 'Wembanyama vs Green' : '文班亚马 vs 格林 · 对位速览'} <ArrowUpRight size={16} /></a>
           </div>
