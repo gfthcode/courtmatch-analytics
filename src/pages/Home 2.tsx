@@ -5,6 +5,7 @@ import { Button } from '../components/ui/button';
 import { PlayerIdentity, Quality, number, signed, Empty } from '../components/Common';
 import { useLanguage } from '../i18n';
 import { DataGate, useData, useSettings } from '../state';
+import { RankingSnapshot } from '../components/RankingSnapshot';
 import { useTrackingData } from '../lib/use-tracking';
 import { featuredMatchups, SEASONS, type TrackedPlayer } from '../lib/tracking';
 import type { Dataset, Player } from '../lib/types';
@@ -47,14 +48,14 @@ function BaseLeaders() {
     type: 'regular',
     metric: chartMetric,
     order: chartMetric === 'defense' ? 'asc' : 'desc',
-    minPossessions: 25,
+    minPossessions: 50,
   }).slice(0, 8), [chartMetric, data, season]);
   const chartMax = chartMetric === 'possessions'
     ? Math.max(100, Math.ceil((ranks[0]?.possessions ?? 0) / 500) * 500)
     : 100;
   const chartTicks = [0, 1, 2, 3, 4].map((step) => Math.round(chartMax * step / 4));
   const leaders = useMemo(() => summaryChoices.map(({label,metric,order}) => {
-    const first = getRankings(data, { season, type: 'regular', metric, order, minPossessions:25 })[0];
+    const first = getRankings(data, { season, type: 'regular', metric, order, minPossessions:50 })[0];
     return {label, leader: first && (metric !== 'improvement' || first.improvement !== null) ? first : null};
   }), [season,data]);
 
@@ -67,7 +68,7 @@ function BaseLeaders() {
           <div className="leader-summary">
             {leaders.map(({ label, leader }) => {
               return <div key={label}><span>{t(label)}</span>{leader
-                ? <Link to={`/players/${leader.player.id}?season=${season}`}>{leader.player.shortName}<ArrowUpRight size={13} /></Link>
+                ? <Link to={data.mode==='demo'?`/players/${leader.player.id}?season=${season}`:`/matchups/?season=${season}&player=${leader.player.id}&perspective=${label==='防守限制领先'?'defense':'offense'}`}>{leader.player.shortName}<ArrowUpRight size={13} /></Link>
                 : <span>{t('暂无数据')}</span>}</div>;
             })}
           </div>
@@ -75,7 +76,7 @@ function BaseLeaders() {
         </div>
         <article className="ranking-feature-chart">
           <header>
-            <div><h3>{t(chartConfig.title)} · {season}</h3><p>{t(chartConfig.description)} {t('点击球员打开画像。')}</p></div>
+            <div><h3>{t(chartConfig.title)} · {season}</h3><p>{t(chartConfig.description)} {t('联盟对位')}</p></div>
             <span className="ranking-chart-unit">{t(chartConfig.unit)}</span>
           </header>
           <div className="ranking-chart-controls" role="group" aria-label={t('选择榜单指标')}>
@@ -86,7 +87,7 @@ function BaseLeaders() {
             {ranks.map((row, index) => {
               const value = chartMetric === 'offense' ? row.offense : chartMetric === 'defense' ? row.defense : row.possessions;
               const metricLabel = chartMetric === 'offense' ? '进攻对位效率' : chartMetric === 'defense' ? '防守限制效率' : '对位回合';
-              return <li key={row.player.id}><Link to={`/players/${row.player.id}?season=${season}`} className="ranking-chart-row" aria-label={`${row.player.name}, ${t(metricLabel)} ${number(value, chartMetric === 'possessions' ? 0 : 1)}`}>
+              return <li key={row.player.id}><Link to={data.mode==='demo'?`/players/${row.player.id}?season=${season}`:`/matchups/?season=${season}&player=${row.player.id}&perspective=${chartMetric==='defense'?'defense':'offense'}`} className="ranking-chart-row" aria-label={`${row.player.name}, ${t(metricLabel)} ${number(value, chartMetric === 'possessions' ? 0 : 1)}`}>
                 <span className="ranking-chart-rank">{String(index + 1).padStart(2, '0')}</span>
                 <PlayerIdentity player={row.player} size="medium" />
                 <span className="ranking-chart-track" aria-hidden="true"><i style={{ width: `${Math.max(0, Math.min(100, (value ?? 0) / chartMax * 100))}%` }} /></span>
@@ -113,7 +114,7 @@ function LeaderSection({enabled}: {enabled:boolean}) {
     observer.observe(element);
     return () => observer.disconnect();
   }, [enabled]);
-  return <div ref={marker} id="home-leaders">{visible && <DataGate><BaseLeaders /></DataGate>}</div>;
+  return <div ref={marker} id="home-leaders">{visible && <RankingSnapshot home><BaseLeaders /></RankingSnapshot>}</div>;
 }
 
 function demoHighlights(data: Dataset) {

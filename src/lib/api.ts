@@ -18,7 +18,7 @@ export const getTeamPlayTypes=(data:Dataset,teamId:string,filters:DataFilters={}
 
 export function searchPlayers(data: Dataset, query: string, team?: string): Player[] {
   const value = normalize(query);
-  return data.players.filter((player) => (!team || player.teamId === team) && (!value || [player.id, player.name, player.chineseName, player.shortName, player.teamName, player.teamAbbreviation, data.teams.find((item) => item.id === player.teamId)?.chineseName ?? '', ...player.aliases].some((entry) => normalize(entry).includes(value))));
+  return data.players.filter((player) => (!team || player.teamId === team || player.teamIds?.includes(team)) && (!value || [player.id, player.name, player.chineseName, player.shortName, player.teamName, player.teamAbbreviation, data.teams.find((item) => item.id === player.teamId)?.chineseName ?? '', ...player.aliases].some((entry) => normalize(entry).includes(value))));
 }
 
 /** Efficiency is a scoring-event ratio; pointsPer100 uses the recorded possession count. */
@@ -129,23 +129,27 @@ export function getRankings(data: Dataset, filters: DataFilters = {}): Ranking[]
       }
     }
   }
-  const average = leaguePossessions > 0 ? leaguePoints / leaguePossessions * 100 : null;
+  // Tracking reports tenths. Remove accumulation noise at sample thresholds.
+  const clean = (n:number) => Math.round(n * 1e8) / 1e8;
+  const average = leaguePossessions > 0 ? leaguePoints / clean(leaguePossessions) * 100 : null;
   const rankings: Ranking[] = candidates.map((player) => {
     const totals = accumulators.get(player.id)!;
-    const { offensePossessions, defensePossessions } = totals;
+    const offensePossessions = clean(totals.offensePossessions);
+    const defensePossessions = clean(totals.defensePossessions);
+    const previousPossessions = clean(totals.previousPossessions);
     const offense = offensePossessions > 0 ? totals.offensePoints / offensePossessions * 100 : null;
     const defense = defensePossessions > 0 ? totals.defensePoints / defensePossessions * 100 : null;
-    const previousRate = totals.previousPossessions > 0 ? totals.previousPoints / totals.previousPossessions * 100 : null;
+    const previousRate = offensePossessions >= (filters.minPossessions ?? 0) && previousPossessions > 0 && previousPossessions >= (filters.minPossessions ?? 0) ? totals.previousPoints / previousPossessions * 100 : null;
     const variance = offense === null ? null : Math.max(0, totals.weightedRateSquares / offensePossessions - offense ** 2);
     // The displayed sample, minimum and quality must describe the ranked metric.
     // A large offensive sample cannot qualify a player's tiny defensive sample.
-    const possessions = metric === 'possessions' ? offensePossessions + defensePossessions : defensiveSample ? defensePossessions : offensePossessions;
+    const possessions = metric === 'possessions' ? clean(offensePossessions + defensePossessions) : defensiveSample ? defensePossessions : offensePossessions;
     return { player, possessions, offensePossessions, defensePossessions, offense, defense,
       edge: average !== null && defense !== null ? average - defense : null,
       improvement: offense !== null && previousRate !== null ? offense - previousRate : null,
       stability: variance === null ? null : Math.sqrt(variance),
       quality: getSampleQuality(possessions), rank: 0, positionRank: 0 };
-  }).filter((ranking) => ranking.possessions > 0 && ranking.possessions >= (filters.minPossessions ?? 0) && (!filters.quality || ranking.quality === filters.quality));
+  }).filter((ranking) => (!['improvement','decline'].includes(metric) || ranking.improvement !== null) && ranking.possessions > 0 && ranking.possessions >= (filters.minPossessions ?? 0) && (!filters.quality || ranking.quality === filters.quality));
   const field: 'offense' | 'defense' | 'possessions' | 'edge' | 'improvement' | 'stability' = metric === 'decline' ? 'improvement' : ['defense', 'possessions', 'edge', 'improvement', 'stability'].includes(metric) ? metric as 'defense' | 'possessions' | 'edge' | 'improvement' | 'stability' : 'offense';
   const ascending = filters.order ? filters.order === 'asc' : ['defense', 'decline', 'stability'].includes(metric);
   rankings.sort((a, b) => {

@@ -22,6 +22,9 @@ export function SettingsProvider({children}:{children:ReactNode}){
  return <SettingsContext.Provider value={{theme,setTheme,forceDemo,setForceDemo:(v)=>{saveSetting('cm-demo',String(v));setForceDemo(v);},simulateError,setSimulateError}}>{children}</SettingsContext.Provider>;
 }
 export function useSettings(){const value=useContext(SettingsContext);if(!value)throw new Error('Settings context missing');return value;}
+export function SnapshotProvider({value,children}:{value:LoadedDataset;children:ReactNode}){
+ return <DataContext.Provider value={value}>{children}</DataContext.Provider>;
+}
 export function useData(){const value=useContext(DataContext);if(!value)throw new Error('Dataset context missing');return value.dataset;}
 export function useDataStatus():DataStatus{const value=useContext(DataContext);if(!value)throw new Error('Dataset context missing');return value.status;}
 export function DataGate({children,embedded=false,provideFeedback=false}:{children:ReactNode;embedded?:boolean;provideFeedback?:boolean}){

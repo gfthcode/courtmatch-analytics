@@ -10,6 +10,7 @@ import { MatchupsPage } from './pages/Matchups';
 import { TrackingPage } from './pages/Tracking';
 import { PlayerPage } from './pages/Player';
 import { ComparisonPage } from './pages/Comparison';
+import { RankingSnapshot } from './components/RankingSnapshot';
 import { RankingsPage } from './pages/Rankings';
 import { InformationPage, SettingsPage } from './pages/Information';
 import { PlayTypesPage } from './pages/PlayTypes';
@@ -44,7 +45,7 @@ function AgentEntry() {
     window.addEventListener(SCOUT_AGENT_OPEN_EVENT, activate);
     return () => window.removeEventListener(SCOUT_AGENT_OPEN_EVENT, activate);
   }, []);
-  if ((pathname === '/' || /^\/(?:matchups?|schedule)(?:\/|$)/.test(pathname)) && !requested) {
+  if ((pathname === '/' || /^\/(?:matchups?|schedule|rankings)(?:\/|$)/.test(pathname)) && !requested) {
     return <button className="scout-launcher" type="button" onClick={() => openScoutAgent()}
       aria-label={language === 'en' ? 'Open CourtMatch Agent' : '打开 CourtMatch Agent'}><Sparkles size={19}/><span>NBA Agent</span></button>;
   }
@@ -76,6 +77,7 @@ export function App(){
   <main id="main" className="main-container"><Routes>
    <Route path="/settings" element={<SettingsPage />} />
    <Route path="/" element={<HomePage onSearch={() => setSearchOpen(true)} />} />
+   <Route path="/rankings" element={<RankingSnapshot><RankingsPage /></RankingSnapshot>} />
    <Route path="/schedule" element={<Schedule202627 />} />
    <Route path="/matchups" element={<MatchupRoute />} />
    <Route path="/matchup" element={<MatchupRoute />} />
@@ -87,7 +89,7 @@ export function App(){
     <Route path="/players" element={<PlayerDirectoryPage />} /><Route path="/players/:playerId" element={<PlayerPage />} /><Route path="/player" element={<PlayerDirectoryPage />} /><Route path="/player/compare" element={<ComparisonPage />} />
     <Route path="/teams" element={<TeamDirectoryPage />} /><Route path="/teams/:teamId" element={<TeamDetailPage />} /><Route path="/team" element={<TeamDirectoryPage />} /><Route path="/team/pk" element={<TeamAnalysisPage />} /><Route path="/team/compare" element={<TeamComparePage />} />
     <Route path="/comparison" element={<ComparisonPage />} />
-    <Route path="/rankings" element={<RankingsPage />} /><Route path="/playtypes" element={<PlayTypesPage />} /><Route path="/playtypes/:playerId" element={<PlayTypesPage detail />} />
+    <Route path="/playtypes" element={<PlayTypesPage />} /><Route path="/playtypes/:playerId" element={<PlayTypesPage detail />} />
     <Route path="/salaries" element={<SalariesPage />} /><Route path="/salary" element={<SalariesPage />} /><Route path="/salary/player" element={<SalariesPage />} /><Route path="/salary/compare" element={<SalariesPage />} /><Route path="/salary/team-compare" element={<SalariesPage />} />
     <Route path="/future" element={<FuturePage />} /><Route path="/predict" element={<FuturePage />} /><Route path="/predict/compare" element={<FuturePage />} /><Route path="/predict/team-compare" element={<FuturePage />} /><Route path="/impact" element={<ImpactPage />} /><Route path="/onoff" element={<ImpactPage />} />
     <Route path="/daily" element={<DailyPage />} /><Route path="/countries" element={<CountriesPage />} /><Route path="/country" element={<CountriesPage />} /><Route path="/changelog" element={<ChangelogPage />} /><Route path="/methodology" element={<InformationPage />} /><Route path="/sources" element={<InformationPage sources />} />

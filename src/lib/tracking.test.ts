@@ -1,3 +1,5 @@
+import { getRankings } from './api';
+import { rankOrder, seasonRankings } from './season-rankings';
 import { describe, expect, it } from 'vitest';
 import {
   columnRanks, distribution, featuredMatchups, format, opponents, orderRows, roster,
@@ -112,5 +114,37 @@ describe('NBA matchup snapshots', () => {
     expect(chart.high?.player.id).toBe(2);
     expect(chart.low?.player.id).toBe(3);
     expect(distribution([rows[0]],'ppp').high).toBeUndefined();
+  });
+});
+
+describe('ranking snapshots', () => {
+  it('uses season membership, NBA identities and only positive directional samples', () => {
+    const {dataset,status}=seasonRankings(file,undefined,directory);
+    expect(dataset.seasons[0]).toBe('2026-27');
+    expect(status.lastUpdated).toBe(file.ref.sourceUpdatedAt);
+    const [a]=getRankings(dataset,{season:'2026-27',team:'13'});
+    expect(a.player.id).toBe('1');
+    expect(a.player.espnId).toBe(124);
+    expect(a.offensePossessions).toBe(100.7);
+    expect(a.defensePossessions).toBe(127.4);
+    expect(a.offense).toBeCloseTo(1400/100.7);
+    expect(rankOrder('defense')).toBe('asc');
+    expect(rankOrder('offense')).toBe('desc');
+  });
+  it('preserves exact thresholds on fractional matchup totals',()=>{
+    const rows = Array.from({length:10},()=>[1,2,1,1,0,0,0,0,0,0,0,0,0,0]);
+    const {dataset}=seasonRankings({...file,offense:new Map([[1,rows]])},undefined,directory);
+    expect(getRankings(dataset,{season:'2026-27',minPossessions:1})[0].possessions).toBe(1);
+  });
+  it('compares the prior season only when both samples qualify',()=>{
+    const prior={...file,ref:{...file.ref,season:'2025-26'},offense:new Map([[1,[old]]])};
+    const {dataset}=seasonRankings(file,prior,directory);
+    const filter={season:'2026-27',metric:'improvement'};
+    expect(getRankings(dataset,{...filter,minPossessions:75})).toHaveLength(0);
+    const rows=getRankings(dataset,{...filter,minPossessions:50});
+    expect(rows).toHaveLength(1);
+    expect(rows[0].improvement).toBeCloseTo(1400/100.7-200/64.7);
+    expect(()=>seasonRankings(file,file,directory)).toThrow();
+    expect(()=>seasonRankings(file,{...prior,ref:{...prior.ref,type:'playoffs'}},directory)).toThrow();
   });
 });
