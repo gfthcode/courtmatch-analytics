@@ -1,14 +1,219 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-22T10:12:18.409773+00:00",
+  "updatedAt": "2026-12-22T19:18:57.898922+00:00",
   "articles": [
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-12-22T19:18:30+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761052_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50859478",
+      "title": "Kevin Durant's attorney rips Nike for 'improperly terminating a legend'",
+      "summary": "An attorney for Kevin Durant called out Nike for \"improperly terminating a legend\" one day after the shoe company ended its lifetime deal with the Rockets star.",
+      "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+      "publishedAt": "2026-12-22T19:16:40+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0424/r1648724_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "Kevin Durant",
+        "Houston Rockets",
+        "NBA",
+        "news",
+        "LeBron James",
+        "Paolo Banchero",
+        "Orlando Magic",
+        "Philadelphia 76ers"
+      ]
+    },
+    {
+      "id": "50853637",
+      "title": "Fantasy adds, NBA bets to make for Tuesday: Murray-Boyles, McCain lead streamers",
+      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50853637/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-22T18:04:07+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763221_1296x729_16-9.jpg",
+      "author": "Eric Moody",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Jared McCain",
+        "Collin Murray-Boyles",
+        "Zaccharie Risacher",
+        "Bennett Stirtz"
+      ]
+    },
+    {
+      "id": "50858715",
+      "title": "Sources: LeBron James expected to remove backing from youth circuit",
+      "summary": "LeBron James is expected to dissolve his sponsorship of a youth basketball circuit and continue with Nike amid its split with Kevin Durant, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit",
+      "publishedAt": "2026-12-22T18:02:05+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1115/r1746252_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "LeBron James",
+        "Philadelphia 76ers",
+        "Kevin Durant",
+        "Houston Rockets",
+        "NBA",
+        "news",
+        "Paolo Banchero",
+        "Orlando Magic"
+      ]
+    },
+    {
+      "id": "50859105",
+      "title": "Fantasy basketball: Karabell on where Cooper Flagg will be drafted next season",
+      "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50859105/fantasy-basketball-trends-nba-2026-2027",
+      "publishedAt": "2026-12-22T17:58:08+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763272_1296x729_16-9.jpg",
+      "author": "Eric Karabell",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Kingston Flemings",
+        "Joel Embiid",
+        "Anthony Davis",
+        "Jared McCain",
+        "Gary Trent Jr",
+        "Grayson Allen",
+        "Nikola Vucevic",
+        "Cooper Flagg",
+        "Eric Karabell"
+      ]
+    },
+    {
+      "id": "50858756",
+      "title": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "summary": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing",
+      "publishedAt": "2026-12-22T16:35:22+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/ss_20261222_111511291_3803158680/ss_20261222_111511291_3803158680.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "New York Knicks",
+        "Stephen A. Smith",
+        "Verts - Exclude Content",
+        "First Take"
+      ]
+    },
+    {
+      "id": "50851057",
+      "title": "NBA All-Value Team: 15 players wildly outperforming their deals",
+      "summary": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
+      "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+      "publishedAt": "2026-12-22T15:39:07+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1103/r1740355_1296x729_16-9.jpg",
+      "author": "Bobby Marks",
+      "categories": [
+        "NBA",
+        "NBA Draft",
+        "nba free agency",
+        "nba trade deadline",
+        "Los Angeles Lakers",
+        "Memphis Grizzlies",
+        "Portland Trail Blazers",
+        "Philadelphia 76ers",
+        "Chicago Bulls",
+        "Minnesota Timberwolves",
+        "Detroit Pistons",
+        "Phoenix Suns",
+        "Miami Heat",
+        "Golden State Warriors",
+        "Oklahoma City Thunder",
+        "Luka Doncic",
+        "Jalen Smith",
+        "LeBron James",
+        "Cam Spencer",
+        "Deni Avdija",
+        "Bones Hyland",
+        "Daniss Jenkins",
+        "Jordan Goodwin",
+        "Isaiah Joe",
+        "Klay Thompson",
+        "Charles Bassey",
+        "Matisse Thybulle",
+        "Day'Ron Sharpe",
+        "Damian Lillard",
+        "Ajay Mitchell",
+        "Bobby Marks"
+      ]
+    },
+    {
+      "id": "50851513",
+      "title": "Kevin Durant 'shocked and saddened' after Nike cuts ties over youth league",
+      "summary": "Nike terminated its partnership with Kevin Durant over his investment in a competing youth basketball league, a decision the Rockets' star called 'heartbreaking.'",
+      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
+      "publishedAt": "2026-12-22T15:11:55+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762445_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Houston Rockets",
+        "Kevin Durant"
+      ]
+    },
+    {
+      "id": "50857243",
+      "title": "Aaron Gordon 'caught off guard' by trade to Clippers; Rui Hachimura scores 23",
+      "summary": "Rui Hachimura scored 23 points as the Nuggets rolled to a 126-88 win over the Clippers, as Aaron Gordon made his post-trade debut with LA.",
+      "url": "https://www.espn.com/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers",
+      "publishedAt": "2026-12-22T14:55:43+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763196_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "LA Clippers",
+        "Denver Nuggets",
+        "Aaron Gordon",
+        "Rui Hachimura"
+      ]
+    },
+    {
+      "id": "50849599",
+      "title": "The NBA's most fearsome duo? It might be Wembanyama and the backboard",
+      "summary": "San Antonio's 7-foot-4 superstar has found a new way to torment NBA defenses.",
+      "url": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
+      "publishedAt": "2026-12-22T14:01:44+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762912_2_1296x729_16-9.jpg",
+      "author": "Ben Golliver and Michael C. Wright",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "Ben Golliver",
+        "Michael C. Wright"
+      ]
+    },
     {
       "id": "50855095",
       "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
       "summary": "Josh Hart warned that if the Knicks, now a game away from .500 after falling at Cleveland on Monday, don't turn it around, \"trades will be made.\"",
       "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
-      "publishedAt": "2026-12-22T07:12:25+00:00",
+      "publishedAt": "2026-12-22T12:58:59+00:00",
       "image": "https://a.espncdn.com/photo/2026/1222/r1763124_600x400_3-2.jpg",
       "author": "Vincent Goodwill",
       "categories": [
@@ -17,6 +222,7 @@
         "New York Knicks",
         "Josh Hart",
         "Jalen Brunson",
+        "nba trade deadline",
         "Vincent Goodwill"
       ]
     },
@@ -337,21 +543,6 @@
       ]
     },
     {
-      "id": "50851513",
-      "title": "Kevin Durant 'shocked and saddened' after Nike cuts ties over youth league",
-      "summary": "Nike terminated its partnership with Kevin Durant over his investment in a competing youth basketball league, a decision the Rockets' star called 'heartbreaking.'",
-      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
-      "publishedAt": "2026-12-22T02:56:38+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762445_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "Houston Rockets",
-        "Kevin Durant"
-      ]
-    },
-    {
       "id": "50853890",
       "title": "New York Knicks vs. Cleveland Cavaliers: Game Highlights",
       "summary": "New York Knicks vs. Cleveland Cavaliers: Game Highlights",
@@ -434,21 +625,6 @@
       ]
     },
     {
-      "id": "50849289",
-      "title": "Lakers might mount legal challenge amid RSN's possible closure",
-      "summary": "The Lakers might be considering a legal challenge against its regional sports network, which could be shuttered by its parent company at the end of December.",
-      "url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
-      "publishedAt": "2026-12-21T20:09:37+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0813/r1701246_1296x729_16-9.jpg",
-      "author": "Ramona Shelburne",
-      "categories": [
-        "NBA",
-        "Los Angeles Lakers",
-        "news",
-        "Ramona Shelburne"
-      ]
-    },
-    {
       "id": "50849542",
       "title": "Fantasy adds, NBA bets to make for Monday: Bets to make on LeMelo Ball and LeBron James",
       "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
@@ -463,137 +639,6 @@
         "news - fantasy basketball",
         "news - nba",
         "Andre Snellings"
-      ]
-    },
-    {
-      "id": "50849150",
-      "title": "Risers and fallers: Flagg finding new gear, Mobley stuck in neutral",
-      "summary": "Steve Alexander looks at four players on the rise and four who are slumping and how fantasy managers should react.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50849150/fantasy-basketball-risers-fallers-keep-cut-add-today",
-      "publishedAt": "2026-12-21T17:47:55+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762857_1296x729_16-9.jpg",
-      "author": "Steve Alexander",
-      "categories": [
-        "Fantasy NBA",
-        "NBA",
-        "news - fantasy",
-        "news - fantasy basketball",
-        "news - nba",
-        "Cooper Flagg",
-        "LaMelo Ball",
-        "Klay Thompson",
-        "Collin Murray-Boyles",
-        "Cam Spencer",
-        "Jabari Smith Jr",
-        "Lauri Markkanen",
-        "Evan Mobley",
-        "Steve Alexander"
-      ]
-    },
-    {
-      "id": "50844076",
-      "title": "The biggest lesson from the Bucks' Gary Trent Jr. salary cap scandal",
-      "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
-      "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-      "publishedAt": "2026-12-21T17:30:04+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762665_576x324_16-9.jpg",
-      "author": "Ramona Shelburne",
-      "categories": [
-        "NBA",
-        "Milwaukee Bucks",
-        "Gary Trent Jr",
-        "Giannis Antetokounmpo",
-        "Ramona Shelburne"
-      ]
-    },
-    {
-      "id": "50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "publishedAt": "2026-12-21T17:00:33+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761052_608x342_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "daily",
-        "nba free agency",
-        "news - frontpage",
-        "nba trade deadline",
-        "ESPN Staff Profile"
-      ]
-    },
-    {
-      "id": "50819571",
-      "title": "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs",
-      "summary": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
-      "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
-      "publishedAt": "2026-12-21T16:22:17+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1204/nba_seven-players_16x9.png",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "Ausar Thompson",
-        "Anthony Davis",
-        "Joel Embiid",
-        "Kyrie Irving",
-        "Anthony Edwards",
-        "Dyson Daniels",
-        "Dylan Harper",
-        "Detroit Pistons",
-        "Washington Wizards",
-        "Philadelphia 76ers",
-        "Dallas Mavericks",
-        "Minnesota Timberwolves",
-        "Atlanta Hawks",
-        "San Antonio Spurs",
-        "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50844983",
-      "title": "Has 'Grand Theft Auto VI' affected NBA performance leaguewide?",
-      "summary": "Twenty NBA teams have seen their points-per-game average drop since the open-world game was released.",
-      "url": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance",
-      "publishedAt": "2026-12-21T15:20:47+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762710_2_608x342_16-9.jpg",
-      "author": "Kalan Hooks",
-      "categories": [
-        "Atlanta Hawks",
-        "Boston Celtics",
-        "Brooklyn Nets",
-        "Charlotte Hornets",
-        "Chicago Bulls",
-        "Cleveland Cavaliers",
-        "Dallas Mavericks",
-        "Denver Nuggets",
-        "Detroit Pistons",
-        "Golden State Warriors",
-        "Houston Rockets",
-        "Indiana Pacers",
-        "LA Clippers",
-        "Los Angeles Lakers",
-        "Memphis Grizzlies",
-        "Miami Heat",
-        "Milwaukee Bucks",
-        "Minnesota Timberwolves",
-        "New Orleans Pelicans",
-        "New York Knicks",
-        "Oklahoma City Thunder",
-        "Orlando Magic",
-        "Philadelphia 76ers",
-        "Phoenix Suns",
-        "Portland Trail Blazers",
-        "Sacramento Kings",
-        "San Antonio Spurs",
-        "Toronto Raptors",
-        "Utah Jazz",
-        "Washington Wizards",
-        "NBA",
-        "Steven Adams",
-        "Klay Thompson",
-        "Kalan Hooks"
       ]
     }
   ]
