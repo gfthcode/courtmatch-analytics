@@ -1,14 +1,180 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-21T15:18:58.092461+00:00",
+  "updatedAt": "2026-12-22T00:34:39.166935+00:00",
   "articles": [
+    {
+      "id": "50851513",
+      "title": "Sources: Nike cuts ties with Durant, in talks with LeBron over competing youth circuit",
+      "summary": "Nike terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, the company told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
+      "publishedAt": "2026-12-22T00:17:25+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762445_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Houston Rockets",
+        "Kevin Durant"
+      ]
+    },
+    {
+      "id": "50852123",
+      "title": "California files lawsuit against DraftKings over daily fantasy sports contests",
+      "summary": "California attorney general Rob Bonta on Monday announced a lawsuit against DraftKings, accusing the company of offering daily fantasy sports contests, options that constitute \"unlawful bookmaking, pool setting, and other gambling related activities.\"",
+      "url": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
+      "publishedAt": "2026-12-21T23:34:28+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1763017_600x600_1-1.jpg",
+      "author": "David Purdum",
+      "categories": [
+        "news",
+        "news – sports betting",
+        "MLB",
+        "NHL",
+        "NFL",
+        "NBA",
+        "David Purdum"
+      ]
+    },
+    {
+      "id": "50850222",
+      "title": "Spurs holding Victor Wembanyama out of Monday night game vs. Bucks",
+      "summary": "Victor Wembanyama won't play for the Spurs in their Monday night game against the Bucks.",
+      "url": "https://www.espn.com/nba/story/_/id/50850222/spurs-holding-victor-wembanyama-vs-bucks-monday",
+      "publishedAt": "2026-12-21T20:17:40+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755792_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "news"
+      ]
+    },
+    {
+      "id": "50849289",
+      "title": "Lakers might mount legal challenge amid RSN's possible closure",
+      "summary": "The Lakers might be considering a legal challenge against its regional sports network, which could be shuttered by its parent company at the end of December.",
+      "url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
+      "publishedAt": "2026-12-21T20:09:37+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0813/r1701246_1296x729_16-9.jpg",
+      "author": "Ramona Shelburne",
+      "categories": [
+        "NBA",
+        "Los Angeles Lakers",
+        "news",
+        "Ramona Shelburne"
+      ]
+    },
+    {
+      "id": "50849542",
+      "title": "Fantasy adds, NBA bets to make for Monday: Bets to make on LeMelo Ball and LeBron James",
+      "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50849542/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-21T18:22:12+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762880_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Andre Snellings"
+      ]
+    },
+    {
+      "id": "50849150",
+      "title": "Risers and fallers: Flagg finding new gear, Mobley stuck in neutral",
+      "summary": "Steve Alexander looks at four players on the rise and four who are slumping and how fantasy managers should react.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50849150/fantasy-basketball-risers-fallers-keep-cut-add-today",
+      "publishedAt": "2026-12-21T17:47:55+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762857_1296x729_16-9.jpg",
+      "author": "Steve Alexander",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Cooper Flagg",
+        "LaMelo Ball",
+        "Klay Thompson",
+        "Collin Murray-Boyles",
+        "Cam Spencer",
+        "Jabari Smith Jr",
+        "Lauri Markkanen",
+        "Evan Mobley",
+        "Steve Alexander"
+      ]
+    },
+    {
+      "id": "50844076",
+      "title": "The biggest lesson from the Bucks' Gary Trent Jr. salary cap scandal",
+      "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
+      "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
+      "publishedAt": "2026-12-21T17:30:04+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762665_576x324_16-9.jpg",
+      "author": "Ramona Shelburne",
+      "categories": [
+        "NBA",
+        "Milwaukee Bucks",
+        "Gary Trent Jr",
+        "Giannis Antetokounmpo",
+        "Ramona Shelburne"
+      ]
+    },
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-12-21T17:00:33+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761052_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50819571",
+      "title": "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs",
+      "summary": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
+      "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
+      "publishedAt": "2026-12-21T16:22:17+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1204/nba_seven-players_16x9.png",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "NBA",
+        "nba trade deadline",
+        "Ausar Thompson",
+        "Anthony Davis",
+        "Joel Embiid",
+        "Kyrie Irving",
+        "Anthony Edwards",
+        "Dyson Daniels",
+        "Dylan Harper",
+        "Detroit Pistons",
+        "Washington Wizards",
+        "Philadelphia 76ers",
+        "Dallas Mavericks",
+        "Minnesota Timberwolves",
+        "Atlanta Hawks",
+        "San Antonio Spurs",
+        "Vincent Goodwill"
+      ]
+    },
     {
       "id": "50844983",
       "title": "Has 'Grand Theft Auto VI' affected NBA performance leaguewide?",
       "summary": "Twenty NBA teams have seen their points-per-game average drop since the open-world game was released.",
       "url": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance",
-      "publishedAt": "2026-12-21T15:14:22+00:00",
+      "publishedAt": "2026-12-21T15:20:47+00:00",
       "image": "https://a.espncdn.com/photo/2026/1221/r1762710_2_608x342_16-9.jpg",
       "author": "Kalan Hooks",
       "categories": [
@@ -49,34 +215,6 @@
       ]
     },
     {
-      "id": "50819571",
-      "title": "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs",
-      "summary": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
-      "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
-      "publishedAt": "2026-12-21T14:09:01+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1204/nba_seven-players_16x9.png",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "Ausar Thompson",
-        "Anthony Davis",
-        "Joel Embiid",
-        "Kyrie Irving",
-        "Anthony Edwards",
-        "Dyson Daniels",
-        "Dylan Harper",
-        "Detroit Pistons",
-        "Washington Wizards",
-        "Philadelphia 76ers",
-        "Dallas Mavericks",
-        "Minnesota Timberwolves",
-        "Atlanta Hawks",
-        "San Antonio Spurs",
-        "Vincent Goodwill"
-      ]
-    },
-    {
       "id": "50843767",
       "title": "Bucks' Gary Trent Jr. says he is focused on future in wake of NBA probe",
       "summary": "Gary Trent Jr. declined to comment Sunday on the results of the NBA's investigation into the Bucks for salary cap circumvention on his contract.",
@@ -108,22 +246,6 @@
         "Gary Trent Jr",
         "Fred VanVleet",
         "Jamal Collier"
-      ]
-    },
-    {
-      "id": "50844076",
-      "title": "The biggest lesson from the Bucks' Gary Trent Jr. salary cap scandal",
-      "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
-      "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-      "publishedAt": "2026-12-21T14:04:34+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762665_576x324_16-9.jpg",
-      "author": "Ramona Shelburne",
-      "categories": [
-        "NBA",
-        "Milwaukee Bucks",
-        "Gary Trent Jr",
-        "Giannis Antetokounmpo",
-        "Ramona Shelburne"
       ]
     },
     {
@@ -438,39 +560,6 @@
       ]
     },
     {
-      "id": "50835272",
-      "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
-      "summary": "Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks in helping the Mavericks to a 128-107 victory over the Bulls.",
-      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
-      "publishedAt": "2026-12-20T20:12:02+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762249_600x600_1-1.jpg",
-      "author": "Tim MacMahon",
-      "categories": [
-        "news",
-        "NBA",
-        "Dallas Mavericks",
-        "Chicago Bulls",
-        "Cooper Flagg",
-        "Tim MacMahon"
-      ]
-    },
-    {
-      "id": "50835675",
-      "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
-      "summary": "Down two starters including MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Lakers outlasted the Nuggets 114-106, with coach JJ Redick calling his team \"a very connected group.\"",
-      "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
-      "publishedAt": "2026-12-20T19:06:32+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762260_600x400_3-2.jpg",
-      "author": "Dave McMenamin",
-      "categories": [
-        "news",
-        "NBA",
-        "Denver Nuggets",
-        "Los Angeles Lakers",
-        "Dave McMenamin"
-      ]
-    },
-    {
       "id": "50836816",
       "title": "Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?",
       "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
@@ -493,55 +582,6 @@
         "Mikel Brown Jr",
         "Stephon Castle",
         "Jim McCormick"
-      ]
-    },
-    {
-      "id": "50835099",
-      "title": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
-      "summary": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50835099/game-highlights",
-      "publishedAt": "2026-12-20T05:22:31+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/1e5778e6-7c4c-4937-bc50-2f8c35c219fa/1e5778e6-7c4c-4937-bc50-2f8c35c219fa.jpg",
-      "author": "",
-      "categories": [
-        "Jamal Murray",
-        "Denver Nuggets",
-        "Los Angeles Lakers",
-        "Christian Braun",
-        "SC4U - Full Highlight",
-        "Austin Reaves",
-        "Ziaire Williams",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Los Angeles Lakers @ Denver Nuggets"
-      ]
-    },
-    {
-      "id": "50834268",
-      "title": "Chicago Bulls vs. Dallas Mavericks: Game Highlights",
-      "summary": "Chicago Bulls vs. Dallas Mavericks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50834268/game-highlights",
-      "publishedAt": "2026-12-20T04:49:59+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/0c7af6d6-777c-4f26-a216-8293a30fa5c9/0c7af6d6-777c-4f26-a216-8293a30fa5c9.jpg",
-      "author": "",
-      "categories": [
-        "Dallas Mavericks",
-        "Patrick Williams",
-        "SC4U - Full Highlight",
-        "Chicago Bulls",
-        "Tre Jones",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "Cooper Flagg",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Chicago Bulls @ Dallas Mavericks"
       ]
     }
   ]
