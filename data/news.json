@@ -1,14 +1,102 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-23T01:23:44.729637+00:00",
+  "updatedAt": "2026-12-23T09:58:15.060164+00:00",
   "articles": [
+    {
+      "id": "50861397",
+      "title": "Warriors rest Stephen Curry, Draymond Green, Al Horford in loss to Mavericks",
+      "summary": "The Warriors rested veterans Stephen Curry, Draymond Green and Al Horford against the Mavericks on Tuesday night on the front side of back-to-back games.",
+      "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks",
+      "publishedAt": "2026-12-23T06:32:34+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763534_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Golden State Warriors",
+        "Stephen Curry",
+        "Draymond Green",
+        "Al Horford",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50865072",
+      "title": "Dallas Mavericks vs. Golden State Warriors: Game Highlights",
+      "summary": "Dallas Mavericks vs. Golden State Warriors: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50865072/game-highlights",
+      "publishedAt": "2026-12-23T06:04:10+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1223/e87cfd93-9b57-42f9-98ee-6fcda657a8c6/e87cfd93-9b57-42f9-98ee-6fcda657a8c6.jpg",
+      "author": "",
+      "categories": [
+        "Caleb Martin",
+        "Dallas Mavericks",
+        "Golden State Warriors",
+        "NBA",
+        "Graham Ike",
+        "Cooper Flagg",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "SC4U - Full Highlight",
+        "SC4U  - Eligible",
+        "Dallas Mavericks @ Golden State Warriors"
+      ]
+    },
+    {
+      "id": "50864388",
+      "title": "Detroit Pistons vs. Oklahoma City Thunder: Game Highlights",
+      "summary": "Detroit Pistons vs. Oklahoma City Thunder: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50864388/game-highlights",
+      "publishedAt": "2026-12-23T03:53:03+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1223/2fef62e1-0add-4a46-b3cd-79ff52429732/2fef62e1-0add-4a46-b3cd-79ff52429732.jpg",
+      "author": "",
+      "categories": [
+        "Duncan Robinson",
+        "Paul Reed",
+        "Detroit Pistons",
+        "Oklahoma City Thunder",
+        "SC4U - Full Highlight",
+        "NBA",
+        "Kevin Huerter",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "Shai Gilgeous-Alexander",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Detroit Pistons @ Oklahoma City Thunder"
+      ]
+    },
+    {
+      "id": "50864032",
+      "title": "Toronto Raptors vs. Washington Wizards: Game Highlights",
+      "summary": "Toronto Raptors vs. Washington Wizards: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50864032/game-highlights",
+      "publishedAt": "2026-12-23T03:06:11+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1223/487116e3-a187-42d5-a2e2-bd7c8af17f86/487116e3-a187-42d5-a2e2-bd7c8af17f86.jpg",
+      "author": "",
+      "categories": [
+        "Washington Wizards",
+        "Toronto Raptors",
+        "Immanuel Quickley",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Toronto Raptors @ Washington Wizards"
+      ]
+    },
     {
       "id": "50862295",
       "title": "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal",
       "summary": "The Milwaukee Bucks fired general manager Jon Horst on Tuesday in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
       "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
-      "publishedAt": "2026-12-23T00:30:13+00:00",
+      "publishedAt": "2026-12-23T02:34:20+00:00",
       "image": "https://a.espncdn.com/photo/2024/0125/r1282026_600x400_3-2.jpg",
       "author": "Jamal Collier",
       "categories": [
@@ -163,24 +251,6 @@
         "Paolo Banchero",
         "Orlando Magic",
         "Philadelphia 76ers"
-      ]
-    },
-    {
-      "id": "50861397",
-      "title": "Warriors to sit Stephen Curry, Draymond Green, Al Horford vs. Mavericks",
-      "summary": "The Warriors will rest veterans Stephen Curry, Draymond Green and Al Horford against the Mavericks on Tuesday night on the front side of back-to-back games.",
-      "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks",
-      "publishedAt": "2026-12-22T21:22:16+00:00",
-      "image": "https://a.espncdn.com/photo/2025/0428/r1485185_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Golden State Warriors",
-        "Stephen Curry",
-        "Draymond Green",
-        "Al Horford",
-        "Anthony Slater"
       ]
     },
     {
@@ -494,168 +564,6 @@
         "NBA",
         "Washington State Cougars",
         "Washington State University"
-      ]
-    },
-    {
-      "id": "50854132",
-      "title": "Heat's Klay Thompson reaches 3,000 career 3-pointers",
-      "summary": "Klay Thompson made the 3,000th 3-pointer of his career Monday night, becoming the third player in NBA history to reach that number after former Warriors teammate Stephen Curry and James Harden of the Cavs.",
-      "url": "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers",
-      "publishedAt": "2026-12-22T05:18:24+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763098_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "news",
-        "Miami Heat",
-        "Klay Thompson",
-        "Golden State Warriors"
-      ]
-    },
-    {
-      "id": "50678964",
-      "title": "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time",
-      "summary": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.",
-      "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-      "publishedAt": "2026-12-22T04:49:27+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1203/nba_klay_thompson_1296x729.jpg",
-      "author": "Ben Golliver",
-      "categories": [
-        "NBA",
-        "Klay Thompson",
-        "Stephen Curry",
-        "James Harden",
-        "Golden State Warriors",
-        "Miami Heat",
-        "Dallas Mavericks",
-        "Ben Golliver"
-      ]
-    },
-    {
-      "id": "50854609",
-      "title": "Memphis Grizzlies vs. New Orleans Pelicans: Game Highlights",
-      "summary": "Memphis Grizzlies vs. New Orleans Pelicans: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50854609/game-highlights",
-      "publishedAt": "2026-12-22T04:04:42+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/42c00667-e9ff-444a-b01b-a6630650a684/42c00667-e9ff-444a-b01b-a6630650a684.jpg",
-      "author": "",
-      "categories": [
-        "Jalen Green",
-        "Zach Edey",
-        "Cedric Coward",
-        "Jeremiah Fears",
-        "Isaiah Stewart",
-        "SC4U - Full Highlight",
-        "Memphis Grizzlies",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "New Orleans Pelicans",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Memphis Grizzlies @ New Orleans Pelicans"
-      ]
-    },
-    {
-      "id": "50854432",
-      "title": "Phoenix Suns vs. Minnesota Timberwolves: Game Highlights",
-      "summary": "Phoenix Suns vs. Minnesota Timberwolves: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50854432/game-highlights",
-      "publishedAt": "2026-12-22T03:44:51+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/97ffff60-d4cd-4cfd-9c86-2b2bd9b94782/97ffff60-d4cd-4cfd-9c86-2b2bd9b94782.jpg",
-      "author": "",
-      "categories": [
-        "Miles Bridges",
-        "Ryan Dunn",
-        "Phoenix Suns",
-        "Minnesota Timberwolves",
-        "LaMelo Ball",
-        "SC4U - Full Highlight",
-        "Terrence Shannon Jr",
-        "NBA",
-        "SC4U  - Eligible",
-        "Devin Booker",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Phoenix Suns @ Minnesota Timberwolves"
-      ]
-    },
-    {
-      "id": "50854322",
-      "title": "Milwaukee Bucks vs. San Antonio Spurs: Game Highlights",
-      "summary": "Milwaukee Bucks vs. San Antonio Spurs: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50854322/game-highlights",
-      "publishedAt": "2026-12-22T03:36:12+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/f03ad66f-d96d-4ec4-90d8-e937fe188683/f03ad66f-d96d-4ec4-90d8-e937fe188683.jpg",
-      "author": "",
-      "categories": [
-        "Dylan Harper",
-        "Tarris Reed Jr",
-        "San Antonio Spurs",
-        "David Jones Garcia",
-        "Carter Bryant",
-        "Ryan Rollins",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Milwaukee Bucks @ San Antonio Spurs"
-      ]
-    },
-    {
-      "id": "50854233",
-      "title": "Chicago Bulls vs. Miami Heat: Game Highlights",
-      "summary": "Chicago Bulls vs. Miami Heat: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50854233/game-highlights",
-      "publishedAt": "2026-12-22T03:32:58+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/90794c7e-8e0d-41b2-95b5-77699d2f761d/90794c7e-8e0d-41b2-95b5-77699d2f761d.jpg",
-      "author": "",
-      "categories": [
-        "Miami Heat",
-        "Pelle Larsson",
-        "Giannis Antetokounmpo",
-        "SC4U - Full Highlight",
-        "Chicago Bulls",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Norman Powell",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Chicago Bulls @ Miami Heat"
-      ]
-    },
-    {
-      "id": "50854172",
-      "title": "Portland Trail Blazers vs. Brooklyn Nets: Game Highlights",
-      "summary": "Portland Trail Blazers vs. Brooklyn Nets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50854172/game-highlights",
-      "publishedAt": "2026-12-22T03:19:25+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/7c5f3c42-03d4-49eb-b8fa-ba544f9d409d/7c5f3c42-03d4-49eb-b8fa-ba544f9d409d.jpg",
-      "author": "",
-      "categories": [
-        "Deni Avdija",
-        "Portland Trail Blazers",
-        "Jordan Poole",
-        "Egor Demin",
-        "Julius Randle",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Jrue Holiday",
-        "Tyler Bilodeau",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Portland Trail Blazers @ Brooklyn Nets"
       ]
     }
   ]
