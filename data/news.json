@@ -1,8 +1,87 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-23T18:59:04.560319+00:00",
+  "updatedAt": "2026-12-24T01:28:29.852801+00:00",
   "articles": [
+    {
+      "id": "50869599",
+      "title": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+      "summary": "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.",
+      "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days",
+      "publishedAt": "2026-12-24T00:22:58+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Washington Wizards",
+        "Cleveland Cavaliers",
+        "Anthony Davis"
+      ]
+    },
+    {
+      "id": "50868859",
+      "title": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+      "summary": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
+      "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown",
+      "publishedAt": "2026-12-23T22:04:54+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
+      "author": "",
+      "categories": [
+        "Philadelphia 76ers",
+        "Malika Andrews",
+        "Luka Doncic",
+        "Los Angeles Lakers",
+        "2 Star Rating",
+        "NBA",
+        "LeBron James",
+        "Verts - Exclude Content",
+        "NBA Today"
+      ]
+    },
+    {
+      "id": "44679680",
+      "title": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
+      "summary": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
+      "publishedAt": "2026-12-23T20:13:17+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763706_1296x729_16-9.jpg",
+      "author": "Doug Greenberg",
+      "categories": [
+        "NBA",
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "Luka Doncic",
+        "Giannis Antetokounmpo",
+        "Victor Wembanyama",
+        "San Antonio Spurs",
+        "Boston Celtics",
+        "Oklahoma City Thunder",
+        "Minnesota Timberwolves",
+        "Houston Rockets",
+        "Philadelphia 76ers",
+        "Los Angeles Lakers",
+        "Jayson Tatum",
+        "Doug Greenberg"
+      ]
+    },
+    {
+      "id": "50868291",
+      "title": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
+      "summary": "Adam Silver details why Vegas, Seattle emerged as NBA expansion focus",
+      "url": "https://www.espn.com/video/clip/_/id/50868291/adam-silver-details-why-vegas-seattle-emerged-nba-expansion-focus",
+      "publishedAt": "2026-12-23T19:53:01+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_144147923_3804705/ss_20261223_144147923_3804705.jpg",
+      "author": "",
+      "categories": [
+        "2 Star Rating",
+        "NBA",
+        "Pat McAfee",
+        "The Pat McAfee Show",
+        "Verts - Exclude Content"
+      ]
+    },
     {
       "id": "50867672",
       "title": "Fantasy adds, NBA bets to make for Wednesday: Murray-Boyles, Suggs lead the way",
@@ -560,52 +639,6 @@
         "Victor Wembanyama",
         "Ben Golliver",
         "Michael C. Wright"
-      ]
-    },
-    {
-      "id": "47987750",
-      "title": "Which NBA players have the most triple-doubles of all time?",
-      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
-      "publishedAt": "2026-12-22T06:09:19+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
-      "author": "Keith Jenkins",
-      "categories": [
-        "NBA",
-        "Nikola Jokic",
-        "Luka Doncic",
-        "LeBron James",
-        "James Harden",
-        "Giannis Antetokounmpo",
-        "Draymond Green",
-        "seo explainer"
-      ]
-    },
-    {
-      "id": "50855428",
-      "title": "Denver Nuggets vs. LA Clippers: Game Highlights",
-      "summary": "Denver Nuggets vs. LA Clippers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50855428/game-highlights",
-      "publishedAt": "2026-12-22T06:03:50+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/f0c61c7f-6637-49fb-9600-4ae54908abd7/f0c61c7f-6637-49fb-9600-4ae54908abd7.jpg",
-      "author": "",
-      "categories": [
-        "Aaron Gordon",
-        "Jamal Murray",
-        "DeMar DeRozan",
-        "Denver Nuggets",
-        "SC4U - Full Highlight",
-        "Baba Miller",
-        "NBA",
-        "Marvin Bagley III",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "LA Clippers",
-        "Rui Hachimura",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Denver Nuggets @ LA Clippers"
       ]
     }
   ]
