@@ -1,8 +1,79 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-25T01:19:35.962388+00:00",
+  "updatedAt": "2026-12-25T10:30:47.665675+00:00",
   "articles": [
+    {
+      "id": "50876022",
+      "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+      "summary": "Lakers star Luka Doncic, who suffered a right quad contusion in Wednesday's loss to Denver, will sit out on Christmas Day against the Sixers.",
+      "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
+      "publishedAt": "2026-12-25T05:29:51+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1754055_600x400_3-2.jpg",
+      "author": "Dave McMenamin",
+      "categories": [
+        "NBA",
+        "Los Angeles Lakers",
+        "Luka Doncic",
+        "news",
+        "Dave McMenamin"
+      ]
+    },
+    {
+      "id": "50849172",
+      "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
+      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+      "publishedAt": "2026-12-25T01:56:24+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
+      "author": "NBA Insiders",
+      "categories": [
+        "NBA",
+        "San Antonio Spurs",
+        "New York Knicks",
+        "Miami Heat",
+        "Boston Celtics",
+        "Philadelphia 76ers",
+        "Oklahoma City Thunder",
+        "Minnesota Timberwolves",
+        "Denver Nuggets",
+        "Golden State Warriors",
+        "LeBron James",
+        "Jalen Brunson",
+        "Karl-Anthony Towns",
+        "Giannis Antetokounmpo",
+        "Victor Wembanyama",
+        "Stephon Castle",
+        "VJ Edgecombe",
+        "Jaylen Brown",
+        "Jayson Tatum",
+        "Shai Gilgeous-Alexander",
+        "LaMelo Ball",
+        "Nikola Jokic",
+        "Jamal Murray",
+        "Stephen Curry",
+        "Yaxel Lendeborg",
+        "Draymond Green",
+        "Paul George",
+        "NBA Insiders"
+      ]
+    },
+    {
+      "id": "50875643",
+      "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+      "summary": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+      "publishedAt": "2026-12-25T01:56:03+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763363_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "NBA",
+        "Denver Nuggets",
+        "DeMar DeRozan",
+        "news",
+        "Anthony Slater"
+      ]
+    },
     {
       "id": "50875713",
       "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
@@ -17,22 +88,6 @@
         "Karl-Anthony Towns",
         "news",
         "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50875643",
-      "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
-      "summary": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or released is explored, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
-      "publishedAt": "2026-12-25T00:42:14+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763363_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "NBA",
-        "Denver Nuggets",
-        "DeMar DeRozan",
-        "news",
-        "Anthony Slater"
       ]
     },
     {
@@ -98,45 +153,6 @@
         "Minnesota Timberwolves",
         "Anthony Edwards",
         "news"
-      ]
-    },
-    {
-      "id": "50849172",
-      "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-      "publishedAt": "2026-12-24T19:18:37+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
-      "author": "NBA Insiders",
-      "categories": [
-        "NBA",
-        "San Antonio Spurs",
-        "New York Knicks",
-        "Miami Heat",
-        "Boston Celtics",
-        "Philadelphia 76ers",
-        "Oklahoma City Thunder",
-        "Minnesota Timberwolves",
-        "Denver Nuggets",
-        "Golden State Warriors",
-        "LeBron James",
-        "Jalen Brunson",
-        "Karl-Anthony Towns",
-        "Giannis Antetokounmpo",
-        "Victor Wembanyama",
-        "Stephon Castle",
-        "VJ Edgecombe",
-        "Jaylen Brown",
-        "Jayson Tatum",
-        "Shai Gilgeous-Alexander",
-        "LaMelo Ball",
-        "Nikola Jokic",
-        "Jamal Murray",
-        "Stephen Curry",
-        "Yaxel Lendeborg",
-        "Draymond Green",
-        "Paul George",
-        "NBA Insiders"
       ]
     },
     {
@@ -486,30 +502,6 @@
       ]
     },
     {
-      "id": "50870723",
-      "title": "San Antonio Spurs vs. Brooklyn Nets: Game Highlights",
-      "summary": "San Antonio Spurs vs. Brooklyn Nets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50870723/game-highlights",
-      "publishedAt": "2026-12-24T04:00:07+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1224/2069b2d0-5eec-4c04-81ae-258bfa886c9f/2069b2d0-5eec-4c04-81ae-258bfa886c9f.jpg",
-      "author": "",
-      "categories": [
-        "Tobias Harris",
-        "San Antonio Spurs",
-        "Victor Wembanyama",
-        "Julius Randle",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Devin Vassell",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "San Antonio Spurs @ Brooklyn Nets"
-      ]
-    },
-    {
       "id": "50870841",
       "title": "Oklahoma City Thunder vs. New Orleans Pelicans: Game Highlights",
       "summary": "Oklahoma City Thunder vs. New Orleans Pelicans: Game Highlights",
@@ -531,31 +523,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Oklahoma City Thunder @ New Orleans Pelicans"
-      ]
-    },
-    {
-      "id": "50870737",
-      "title": "Houston Rockets vs. Philadelphia 76ers: Game Highlights",
-      "summary": "Houston Rockets vs. Philadelphia 76ers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50870737/game-highlights",
-      "publishedAt": "2026-12-24T03:54:50+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1224/4da1d397-07a5-4613-88ba-6719fce03041/4da1d397-07a5-4613-88ba-6719fce03041.jpg",
-      "author": "",
-      "categories": [
-        "Philadelphia 76ers",
-        "Houston Rockets",
-        "Bogdan Bogdanovic",
-        "SC4U - Full Highlight",
-        "NBA",
-        "VJ Edgecombe",
-        "SC4U  - Eligible",
-        "Alperen Sengun",
-        "Jaylen Brown",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Houston Rockets @ Philadelphia 76ers"
       ]
     },
     {
@@ -605,80 +572,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Toronto Raptors @ Memphis Grizzlies"
-      ]
-    },
-    {
-      "id": "50870807",
-      "title": "Portland Trail Blazers vs. Boston Celtics: Game Highlights",
-      "summary": "Portland Trail Blazers vs. Boston Celtics: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50870807/game-highlights",
-      "publishedAt": "2026-12-24T03:33:37+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1224/a0766a94-bd90-422a-8595-8af5b4aa076b/a0766a94-bd90-422a-8595-8af5b4aa076b.jpg",
-      "author": "",
-      "categories": [
-        "Deni Avdija",
-        "Jayson Tatum",
-        "Portland Trail Blazers",
-        "Boston Celtics",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Portland Trail Blazers @ Boston Celtics"
-      ]
-    },
-    {
-      "id": "50870700",
-      "title": "Utah Jazz vs. New York Knicks: Game Highlights",
-      "summary": "Utah Jazz vs. New York Knicks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50870700/game-highlights",
-      "publishedAt": "2026-12-24T03:11:39+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1224/e0fc560a-f173-413d-9094-c33c54e88587/e0fc560a-f173-413d-9094-c33c54e88587.jpg",
-      "author": "",
-      "categories": [
-        "OG Anunoby",
-        "Cam Thomas",
-        "Lauri Markkanen",
-        "Utah Jazz",
-        "New York Knicks",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Mikal Bridges",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Utah Jazz @ New York Knicks"
-      ]
-    },
-    {
-      "id": "50870684",
-      "title": "Chicago Bulls vs. Miami Heat: Game Highlights",
-      "summary": "Chicago Bulls vs. Miami Heat: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50870684/game-highlights",
-      "publishedAt": "2026-12-24T03:05:37+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1224/0d06828b-d276-4155-a318-eebe52578c46/0d06828b-d276-4155-a318-eebe52578c46.jpg",
-      "author": "",
-      "categories": [
-        "Miami Heat",
-        "Giannis Antetokounmpo",
-        "Myron Gardner",
-        "Buddy Hield",
-        "SC4U - Full Highlight",
-        "Chicago Bulls",
-        "NBA",
-        "3 Star Rating",
-        "Matas Buzelis",
-        "SC4U  - Eligible",
-        "Josh Giddey",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Chicago Bulls @ Miami Heat"
       ]
     }
   ]
