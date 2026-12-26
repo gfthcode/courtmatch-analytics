@@ -74,3 +74,21 @@ describe('Scout conversation context', () => {
     expect(follow.context.playerIds).toEqual(context.playerIds);
   });
 });
+
+describe('Agent season selection',()=>{
+  const data={...DEMO_DATA,manifest:{...DEMO_DATA.manifest,selectedSeason:'2024-25',selectedType:'playoffs' as const}};
+  it('uses the active period, then honors a new period in a follow-up',()=>{
+    const first=resolveScoutTurn(data,'Stephen Curry last 5 games');
+    expect(first.resolvedQuery).toContain('2024-25 季后赛');
+    for(const period of ['2025–26','2025/26','2025-2026','2025 — 26']){
+      const next=resolveScoutTurn(data,period+' regular season',first.context);
+      expect(next.resolvedQuery).toContain('2025-26 常规赛');
+      expect(next.resolvedQuery).toContain('Stephen Curry');
+      expect(next.resolvedQuery).toContain('最近 5 场');
+    }
+    expect(resolveScoutTurn(data,'2026年季后赛呢',first.context).resolvedQuery).toContain('2025-26 季后赛');
+  });
+  it('does not treat a calendar date as a season',()=>{
+    expect(resolveScoutTurn(data,'Stephen Curry on 2026-12-23').context.season).toEqual('2024-25');
+  });
+});

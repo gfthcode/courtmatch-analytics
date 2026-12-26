@@ -3,6 +3,8 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useQueryClient } from '@tanstack/react-query';
 import { useTrackingData } from '../lib/use-tracking';
 import { ArrowLeftRight, ArrowUpRight, ChevronDown, Copy, Download, RotateCcw, Search, X } from 'lucide-react';
+import { DuelCard } from '../components/DuelCard';
+import { percentiles } from '../lib/season';
 import { PageHead } from '../components/Common';
 import { Button } from '../components/ui/button';
 import { Portrait, TrackingChart } from '../components/TrackingChart';
@@ -16,7 +18,7 @@ import './tracking.css';
 type Patch = Record<string, string | number | undefined>;
 type Update = (patch: Patch) => void;
 type Context = {
-  files: TrackingFile[]; players: TrackedPlayer[]; teams: string[]; en: boolean;
+  files: TrackingFile[]; players: TrackedPlayer[]; teams: string[]; en: boolean; codes: Map<string,number>;
   season: string; type: string; period: string; date: string; update: Update; params: URLSearchParams;
 };
 const columns: [Metric,string,string][] = [
@@ -114,10 +116,12 @@ function MatchupTable({ rows, ctx, focus, onFocus, pairUrl, owner, defense }: {
   const hidden = columns.map(c => c[0]).filter(k => params.get('hide')?.split(',').includes(k));
   if (hidden.length === columns.length) hidden.length = 0;
   const visible = columns.filter(([key]) => !hidden.includes(key));
+  const pct=new Map(visible.map(([k])=>[k,percentiles(rows.map(r=>r[k]))]));
+  const metricLabel=(key:Metric,eng:string,zh:string)=>key==='blocks'?(defense?(en?'Blocks made':'送出盖帽'):(en?'Blocked attempts':'被盖帽')):en?eng:zh;
   const ranks = new Map(visible.map(([key]) => [key, columnRanks(rows.map(r => r[key]))]));
   function csv() {
     const labels = (en ? ['Rank','Offense ID','Offense','Defense ID','Defense','Season','Type','Source updated'] :
-      ['排名','进攻球员编号','进攻方','防守球员编号','防守方','赛季','比赛类型','来源更新时间']).concat(columns.map(c => c[en?1:2]));
+      ['排名','进攻球员编号','进攻方','防守球员编号','防守方','赛季','比赛类型','来源更新时间']).concat(columns.map(c => metricLabel(c[0],c[1],c[2])));
     downloadCSV('CourtMatch-' + season + '-' + type + '-' + owner.id + (defense?'-defense':'-offense') + '.csv',labels,
       sorted.map(r => {
         const a = defense ? r.player : owner, b = defense ? owner : r.player;
@@ -132,13 +136,13 @@ function MatchupTable({ rows, ctx, focus, onFocus, pairUrl, owner, defense }: {
           '点列名排序，点球员姓名锁定，点箭头查看两人的双向对位。'}</p></div>
       <div className="mt-actions">
         <div className="mt-toggle">
-          <button aria-pressed={!heat} onClick={() => update({displayMode:undefined})}>{en?'Numbers':'数字'}</button>
+          <button aria-pressed={!heat} onClick={() => update({displayMode:undefined})}>{en?'Values + percentile':'数值与百分位'}</button>
           <button aria-pressed={heat} onClick={() => update({displayMode:'fill'})}>{en?'Rank fill':'排名填色'}</button>
         </div>
         <details className="mt-col-select"><summary>{en?'Columns':'显示列'} <ChevronDown size={14}/></summary>
           <div>{columns.map(([key,eng,zh]) => <label key={key}><input type="checkbox" checked={!hidden.includes(key)}
             disabled={visible.length === 1 && !hidden.includes(key)} onChange={e => update({hide:(e.target.checked ?
-              hidden.filter(x => x !== key) : [...hidden,key]).join(',')})}/>{en ? eng : zh}</label>)}</div>
+              hidden.filter(x => x !== key) : [...hidden,key]).join(',')})}/>{metricLabel(key,eng,zh)}</label>)}</div>
         </details>
         <Button disabled={!rows.length} onClick={csv}><Download size={15}/> CSV</Button>
       </div>
@@ -149,10 +153,10 @@ function MatchupTable({ rows, ctx, focus, onFocus, pairUrl, owner, defense }: {
         <thead><tr><th scope="col">{en?'Rank / opponent':'排名 / 对手'}</th>
           {visible.map(([key,eng,zh]) => <th key={key} scope="col" aria-sort={key === metric ? asc ? 'ascending' : 'descending' : 'none'}>
             <button onClick={() => update({sort:key, order:metric===key && !asc?'asc':'desc'})}>
-              {en?eng:zh} {metric===key?(asc?'↑':'↓'):''}
+              {metricLabel(key,eng,zh)} {metric===key?(asc?'↑':'↓'):''}
             </button></th>)}<th>{en?'Sample':'样本'}</th>
         </tr></thead>
-        <tbody>{sorted.map(row => <tr key={row.player.id} className={row.player.id===focus?'mt-current':''}>
+        <tbody>{sorted.map(row => <tr key={row.player.id} className={row.player.id===focus?'mt-current':''} onClick={event=>{if(!(event.target as Element).closest('a,button'))onFocus(row.player.id===focus?undefined:row.player.id)}}>
           <th scope="row">
             <div className="mt-identity">
               <button aria-pressed={row.player.id===focus} onClick={() => onFocus(row.player.id===focus?undefined:row.player.id)}>
@@ -166,12 +170,13 @@ function MatchupTable({ rows, ctx, focus, onFocus, pairUrl, owner, defense }: {
             const value = row[key];
             const item = value === null ? undefined : ranks.get(key)?.get(value);
             const score = item?.intensity ?? 0;
-            const hue = score > 0 ? 'var(--mt-high)' : 'var(--mt-low)';
+            const percentile=value!=null?pct.get(key)?.get(value):undefined;
+            const hue = key==='turnovers'||key==='fouls'?'var(--muted)':score > 0 ? 'var(--mt-high)' : 'var(--mt-low)';
             const ink = 'color-mix(in srgb,' + hue + ' ' + Math.round(100 * Math.abs(score)) + '%,var(--text))';
             return <td key={key} className={key === metric ? 'mt-sorted':''}
               title={item ? (en?'Rank in column ':'本列排名 ') + item.rank + ' / ' + item.count : undefined}>
               {heat && <i style={{background:hue,opacity:0.16*Math.abs(score)}}/>}
-              <span style={{color:heat || !score ? 'var(--text)' : ink}}>{format(value,key)}</span>
+              <span style={{color:heat || !score ? 'var(--text)' : ink}}>{format(value,key)}</span>{!heat&&percentile!=null&&<small className="mt-pct" title={en?'Value percentile':'数值百分位'}>{percentile}</small>}
             </td>;
           })}
           <td>{sample(row,en)}</td>
@@ -316,7 +321,9 @@ function Explorer({ ctx, pathId }: { ctx: Context; pathId?: string }) {
   const within = players.filter(p => !team || p.teams.includes(team));
   const owner = within.find(p => p.id === Number(requested)) ?? within.find(p => p.id===201939) ?? within[0];
   const all = useMemo(() => opponents(files,players,owner.id,defense), [files,players,owner,defense]);
-  const teamFilters = [...new Set((params.get('opponentTeam')??'').split(',').filter(code => teams.includes(code)))];
+  const rosterOn=params.get('rosters')!=='off';
+  const chosenTeams = [...new Set((params.get('opponentTeam')??'').split(',').filter(code => teams.includes(code)))];
+  const teamFilters=rosterOn?chosenTeams:[];
   const locked = params.get('lockedOpponent') === '1' || !!(pathId && params.has('opponent'));
   const search = params.get('search') ?? '';
   const quality = params.get('quality') ?? '';
@@ -329,18 +336,19 @@ function Explorer({ ctx, pathId }: { ctx: Context; pathId?: string }) {
   const allRows = filtered.filter(r => r.possessions >= minimum);
   const unlimited = !!teamFilters.length || params.get('limit') === 'all';
   const rows = unlimited ? allRows : allRows.slice(0,60);
-  const total = rows.length ? summarize(rows.flatMap(r => r.rows)) : undefined;
+  const total = allRows.length ? summarize(allRows.flatMap(r => r.rows)) : undefined;
   const pinned = rows.find(r => r.player.id === Number(params.get('opponent')))?.player.id;
   const metric = params.get('axis')==='per100' ? 'per100' : 'ppp';
   const size = Math.max(30, Math.round(digits(params.get('size'), params.get('avatarSize')==='small'?30:params.get('avatarSize')==='large'?70:50,80)/5)*5);
   const reset = { opponent: undefined, lockedOpponent: undefined, minPossessions: undefined };
-  const pick = (id: number) => update({...reset, player:id, search:undefined});
+  const pick = (id: number) => update({...reset, player:id, empty:undefined, search:undefined});
   const focus = (id?:number) => update({opponent:id, lockedOpponent:undefined});
   const pairUrl = (id:number) => '/matchups/player/?' + query(new URLSearchParams(),{
     season:ctx.season, type:ctx.type, leftPlayer:owner.id, rightPlayer:id, perspective:defense?'defense':undefined,
   });
   const resetView = () => update({...reset, team:undefined, opponentTeam:undefined, search:undefined, quality:undefined,
     position:undefined, minPossessions:0, limit:'all', player:owner.id});
+  if(params.get('empty')==='1')return <section className="mt-box"><PlayerPicker players={players} teams={teams} team={team} en={en} title={en?'Player':'球员'} onPick={p=>pick(p.id)} onTeam={team=>update({team})}/><Button onClick={()=>update({empty:undefined,player:201939,team:undefined})}>{en?'Curry example':'查看 Curry 示例'}</Button></section>;
   if (requested && owner.id !== Number(requested)) return <section className="mt-box mt-empty">
     <p>{en?'No tracking sample for the requested player in this period or team.':'所选球员在该阶段或球队没有追踪样本。'}</p>
     <Button onClick={resetView}>{en?'Choose another player':'选择其他球员'}</Button>
@@ -351,7 +359,7 @@ function Explorer({ ctx, pathId }: { ctx: Context; pathId?: string }) {
         <div className="mt-primary">
           <Portrait player={owner} size={62}/><div><h2>{owner.name}</h2>
           <small>{label(owner,en)} · {period}</small></div>
-          {owner.profile && <Link to={'/players/'+owner.id} aria-label={en?'Player profile':'球员画像'}><ArrowUpRight size={17}/></Link>}
+          {<Link to={'/players/'+owner.id+'?season='+ctx.season+'&type='+ctx.type} aria-label={en?'Player profile':'球员画像'}><ArrowUpRight size={17}/></Link>}
         </div>
         <div className="mt-toggle">
           <button aria-pressed={!defense} onClick={() => update({...reset,perspective:'offense'})}>{en?'Offense':'进攻'}</button>
@@ -361,8 +369,13 @@ function Explorer({ ctx, pathId }: { ctx: Context; pathId?: string }) {
       <PlayerPicker players={players} value={owner} teams={teams} team={team} en={en} title={en?'Player':'球员'}
         onPick={p => pick(p.id)} onTeam={code => update({...reset, team:code, player:(!code || owner.teams.includes(code))?owner.id:
           players.find(p => p.teams.includes(code))?.id})}/>
+      <div className="sl-strip">
+       <Button onClick={()=>update({...reset,player:undefined,empty:1})}>{en?'Clear player':'清空选人'}</Button>
+       <label><input type="checkbox" checked={rosterOn} onChange={e=>update({...reset,rosters:e.target.checked?'':'off'})}/> {en?'Filter by opponent roster':'按对手赛季阵容筛选'}</label>
+       <small>{en?'Each opponent counts once, including traded players.':'同一球员即使效力多队也只计一次。'}</small>
+      </div>
       <div className="mt-filters">
-        <RosterFilter teams={teams} selected={teamFilters} en={en} onSelect={codes => update({...reset,opponentTeam:codes.join(',')})}/>
+        {rosterOn&&<RosterFilter teams={teams} selected={teamFilters} en={en} onSelect={codes => update({...reset,opponentTeam:codes.join(',')})}/>}
         <input aria-label={en?'Search opponents':'搜索对手'} type="search" placeholder={en?'Search opponents':'搜索对手'}
           value={search} onChange={e => update({...reset, search:e.target.value})}/>
         <select aria-label={en?'Sample size':'样本等级'} value={quality} onChange={e => update({...reset, quality:e.target.value})}>
@@ -377,7 +390,7 @@ function Explorer({ ctx, pathId }: { ctx: Context; pathId?: string }) {
         <Button onClick={resetView}><RotateCcw size={14}/>{en?'Reset':'重置'}</Button>
       </div>
       {!!(teamFilters.length || locked || position) && <div className="mt-actions">
-        {teamFilters.map(code => <button className="mt-chip" key={code} onClick={() => update({...reset,opponentTeam:teamFilters.filter(t=>t!==code).join(',')})}>{teamName(code,en)} <X size={13}/></button>)}
+        {teamFilters.map(code => <button className="mt-chip" key={code} onClick={() => update({...reset,opponentTeam:teamFilters.filter(t=>t!==code).join(',')})}><img alt="" width="22" height="22" src={'https://cdn.nba.com/logos/nba/'+ctx.codes.get(code)+'/global/L/logo.svg'} onError={event=>{event.currentTarget.hidden=true}}/>{en?code:teamName(code,false)} <X size={13}/></button>)}
         {locked && <Button onClick={() => focus()}>{en?'Clear matchup':'解除对位锁定'} <X size={13}/></Button>}
         {position && <p>{en?'Position uses the profile directory. Unclassified players are excluded.':'位置按球员档案筛选，未核实位置的球员不参与。'}</p>}
       </div>}
@@ -398,6 +411,7 @@ function Explorer({ ctx, pathId }: { ctx: Context; pathId?: string }) {
         {allRows.length > 60 && !teamFilters.length && <button className="mt-text" onClick={() => update({limit:unlimited?undefined:'all'})}>
           {unlimited?(en?'Top 60 by possessions':'只看回合最多的 60 人'):(en?'Show all':'显示全部')}</button>}
       </div>
+      <small>{en?'Summary uses all qualifying opponents. Chart, means and percentiles use displayed rows.':'汇总覆盖全部合格对手。图表、均线与百分位按已展示行计算。'}</small>
       <div className="mt-stats">
         {([['possessions',en?'Tracked possessions':'追踪回合'],['ppp',en?(defense?'PPP allowed':'Matchup PPP'):(defense?'对手对位效率':'进攻对位效率')],
           ['per100',en?(defense?'Allowed / 100':'Points / 100'):(defense?'每百回合失分':'每百回合得分')],['fg',en?(defense?'Opponent FG%':'Field goal %'):(defense?'对手投篮命中率':'投篮命中率')]] as [Metric,string][]).map(([k,text]) =>
@@ -405,7 +419,7 @@ function Explorer({ ctx, pathId }: { ctx: Context; pathId?: string }) {
       </div>
       <TrackingChart rows={rows} owner={owner} season={period} date={date} defense={defense} metric={metric} setMetric={m => update({axis:m})}
         size={size} onSize={n => update({size:n})} focus={pinned} onFocus={focus} pairUrl={pairUrl}/>
-      <MatchupTable rows={rows} ctx={ctx} focus={pinned} onFocus={focus} owner={owner} defense={defense} pairUrl={pairUrl}/>
+      <MatchupTable rows={rows} ctx={ctx} focus={pinned} onFocus={id=>{focus(id);if(id)requestAnimationFrame(()=>{const dot=document.querySelector<HTMLElement>('.mt-point[data-player="'+id+'"]');(dot||document.querySelector('.mt-inspector'))?.scrollIntoView({block:'center',behavior:'smooth'});dot?.focus({preventScroll:true})})}} owner={owner} defense={defense} pairUrl={pairUrl}/>
     </> : <div className="mt-box mt-empty"><h2>{en?'No matchups meet these filters':'暂无符合条件的对位'}</h2>
       <Button onClick={resetView}>{en?'Show all opponents':'显示全部对手'}</Button></div>}
     <TeamStints ctx={ctx} player={owner} defense={defense} key={'stints-'+owner.id+'-'+defense+'-'+ctx.season+ctx.type}/>
@@ -445,6 +459,8 @@ function Pair({ ctx }: { ctx: Context }) {
           <ArrowLeftRight size={16}/>{en?'Swap players':'交换球员'}</Button>
           <Button disabled={!forward && !reverse} onClick={csv}><Download size={15}/> CSV</Button></div>
       </div>
+      <p>{en?'Team selections only narrow the player list. Matchups cover the entire selected period.':'球队仅用于筛选球员，对位数据覆盖整个所选赛段。'}</p>
+      {first&&second&&(forward||reverse)&&<DuelCard en={en} date={date} period={period} names={[first.name,second.name]} rows={[forward,reverse]}/>}
       <div className="mt-sides">
         {sides.map(({player,other,team,key,teamKey,row},i) => <div className="mt-side" key={key}>
           <PlayerPicker players={players} value={player} en={en} teams={teams} team={team} title={en?'Player '+(i?'B':'A'):'球员 '+(i?'乙':'甲')}
@@ -458,7 +474,7 @@ function Pair({ ctx }: { ctx: Context }) {
               {en?'All opponents':'全部对手'} ↗</Link>
           </div> : <p role="status">{en?'Choose a different player in this season.':'请为本赛季选择另一位球员。'}</p>}
           {both && (row ? <div className="mt-pair-stat">
-            <strong>{format(row.ppp,'ppp')}</strong><div><b>{en?'Matchup PPP':'对位效率'}</b>
+            <strong>{format(row.ppp,'ppp')}</strong><div><a href="#tracking-notes"><b>{en?'Matchup PPP':'对位效率'} ↓</b></a>
               <small>{en?'Guarded by ':'防守方 '}{other!.name}</small>
               <small>{format(row.possessions,'possessions')} {en?'poss.':'回合'} · {sample(row,en)}</small>
             </div>
@@ -481,7 +497,7 @@ function Pair({ ctx }: { ctx: Context }) {
           const cell = (r?: Opponent) => <td>
             {max>0 && <i style={{ width:((r?.[key]??0)/max*100)+'%' }}/>}<b>{format(r?.[key]??null,key)}</b>
           </td>;
-          return <tr key={key}>{cell(forward)}<th scope="row">{en?eng:zh}</th>{cell(reverse)}</tr>;
+          return <tr key={key}>{cell(forward)}<th scope="row">{key==='ppp'||key==='per100'?<a href="#tracking-notes">{en?eng:zh} ↓</a>:key==='blocks'?(en?'Blocked attempts':'被盖帽'):en?eng:zh}</th>{cell(reverse)}</tr>;
         })}</tbody>
       </table>
       {files.length>1 && <div className="mt-pair-years"><h3>{en?'Season splits':'分赛季明细'}</h3>
@@ -520,18 +536,24 @@ function SnapshotView({ files, directory, season, type, pair, pathId, update, pa
   const sourceRows = files.reduce((sum,x) => sum + x.ref.recordCount,0);
   const expandedRows = files.reduce((sum,x) => sum + x.ref.byOffenseTeamRecordCount,0);
   const splitPairs = files.reduce((sum,x) => sum + x.ref.splitPairCount,0);
-  const ctx = {files,players,teams,en,season,type,period,date,params,update};
+  const ctx = {files,players,teams,en,season,type,period,date,params,update,codes:new Map([...directory.codes].map(([id,code])=>[code,id]))};
   return <>
     <div className="mt-meta">
-      <span>{en?'Snapshot':'数据快照'} · {date}</span>
+      <span>{en?'Tracking file':'对位源文件'} · {date}</span>
       <span>{players.length} {en?'players':'位球员'} · {sourceRows.toLocaleString('en-US')} {en?'positive samples':'条有效对位'}</span>
       <span>{expandedRows.toLocaleString('en-US')} {en?'rows by offensive team':'条按进攻球队拆分的记录'}</span>
       {directory.status === 'stale' && <Link to="/sources/">{en?'Base catalogue · stale data':'基础目录 · 数据已过期'}</Link>}
+      {directory.coverage?.season===season&&type==='regular'&&<Link to={'/daily?season='+season+'&date='+directory.coverage.through}>
+        {en?'Box scores through ':'赛果截至 '}{directory.coverage.through} ↗
+      </Link>}
       <a href="#tracking-notes">{en?'Source & formulas':'数据来源和口径'} ↓</a>
     </div>
     {pair ? <Pair ctx={ctx}/> : <Explorer ctx={ctx} pathId={pathId}/>}
     <section id="tracking-notes" className="mt-box mt-notes">
       <h2>{en?'Reading the numbers':'数据口径'}</h2>
+      {directory.coverage?.season===season&&type==='regular'&&<p>{en?
+        'Tracking file dated '+date+'. Box scores cover '+directory.coverage.counts.finals+' games through '+directory.coverage.through+' ET. Tracking and box scores refresh separately. Roster filters retain the full matchup sample for traded players.':
+        '对位源文件更新于 '+date+'。赛果覆盖美东 '+directory.coverage.through+' 及之前的 '+directory.coverage.counts.finals+' 场比赛。两类数据分开更新。球队筛选按效力名单匹配，换队球员保留整个赛段的对位数据。'}</p>}
       <p>{en?'Matchup PPP = points ÷ (field goal attempts + 0.44 × free throw attempts + turnovers). Points per 100 = 100 × points ÷ tracked matchup possessions.' :
         '对位效率 = 得分 ÷（投篮出手 + 0.44 × 罚球出手 + 失误）。每百回合得分 = 得分 × 100 ÷ 追踪对位回合。'}</p>
       <details><summary>{en?'Tracking, samples and team filters':'追踪回合、样本和球队筛选'}</summary>
@@ -553,7 +575,7 @@ function SnapshotView({ files, directory, season, type, pair, pathId, update, pa
           '本页使用 NBA 赛季汇总。不同批次的追踪数据可能调整回合数或投篮归属，同一对位的统计会有差异。'}</p>
         <p><a href="https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nba_crosswalk" target="_blank" rel="noreferrer">
           {en?'Player photo IDs':'球员头像编号来源'} ↗</a> · {en?'Photos via ESPN and NBA. Initials appear if unavailable.':'照片来自 ESPN 和 NBA，加载失败时显示姓名缩写。'}</p>
-        <p>{en?'The original profile catalogue and Agent have separate coverage. ': '原球员档案和数据助手使用独立的覆盖范围。'}
+        <p>{en?'Tracking and traditional box scores have separate coverage. ': '追踪与基础统计分别披露覆盖范围。'}
           <Link to="/sources">{en?'Catalogue status':'查看目录状态'} ↗</Link></p>
       </details>
     </section>

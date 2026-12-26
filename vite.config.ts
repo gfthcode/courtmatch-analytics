@@ -18,6 +18,8 @@ export default defineConfig({
     },
   ],
   build: {
+    // Public contains development JSON placeholders. Copy only reviewed assets after the build.
+    copyPublicDir: false,
     chunkSizeWarningLimit: 1200,
     rollupOptions: { input: { index: 'app.html' } },
   },

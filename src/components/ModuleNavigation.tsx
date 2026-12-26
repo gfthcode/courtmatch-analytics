@@ -9,6 +9,9 @@ type Module = { label: string; href: string; icon: typeof UsersRound; links: Des
 
 const modules: Module[] = [
   { label: '球员数据', href: '/players', icon: UsersRound, links: [
+    {label:'球员散点',href:'/player/scatter',detail:'自由切换两轴指标'},
+    {label:'数据交集',href:'/player/filter',detail:'按多项阈值筛选'},
+    {label:'多人比较',href:'/player/multi',detail:'同时查看两至四人'},
     { label: '球员总览', href: '/players', detail: '赛季基础与高阶数据表' },
     { label: '球员比较', href: '/comparison', detail: '并排比较球员表现' },
     { label: '打法类型', href: '/playtypes', detail: '查看 Synergy 进攻方式' },
@@ -18,6 +21,7 @@ const modules: Module[] = [
     { label: '球员国家', href: '/country', detail: '查看已核验的球员来源字段' },
   ] },
   { label: '球队数据', href: '/teams', icon: Shield, links: [
+    {label:'球队战绩',href:'/standings',detail:'东西部与跨季涨幅'},
     { label: '球队目录', href: '/teams', detail: '搜索球队并进入球队档案' },
     { label: '联盟散点', href: '/team', detail: '浏览球队效率分布' },
     { label: '球队攻防与打法', href: '/team/pk', detail: '切换进攻、防守与回合类型' },
@@ -32,8 +36,10 @@ const modules: Module[] = [
     { label: '对位效率榜', href: '/rankings', detail: '按每 100 对位回合排序' },
   ] },
   { label: '薪金仓库', href: '/salary', icon: CircleDollarSign, links: [
-    { label: '薪资总览', href: '/salary', detail: '查看薪资字段接入状态' },
-    { label: '计划接入字段', href: '/salary#salary-fields', detail: '查看球员、合同与球队薪资字段' },
+    { label: '薪资总览', href: '/salary', detail: '查看工资单和税费估算' },
+    {label:'多年合同',href:'/salary/player',detail:'分年度查看薪资'},
+    {label:'合同对比',href:'/salary/compare',detail:'同时查看两至四份合同'},
+    {label:'工资单对比',href:'/salary/team-compare',detail:'查看两队工资单'},
     { label: '来源核验', href: '/salary#salary-sources', detail: '查看来源与接入条件' },
   ] },
   { label: '未来展望', href: '/future', icon: Rocket, links: [
@@ -44,6 +50,10 @@ const modules: Module[] = [
     { label: '数据状态设置', href: '/settings', detail: '调整显示与语言偏好' },
   ] },
   { label: '攻防影响', href: '/impact', icon: BarChart3, links: [
+    {label:'五人阵容',href:'/lineups',detail:'同场及排除筛选'},
+    {label:'在场与离场',href:'/onoff',detail:'球队在场与离场对比'},
+    {label:'队友影响',href:'/teammates',detail:'双向对比同场表现'},
+    {label:'二人组合',href:'/duo',detail:'共同分钟与净效率'},
     { label: '攻防影响总览', href: '/impact', detail: '并列查看进攻、防守与差值' },
     { label: '攻防效率榜', href: '/rankings?metric=edge', detail: '按当前数据覆盖查看效率差' },
     { label: '球队防守方式', href: '/team/pk', detail: '查看球队进攻与防守打法' },
@@ -54,6 +64,9 @@ const modules: Module[] = [
     { label: '联盟效率领跑者', href: '/#home-leaders', detail: '查看进攻效率排名' },
     { label: '攻防影响摘要', href: '/impact', detail: '并列查看进攻、防守与差值' },
     { label: '全部分析入口', href: '/matchups', detail: '打开完整对位分析工作台' },
+    {label:'球场速递',href:'/game',detail:'比分与比赛走势'},
+    {label:'伤病报告',href:'/injury',detail:'状态与预计复出'},
+    {label:'交易动态',href:'/transactions',detail:'签约交易和裁员'},
     { label: 'NBA 新闻', href: '/news', detail: '浏览场内外新闻与中文摘要' },
   ] },
 ];

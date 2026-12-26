@@ -35,7 +35,7 @@ export function seasonRankings(current:TrackingFile, previous:TrackingFile|undef
   const version=current.ref.sha256.slice(0,12);
   const state=directory.status==='live'?'live':'stale';
   return {dataset:{teams,players,matchups,seasons:rankingSeasons,playerStats:[],playtypes:[],teamPlaytypes:[],teamStats:[],
-    source,updatedAt,mode:'live',manifest:{season,provider:'github-json',status:state,league:'NBA',isDemo:false,version,
+    source,updatedAt,mode:'live',manifest:{season,boxesThrough:directory.coverage?.season===season&&type==='regular'?directory.coverage.through:undefined,provider:'github-json',status:state,league:'NBA',isDemo:false,version,
       lastUpdated:updatedAt,playerCount:players.length,teamCount:teams.length,matchupRecordCount:current.ref.recordCount,playtypeRecordCount:0}},
     status:{provider:'github-json',state,version,isDemo:false,lastUpdated:updatedAt,coverage:source}};
 }

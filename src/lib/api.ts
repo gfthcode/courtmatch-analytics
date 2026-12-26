@@ -8,7 +8,7 @@ export function percentage(value: number | null | undefined, decimals = 1): stri
 export const fmt = num;
 export const formatNumber = num;
 export const formatPercentage = percentage;
-export const getPlayers = (data: Dataset): Player[] => data.players;
+export const getPlayers = (data: Dataset): Player[] => data.eligibleIds ? data.players.filter(p=>data.eligibleIds!.has(p.id)) : data.players;
 export const getTeams = (data: Dataset) => data.teams;
 export const getPlayerById = (data: Dataset, id: string): Player | undefined => data.players.find((player) => player.id === id);
 export const getPlayerStats=(data:Dataset,playerId:string,filters:DataFilters={}):PlayerStats[]=>data.playerStats.filter(row=>row.playerId===playerId&&(!filters.season||row.season===filters.season)&&(!filters.type||row.seasonType===filters.type));
@@ -18,7 +18,7 @@ export const getTeamPlayTypes=(data:Dataset,teamId:string,filters:DataFilters={}
 
 export function searchPlayers(data: Dataset, query: string, team?: string): Player[] {
   const value = normalize(query);
-  return data.players.filter((player) => (!team || player.teamId === team || player.teamIds?.includes(team)) && (!value || [player.id, player.name, player.chineseName, player.shortName, player.teamName, player.teamAbbreviation, data.teams.find((item) => item.id === player.teamId)?.chineseName ?? '', ...player.aliases].some((entry) => normalize(entry).includes(value))));
+  return getPlayers(data).filter((player) => (!team || player.teamId === team || player.teamIds?.includes(team)) && (!value || [player.id, player.name, player.chineseName, player.shortName, player.teamName, player.teamAbbreviation, data.teams.find((item) => item.id === player.teamId)?.chineseName ?? '', ...player.aliases].some((entry) => normalize(entry).includes(value))));
 }
 
 /** Efficiency is a scoring-event ratio; pointsPer100 uses the recorded possession count. */

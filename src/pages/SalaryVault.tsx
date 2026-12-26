@@ -6,7 +6,7 @@ type Season = '2025-26' | '2026-27';
 type SalaryRow = { id: string; name: string; amount: string; kind: 'salary' | 'hold' };
 type SavedSheet = { teamName: string; season: Season; rows: SalaryRow[] };
 const STORAGE_KEY = 'courtmatch-salary-sheet-v1';
-const CAP: Record<Season, { cap: number; minimum: number; tax: number; apron1: number; apron2: number; updated: string }> = {
+export const CAP: Record<Season, { cap: number; minimum: number; tax: number; apron1: number; apron2: number; updated: string }> = {
   '2025-26': { cap: 154_647_000, minimum: 139_182_000, tax: 187_895_000, apron1: 195_945_000, apron2: 207_824_000, updated: '2025-06-30' },
   '2026-27': { cap: 164_961_000, minimum: 148_465_000, tax: 200_428_000, apron1: 209_015_000, apron2: 221_686_000, updated: '2026-06-30' },
 };

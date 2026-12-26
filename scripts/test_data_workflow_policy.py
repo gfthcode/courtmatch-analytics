@@ -27,6 +27,14 @@ class DataWorkflowPolicyTests(unittest.TestCase):
         self.assertIn("check-release-scope.mjs --allow", workflow)
         self.assertNotIn("schedule:", workflow)
         self.assertIn("previously published data remains", workflow)
+        self.assertIn("shell: bash", workflow)
+        self.assertNotIn("git add data", workflow)
+        self.assertNotIn("git diff --cached --name-only", workflow)
+        gates = ["validate-season-preview.mjs data", "assert-live-candidate.mjs data",
+                 "data-release-paths.mjs", "git --literal-pathspecs add",
+                 "check-release-scope.mjs --allow", "git commit", "git push"]
+        positions = [workflow.index(gate) for gate in gates]
+        self.assertEqual(positions, sorted(positions))
 
 
 if __name__ == "__main__":

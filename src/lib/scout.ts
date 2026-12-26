@@ -12,6 +12,7 @@ import {
 } from './api';
 import type { Dataset, Player, PlayerStats, PlayType, SeasonType, Team } from './types';
 import { DEMO_DATA } from './data';
+import { requestedPeriod } from './scout-agent';
 import { sampleLabel, scoutSourceNote } from './scout-provenance';
 
 export type ScoutAction = { label: string; href: string };
@@ -115,9 +116,7 @@ export function scoutSeasons(data: Dataset): string[] {
 }
 
 function period(query: string, data: Dataset) {
-  const requestedSeason = query.match(/20\d{2}-\d{2}/)?.[0];
-  const season = requestedSeason ?? scoutSeasons(data)[0] ?? '';
-  const type: SeasonType = /季后赛|playoffs?|postseason/i.test(query) ? 'playoffs' : 'regular';
+  const {season,seasonType:type}=requestedPeriod(data,query);
   const minimum = Number(query.match(/(?:至少|不低于|minimum|min)\s*(\d{1,4})\s*(?:回合|possessions?)?/i)?.[1] ?? 25);
   return { season, type, minimum: Math.max(0, Math.min(1000, minimum)) };
 }
@@ -443,7 +442,7 @@ function newsSearch(data: Dataset, query: string, english: boolean, feed?: Scout
 
 export function answerScoutQuestion(data: Dataset, query: string, english: boolean, news?: ScoutNewsFeed): ScoutResult {
   if (isScoutNewsQuery(query)) return newsSearch(data, query, english, news);
-  const requestedSeason = query.match(/20\d{2}-\d{2}/)?.[0];
+  const {season:requestedSeason}=requestedPeriod(data,query);
   if (requestedSeason && !scoutSeasons(data).includes(requestedSeason)) return {
     title: zh('所选赛季暂无数据', 'Season not available', english),
     body: zh(`当前没有 ${requestedSeason} 的可查询赛季数据。已发布赛季：${scoutSeasons(data).join('、') || '暂无'}。请指定其中一个赛季。`, `No queryable season data is published for ${requestedSeason}. Available seasons: ${scoutSeasons(data).join(', ') || 'none'}. Please choose an available season.`, english),

@@ -20,3 +20,16 @@ export function teamName(code: string, english: boolean) {
   const team = teams[code];
   return team ? (english ? team.en : team.zh) : code;
 }
+
+const positionLabels:Record<string,string> = {
+  G:'后卫', F:'前锋', C:'中锋', 'G-F':'后卫兼前锋', 'F-C':'前锋兼中锋',
+  'F-G':'前锋兼后卫', 'C-F':'中锋兼前锋', Unknown:'未核验',
+};
+export function positionName(code: string | undefined, english:boolean) {
+  if (!code) return english ? '—' : '未核验';
+  return english ? code : positionLabels[code] ?? '未核验';
+}
+
+export function teamCodesLabel(codes: string, english:boolean) {
+  return english ? codes : codes.split(/\s*\/\s*/).map(k=>teamName(k,false)).join(' / ');
+}

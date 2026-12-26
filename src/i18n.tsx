@@ -3,6 +3,21 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 export type Language = 'zh' | 'en';
 
 const translations: Record<string, string> = {
+  '球场速递':'Game center','比分与比赛走势':'Scores and game flow',
+  '球队战绩':'Standings','东西部与跨季涨幅':'Conference and season trends',
+  '五人阵容':'Lineups','同场及排除筛选':'Filter five-man units',
+  '二人组合':'Duos','共同分钟与净效率':'Shared minutes and net rating',
+  '队友影响':'Teammate impact','双向对比同场表现':'Two-way teammate splits',
+  '在场与离场':'On and off','球队在场与离场对比':'Team results with and without a player',
+  '球员散点':'Player scatter','自由切换两轴指标':'Compare two statistics',
+  '数据交集':'Stat intersections','按多项阈值筛选':'Find overlapping player groups',
+  '多人比较':'Compare players','同时查看两至四人':'Compare up to four players',
+  '伤病报告':'Injury report','状态与预计复出':'Availability and estimated return',
+  '交易动态':'Transactions','签约交易和裁员':'Signings, trades and waivers',
+  '多年合同':'Contracts','分年度查看薪资':'Contract schedules',
+  '合同对比':'Compare contracts','同时查看两至四份合同':'Compare up to four contracts',
+  '工资单对比':'Team payrolls','查看两队工资单':'Compare two payrolls',
+  '查看工资单和税费估算':'Payroll and tax scenarios',
   '首页': 'Home', '联盟对位': 'Matchups', '球员比较': 'Player Comparison', '排行榜': 'Rankings', '打法类型': 'Play Types', '新闻': 'News', '方法论': 'Methodology', 'NBA 直接对位分析': 'NBA Matchup Analytics',
   '打开导航': 'Open navigation', '关闭导航': 'Close navigation', '导航': 'MENU', '关闭': 'CLOSE', '打开数据 Agent': 'Open NBA Agent', '切换主题': 'Toggle theme', '全局搜索': 'Global search', 'CourtMatch 首页': 'CourtMatch home',
   '找到你的球员': 'Find your player', '关闭搜索': 'Close search', '搜索球员': 'Search players', '搜索球员或球队': 'Search players or teams',

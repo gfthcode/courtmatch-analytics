@@ -9,6 +9,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build && node scripts/copy-published-data.mjs && node scripts/static-routes.mjs && node scripts/publish-pages-root.mjs",
+    "build:preview": "tsc --noEmit && node scripts/validate-data.mjs data && node scripts/validate-game-details.mjs data && node scripts/validate-season-preview.mjs data && vite build && node scripts/copy-published-data.mjs && node scripts/static-routes.mjs",
+    "test:preview": "playwright test --config playwright.preview.config.ts",
     "preview": "vite preview --host 127.0.0.1",
     "test": "vitest run",
     "test:e2e": "playwright test",

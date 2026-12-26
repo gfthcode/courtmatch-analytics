@@ -21,6 +21,9 @@ jobs:
     if: github.ref == 'refs/heads/main' && inputs.publish_live == true
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -56,14 +59,22 @@ jobs:
         run: node scripts/validate-data.mjs data 2>&1 | tee "$RUNNER_TEMP/courtmatch-validation.log"
       - name: Validate completed game details
         run: node scripts/validate-game-details.mjs data
+      - name: Reject incomplete season snapshots and dropped coverage
+        run: node scripts/validate-season-preview.mjs data
       - name: Require a complete Live candidate before any commit
         run: node scripts/assert-live-candidate.mjs data
       - name: Publish only the exact validated data files
         run: |
-          if ! git diff --quiet -- data; then
-            git add data
-            mapfile -d '' staged_paths < <(git diff --cached --name-only -z)
-            node scripts/check-release-scope.mjs --allow "${staged_paths[@]}"
+          set -euo pipefail
+          plan="$RUNNER_TEMP/courtmatch-validated-paths"
+          node scripts/data-release-paths.mjs > "$plan"
+          mapfile -d '' allowed < "$plan"
+          if (( ${#allowed[@]} )); then
+            git --literal-pathspecs add -- "${allowed[@]}"
+            node scripts/check-release-scope.mjs --allow "${allowed[@]}"
+            git diff --exit-code -- data
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m 'data: publish validated Live NBA catalogue'
             git push origin HEAD:main
           else

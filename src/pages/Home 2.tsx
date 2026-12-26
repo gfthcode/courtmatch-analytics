@@ -233,6 +233,11 @@ function HomeContents({onSearch, demo}: HomeProps & {demo?:Dataset}) {
         <Link to="/matchups/">{language === 'en' ? '2026–27 matchups' : '2026–27 赛季对位'} <ArrowUpRight size={18} /></Link>
       </div>
 
+      <nav className="sl-links" aria-label={en?'Season tools':'赛季工具'}>
+        <Link to="/game">{en?'Game center':'球场速递'} ↗</Link><Link to="/standings">{en?'Standings':'球队战绩'} ↗</Link>
+        <Link to="/lineups">{en?'Lineups':'五人阵容'} ↗</Link><Link to="/injury">{en?'Injury report':'伤病报告'} ↗</Link>
+        <Link to="/transactions">{en?'Transactions':'交易动态'} ↗</Link>
+      </nav>
       <Schedule202627 onReady={setScheduleReady}/>
 
       <section id="home-matchups" className="section">

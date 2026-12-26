@@ -13,12 +13,13 @@ export function sampleLabel(quality: SampleQuality, english: boolean): string {
 
 export function scoutSourceNote(data: Dataset, source: SourceKind, season: string, english: boolean): string {
   const manifest = data.manifest;
-  const snapshot = date(source === 'playerPlaytype' ? manifest.playerPlaytypesSourceUpdatedAt
+  const latest=season===manifest.playerStatsSeason&&season==='2026-27';
+  const snapshot = date(source==='matchup'&&season===manifest.selectedSeason?manifest.trackingDate:source === 'playerPlaytype' ? data.playtypes?.find(p=>p.season===season)?.updatedAt??manifest.playerPlaytypesSourceUpdatedAt
     : source === 'teamPlaytype' ? manifest.teamPlaytypesSourceUpdatedAt
-      : source === 'team' ? manifest.teamStatsSourceUpdatedAt
-        : source === 'player' ? manifest.playerStatsSourceUpdatedAt
+      : source === 'team' ? (latest?manifest.teamStatsSeasonSourceUpdatedAt:manifest.teamStatsSourceUpdatedAt)
+        : source === 'player' ? (latest?manifest.playerStatsSeasonSourceUpdatedAt:manifest.playerStatsSourceUpdatedAt)
           : manifest.lastUpdated || data.updatedAt);
-  const through = source === 'player' ? date(manifest.nbaStatsDataThrough) : null;
+  const through = source === 'player' ? (latest?data.daily?.filter(x=>x.season===season).map(x=>x.date).sort().at(-1):date(manifest.nbaStatsDataThrough)) : null;
   const sourceName = source === 'matchup' ? label('直接对位记录', 'direct matchup records', english)
     : source === 'player' ? label('球员赛季统计', 'player season stats', english)
       : source === 'team' ? label('球队效率快照', 'team ratings snapshot', english)

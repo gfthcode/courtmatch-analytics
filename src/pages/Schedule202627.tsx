@@ -1,3 +1,4 @@
+import { payload } from '../lib/season';
 import { Link } from 'react-router-dom';
 import { teams, teamName } from '../lib/nba-teams';
 import { useEffect, useMemo, useState } from 'react';
@@ -82,12 +83,9 @@ export function Schedule202627({onReady}: {onReady?: (ready: boolean) => void}) 
 
   useEffect(() => {
     const controller = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}data/nba-schedule-2026-27.json`, { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw new Error(`Schedule request failed (${response.status})`);
-        return response.json() as Promise<ScheduleData>;
-      })
+    (payload('nba-schedule-2026-27') as unknown as Promise<ScheduleData>)
       .then((value) => {
+        if(controller.signal.aborted)return;
         if (value?.season !== '2026-27' || value.games?.length !== value.scheduledGames ||
             value.scheduledGames !== 1230 || value.cupGamesPending !== 0) throw new Error('Incomplete NBA schedule');
         setSchedule(value);
@@ -100,13 +98,9 @@ export function Schedule202627({onReady}: {onReady?: (ready: boolean) => void}) 
 
   useEffect(() => {
     const controller = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}data/game-details-2026-27.json`, { signal: controller.signal })
-      .then((response) => {
-        if (response.status === 404) throw new Error('Missing box scores');
-        if (!response.ok) throw new Error(`Game details request failed (${response.status})`);
-        return response.json() as Promise<GameDetailsData>;
-      })
+    (payload('game-details-2026-27') as unknown as Promise<GameDetailsData>)
       .then((value) => {
+        if(controller.signal.aborted)return;
         if (value?.season !== '2026-27' || !value.games || value.gamesUpdated < 414 || Object.keys(value.games).length !== value.gamesUpdated)
           throw new Error('Incomplete box scores');
         setGameDetails(value);
@@ -194,7 +188,7 @@ export function Schedule202627({onReady}: {onReady?: (ready: boolean) => void}) 
             <span className={`lab-schedule-venue ${game.venueType}`}><MapPin size={14} />{game.venueType === 'home' ? `${labels.home} · ${teamName(game.home, english)}` : labels.neutral}</span>
             {gameDetails?.games[String(game.id)] && <BoxScore label={labels.boxScore} onOpen={() => setShowFaces(true)}>{()=>
               <div className="lab-schedule-boxscore-content">
-                <h4>{labels.boxScoreTitle}</h4>
+                <h4>{labels.boxScoreTitle} <Link to={'/game?id='+game.id}>{english?'Game center':'球场速递'} ↗</Link></h4>
                 <small>{english?'Select a player to explore season matchups.':'点击球员姓名查看赛季对位。'}</small>
                 <div className="lab-schedule-boxscore-scroll"><table>
                   <thead><tr><th>{english ? 'PLAYER' : '球员'}</th><th>{labels.min}</th><th>{labels.pts}</th><th>{labels.reb}</th><th>{labels.ast}</th><th>{labels.stl}</th><th>{labels.blk}</th><th>{labels.tov}</th><th>{labels.fg}</th><th>{labels.three}</th><th>{labels.ft}</th><th>{labels.plusMinus}</th></tr></thead>

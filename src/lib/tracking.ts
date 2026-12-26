@@ -1,3 +1,4 @@
+import { dataRoot as base, seasonCoverage, publishedManifest, releaseFile } from './published';
 import { z } from 'zod';
 import { photoFields, photoIds } from './player-photos';
 import { calculateMatchupMetrics } from './api';
@@ -48,7 +49,7 @@ const refSchema = z.object({
   byOffenseTeamRecordCount: z.number().int().positive(),
 });
 const catalogue = z.object({
-  ...photoFields,
+  ...photoFields,seasonPreview:seasonCoverage.optional(),
   provider: z.literal('github-json'), league: z.literal('NBA'), isDemo: z.literal(false),
   status: z.enum(['live', 'stale', 'recently-updated']), players: z.literal('players.json'),
   teams: z.literal('teams.json'), playerCount: z.number().int().positive(), teamCount: z.literal(30),
@@ -65,7 +66,7 @@ type Raw = {
 export type TeamStint = { team: string; row: number[] };
 export type TrackingFile = { ref: SeasonRef; stints: TeamStint[]; zeroPossessionEvents: number[][]; players: Entry[]; offense: Map<number, number[][]>; defense: Map<number, number[][]> };
 export type Directory = Awaited<ReturnType<typeof fetchDirectory>>;
-const base = (import.meta.env?.VITE_GITHUB_DATA_BASE_URL || (import.meta.env?.BASE_URL || '/') + 'data').replace(/\/$/, '');
+
 
 async function response(file: string, signal: AbortSignal) {
   const timer = new AbortController();
@@ -83,8 +84,9 @@ async function response(file: string, signal: AbortSignal) {
   }
 }
 export async function fetchDirectory(signal: AbortSignal) {
-  const json = async (key: string) => JSON.parse(new TextDecoder().decode(await response(key,signal)));
-  const manifest = catalogue.parse(await json('manifest.json'));
+  const raw=await publishedManifest();
+  const manifest = catalogue.parse(raw);
+  const json = async (key: string) => raw.seasonPreview ? releaseFile(key.slice(0,-5)) : JSON.parse(new TextDecoder().decode(await response(key,signal)));
   const refs = manifest.matchupSeasons;
   if (new Set(refs.map(ref => ref.file)).size !== 7 ||
     refs.reduce((n, ref) => n + ref.recordCount, 0) !== manifest.matchupSeasonsRecordCount ||
@@ -104,7 +106,7 @@ export async function fetchDirectory(signal: AbortSignal) {
       [...codes].some(([id,abbr]) => !Number.isSafeInteger(id) || id <= 0 || !/^[A-Z]{3}$/.test(abbr)) ||
       new Set(codes.values()).size !== codes.size ||
       [...profiles.keys()].some(id => !Number.isSafeInteger(id) || id <= 0)) throw new Error('NBA directory mismatch');
-  return { refs, codes, profiles, photos:photoIds(manifest), status: manifest.status };
+  return { refs, codes, profiles, ...(manifest.seasonPreview?{coverage:manifest.seasonPreview}:{}), photos:photoIds(manifest), status: manifest.status };
 }
 
 export async function fetchTracking(ref: SeasonRef, signal: AbortSignal, codes: ReadonlyMap<number,string>): Promise<TrackingFile> {

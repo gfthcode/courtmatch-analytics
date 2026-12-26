@@ -1,4 +1,5 @@
-import { isScoutNewsQuery, resolveScoutPlayers, resolveScoutTeams, scoutResultCount, scoutSeasons } from './scout';
+import { isScoutNewsQuery, resolveScoutPlayers, resolveScoutTeams, scoutResultCount } from './scout';
+import { requestedPeriod } from './scout-agent';
 import type { Dataset, SeasonType } from './types';
 
 export type ScoutIntent = 'player' | 'recent' | 'comparison' | 'matchup' | 'rankings' | 'playtypes' | 'team' | 'news' | 'general';
@@ -20,7 +21,7 @@ export type ScoutFollowUp = { label: string; query: string };
 const rankingIntent = /排行|榜|排名|top\s*\d|前\s*[\d一二两三四五六七八九十]+|leaders?|rankings?|最多|最高|最低|最少|most|highest|lowest|least/i;
 const recentIntent = /近\s*\d+\s*场|近况|最近表现|last\s*\d+\s*games?|recent\s*(?:form|\d+\s*games?)/i;
 const referenceIntent = /(?:^|[^其])他|她|这两|上述|这个球员|该球员|\b(?:he|him|his|she|her|they|them|their|those|these)\b/i;
-const continuationIntent = /^(?:那|再|改|换|继续|还有|以及|呢|至少|不低于|min(?:imum)?\b|what about|how about|then|and\b)|季后赛|常规赛|playoffs?|regular season|20\d{2}-\d{2}|^防守|^进攻|^defen|^offen/i;
+const continuationIntent = /^(?:那|再|改|换|继续|还有|以及|呢|至少|不低于|min(?:imum)?\b|what about|how about|then|and\b)|季后赛|常规赛|playoffs?|regular season|20\d{2}\s*[-–—/]\s*\d{2}|^防守|^进攻|^defen|^offen/i;
 
 function rankingTopic(query: string): string | undefined {
   if (/防守|限制|对手得分|defen|opponent|allow/i.test(query)) return '防守对位';
@@ -55,9 +56,7 @@ export function resolveScoutTurn(data: Dataset, input: string, previous?: ScoutC
   const canContinue = comparesWithPrevious || Boolean(previous && !hasNewEntity && !changesTopic && (hasReference || rankingModifier || continuationIntent.test(query) || recentIntent.test(query)));
   const playerIds = comparesWithPrevious ? [previous!.playerIds[0], explicitPlayers[0]] : explicitPlayers.length ? explicitPlayers : canContinue ? previous!.playerIds.filter((id) => data.players.some((player) => player.id === id)) : [];
   const teamIds = explicitTeams.length ? explicitTeams : canContinue && !playerIds.length ? previous!.teamIds.filter((id) => data.teams.some((team) => team.id === id)) : [];
-  const explicitSeason = query.match(/20\d{2}-\d{2}/)?.[0];
-  const season = explicitSeason ?? (canContinue ? previous?.season : undefined) ?? scoutSeasons(data)[0];
-  const seasonType: SeasonType = /季后赛|playoffs?|postseason/i.test(query) ? 'playoffs' : /常规赛|regular\s*season/i.test(query) ? 'regular' : canContinue ? previous!.seasonType : 'regular';
+  const {season,seasonType}=requestedPeriod(data,query,canContinue?previous:undefined);
   const focus = /防守|defen/i.test(query) ? 'defense' : /进攻|offen/i.test(query) ? 'offense' : canContinue ? previous?.focus : undefined;
   let intent: ScoutIntent = 'general';
   if (wantsNews) intent = 'news';

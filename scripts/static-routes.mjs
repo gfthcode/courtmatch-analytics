@@ -10,6 +10,16 @@ const publicUrl = `${origin}${base}`;
 const shell = await readFile(resolve(dist, 'index.html'), 'utf8');
 
 const routes = [
+  ["game", "Game center | CourtMatch", "Scores and game flow."],
+  ["standings", "Standings | CourtMatch", "Conference and season trends."],
+  ["lineups", "Lineups | CourtMatch", "Filter five-man units."],
+  ["duo", "Duos | CourtMatch", "Shared minutes and net rating."],
+  ["teammates", "Teammate impact | CourtMatch", "Two-way teammate splits."],
+  ["player/scatter", "Player scatter | CourtMatch", "Compare two statistics."],
+  ["player/filter", "Stat intersections | CourtMatch", "Find overlapping player groups."],
+  ["player/multi", "Compare players | CourtMatch", "Compare up to four players."],
+  ["injury", "Injury report | CourtMatch", "Availability and estimated return."],
+  ["transactions", "Transactions | CourtMatch", "Signings, trades and waivers."],
   ["", "NBA Matchup Analytics | CourtMatch", "Explore NBA player matchups, compare both scoring directions and check sample sizes by season."],
   ["matchups", "League Matchups | CourtMatch", "Compare NBA players on offense and defense. Filter by season, roster and possessions, then explore shooting splits and matchup PPP."],
   ["players", "NBA Player Directory | CourtMatch", "Browse players, teams, positions and season statistics."],

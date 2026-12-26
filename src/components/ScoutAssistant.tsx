@@ -1,3 +1,5 @@
+import { useQueryClient } from '@tanstack/react-query';
+import { scoutDataset } from '../lib/scout-season';
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
 import { Activity, ArrowDown, ArrowUpRight, BarChart3, Bot, Bookmark, Check, Copy, ExternalLink, Languages, Maximize2, Minimize2, Newspaper, Plus, RotateCcw, Search, Send, SlidersHorizontal, Sparkles, Square, UsersRound, X } from 'lucide-react';
@@ -39,6 +41,7 @@ function AnswerBody({ result, english }: { result: ScoutResult; english: boolean
 
 export function ScoutAssistant() {
   const data = useData();
+  const client = useQueryClient();
   const { language, setLanguage } = useLanguage();
   const english = language === 'en';
   const [open, setOpen] = useState(false);
@@ -93,17 +96,18 @@ export function ScoutAssistant() {
   const newConversation = () => {
     stopRequest(); setTurns([]); setQuestion(''); setActiveMode(null); setShowControls(true); setNotice(''); stickRef.current = true; setAtBottom(true); composerRef.current?.focus();
   };
-  const createAnswer = (turn: ScoutTurn, en: boolean, feed?: ScoutNewsFeed): ScoutResult => turn.mode === 'watchlist'
-    ? buildWatchlistReport(data, turn.trackedIds ?? trackedIds, en, { query: turn.resolvedQuery })
-    : turn.mode === 'lineup' ? buildLineupFitReport(data, turn.resolvedQuery, en, turn.weights ?? fitWeights) : answerScoutQuestion(data, turn.resolvedQuery, en, feed);
+  const createAnswer = (turn: ScoutTurn, en: boolean, feed?: ScoutNewsFeed, scoped=data): ScoutResult => turn.mode === 'watchlist'
+    ? buildWatchlistReport(scoped, turn.trackedIds ?? trackedIds, en, { query: turn.resolvedQuery })
+    : turn.mode === 'lineup' ? buildLineupFitReport(scoped, turn.resolvedQuery, en, turn.weights ?? fitWeights) : answerScoutQuestion(scoped, turn.resolvedQuery, en, feed);
 
   const runTurn = async (turn: ScoutTurn, forceNews = false) => {
     if (requestRef.current) return;
     const controller = new AbortController(); requestRef.current = { id: turn.id, controller };
     const currentRequest = () => requestRef.current?.controller === controller && !controller.signal.aborted;
+    let scoped=data;
     const publish = (feed?: ScoutNewsFeed, cachedNews = false) => {
       if (!currentRequest()) return;
-      const answers = { zh: createAnswer(turn, false, feed), en: createAnswer(turn, true, feed) };
+      const answers = { zh: createAnswer(turn, false, feed, scoped), en: createAnswer(turn, true, feed, scoped) };
       setTurns((current) => current.map((item) => item.id === turn.id ? { ...item, answers, cachedNews, refreshFailed: false, status: 'complete' } : item));
     };
     setBusy(turn.mode === 'news' ? 'news' : 'data'); setNotice('');
@@ -121,7 +125,10 @@ export function ScoutAssistant() {
           if (!currentRequest()) return;
           publish(translated, loaded.refreshFailed);
         }
-      } else publish();
+      } else {
+        scoped=await scoutDataset(client,data,turn.resolvedQuery,turn.mode==='watchlist');
+        publish();
+      }
     } catch {
       if (!currentRequest()) return;
       setTurns((current) => current.map((item) => item.id === turn.id ? { ...item, refreshFailed: Boolean(item.answers), status: item.answers ? 'complete' : 'error' } : item));
@@ -166,6 +173,8 @@ export function ScoutAssistant() {
   const trackedPlayers = trackedIds.map((id) => playersById.get(id)).filter((player): player is NonNullable<typeof player> => Boolean(player));
   const activeModeInfo = modes.find((mode) => mode.id === activeMode);
   const isDemo = data.manifest.isDemo || data.mode === 'demo';
+  const gamesThrough=useMemo(()=>data.daily?.reduce((last,row)=>row.season===data.manifest.season&&row.seasonType===(data.manifest.selectedType??'regular')&&row.date>last?row.date:last,''),[data]);
+  const trackingThrough=data.manifest.trackingDate?.slice(0,10);
   const statsStatus = isDemo ? (english ? 'Demo data' : '演示数据') : data.manifest.status === 'stale' ? (english ? 'Historical snapshot' : '历史快照') : (english ? 'Published snapshot' : '已发布快照');
 
   return <Dialog.Root open={open} onOpenChange={changeOpen}>
@@ -178,7 +187,7 @@ export function ScoutAssistant() {
           <Dialog.Close asChild><button type="button" className="scout-icon-button" aria-label={english ? 'Close assistant' : '关闭助手'}><X size={20}/></button></Dialog.Close>
           <Dialog.Description id="scout-description" className="scout-sr-only">{english ? 'Research NBA stats, matchups and news. Ask follow-up questions. Recent conversations are saved on this device.' : '查询 NBA 数据、对位与新闻，支持连续追问。最近对话仅保存在当前设备。'}</Dialog.Description>
         </header>
-        <div className="scout-data-note"><span className={`scout-status-dot${data.manifest.status === 'stale' || isDemo ? ' is-stale' : ''}`}/><span>{statsStatus} · {data.manifest.season || data.seasons[0]}{data.manifest.nbaStatsDataThrough ? ` · ${english ? 'Games through' : '比赛截至'} ${data.manifest.nbaStatsDataThrough}` : ''}</span><Link to="/sources" onClick={() => changeOpen(false)}>{english ? 'Details' : '详情'}<ArrowUpRight size={11}/></Link></div>
+        <div className="scout-data-note"><span className={`scout-status-dot${data.manifest.status === 'stale' || isDemo ? ' is-stale' : ''}`}/><span>{statsStatus} · {data.manifest.season || data.seasons[0]}{gamesThrough ? ` · ${english ? 'Games through' : '比赛截至'} ${gamesThrough}` : ''}{trackingThrough ? ` · ${english ? 'Matchup snapshot' : '对位快照'} ${trackingThrough}` : ''}</span><Link to="/sources" onClick={() => changeOpen(false)}>{english ? 'Details' : '详情'}<ArrowUpRight size={11}/></Link></div>
         <div className="scout-mode-strip" role="group" aria-label={english ? 'Choose a task' : '选择任务'}><button type="button" aria-pressed={!activeMode} onClick={() => selectMode(null)}><Sparkles size={14}/>{english ? 'Auto' : '自由提问'}</button>{modes.map(({ id, title, icon: Icon, prompt }) => <button type="button" key={id} aria-pressed={activeMode === id} onClick={() => selectMode(id, prompt)}><Icon size={14}/>{title}</button>)}</div>
         <div className="scout-toolbar"><span>{english ? 'Saved on this device · latest 12 questions' : '对话保存在本机 · 保留最近 12 轮'}</span><button type="button" onClick={newConversation}><Plus size={13}/>{english ? 'New chat' : '新对话'}</button></div>
         <div className="scout-messages" ref={scrollRef} onScroll={() => { const el = scrollRef.current; if (!el) return; const near = el.scrollHeight - el.scrollTop - el.clientHeight < 70; stickRef.current = near; setAtBottom(near); }}>

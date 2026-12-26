@@ -56,12 +56,13 @@ def download(cache: Path) -> None:
     (cache / "releases.json").write_text(json.dumps(releases), encoding="utf8")
 
 
-def verified_assets(cache: Path) -> dict:
-    files = json.loads((cache / "releases.json").read_text(encoding="utf8"))
+def verified_assets(cache: Path, *, files=None, periods=None) -> dict:
+    if files is None:
+        files = json.loads((cache / "releases.json").read_text(encoding="utf8"))
     assets = {asset["name"]: asset for asset in files}
     if len(files) != len(assets):
         raise ValueError("Duplicate release asset")
-    for period in PERIODS:
+    for period in PERIODS if periods is None else periods:
         for name, tag in zip(filenames(*period), TAGS):
             row = assets[name]
             if row["browser_download_url"] != ORIGIN + tag + "/" + name:
@@ -70,7 +71,7 @@ def verified_assets(cache: Path) -> dict:
             if len(raw) != row["size"] or "sha256:" + hashlib.sha256(raw).hexdigest() != row["digest"]:
                 raise ValueError(f"Release digest mismatch for {name}")
             stamp = datetime.fromisoformat(row["updated_at"].replace("Z", "+00:00"))
-            if stamp > datetime.now(timezone.utc):
+            if stamp.tzinfo is None or stamp > datetime.now(timezone.utc):
                 raise ValueError(f"Future-dated release {name}")
     return assets
 
@@ -106,6 +107,9 @@ def build_period(db, year: int, kind: str, cache: Path, stage: Path, assets: dic
     """).fetchall()
     if len(dict(names)) != len(names):
         raise ValueError(f"Ambiguous player identity in {totals}")
+    missing = [(pid, name) for pid, name in names if pid not in memberships]
+    if missing:
+        raise ValueError(f"{len(missing)} players without verified team membership in {roster}: {missing[:6]}")
     players = [[pid, name, memberships[pid]] for pid, name in names]
     if kind == "regular":
         rosters[year] = {pid: (name, {teams[str(tid)] for tid, _ in periods}) for pid, name, periods in players}

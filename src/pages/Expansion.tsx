@@ -1,55 +1,177 @@
-import { useState } from 'react';
+import { teamLabelPositions } from '../lib/team-plot';
+import { useRef, useState, useLayoutEffect } from 'react';
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom';
-import { BarChart3, CheckCircle2, ExternalLink, Globe2, History, Rocket, Search, Shield, WalletCards } from 'lucide-react';
+import { BarChart3, CheckCircle2, History, Rocket, Search, Shield } from 'lucide-react';
 import { useData, useDataStatus } from '../state';
 import { getRankings, getTeamPlayTypes, getTeamStats } from '../lib/api';
-import { DataMethodNote, Empty, PageHead, Pagination, PlayerLink, number } from '../components/Common';
+import { DataMethodNote, Empty, PageHead, PlayerLink, number } from '../components/Common';
 import { teamOptionLabel } from '../lib/team-display';
-import { Chart, scatterOption } from '../components/Charts';
 import { Button } from '../components/ui/button';
 import { NBAPlayerStatsPage, NBADailyPage } from './NBAStatsPages';
 import { useLanguage } from '../i18n';
-import { SalaryVault } from './SalaryVault';
 import '../data-ops.css';
+import { payload } from '../lib/season';
+import { Grid,Source,num,usePage } from './SeasonUI';
 
-function StatusCard({ label='数据状态' }: { label?: string }) {
+function TeamStyle({id,labels,off}:{id:string;labels:Record<string,string>;off:boolean}){
+ const {t}=usePage();
+ return <Source id="team-style" load={()=>payload('season-styles')}>{data=><>
+ <p>{t('Adjusted efficiency model · SportsDataverse. Frequency is offensive only. Missing estimates are shown as dashes.','经调整的效率模型，来源为 SportsDataverse。频率仅统计进攻，未提供的估计值用横线表示。')} · {data.teamUpdated.slice(0,10)}</p>
+ <Grid labels={[t('Play type','打法'),...(off?[t('Share','进攻占比')]:[]),off?t('Adjusted points per play','调整后每回合得分'):t('Adjusted points allowed','调整后每回合失分')]}>{data.teams.filter(r=>r.teamId===id).sort((a,b)=>(b.share??-1)-(a.share??-1)).map(r=><tr key={r.playType}><td>{t(r.playType,labels[r.playType])}</td>{off&&<td>{r.share==null?'—':num(100*r.share)+'%'}</td>}<td>{num(off?r.attack:r.defense,3)}</td></tr>)}</Grid></>}</Source>
+}
+
+function StatusCard({ label }: { label?: string }) {
   const status = useDataStatus();
-  const unavailable = status.state === 'unavailable';
-  const tone = status.state === 'live' || status.state === 'recently-updated' ? 'success' : unavailable ? 'warning' : 'muted';
-  return <div className={`data-availability data-availability-${tone}`} role="status"><span className="status-dot" /><div><strong>{label}：{status.state === 'live' ? 'LIVE DATA' : status.state === 'recently-updated' ? 'RECENTLY UPDATED' : status.state === 'stale' ? 'STALE DATA' : status.state === 'demo' ? 'DEMO DATA' : 'DATA UNAVAILABLE'}</strong><small>{status.message ?? status.coverage} · 更新 {status.lastUpdated.slice(0, 10)}</small></div></div>;
+  const {t}=usePage();
+  const current = status.state === 'live' || status.state === 'recently-updated';
+  const tone = current ? 'success' : (status.state === 'unavailable'||status.state === 'stale') ? 'warning' : 'muted';
+  const tag = status.state==='stale'?t('STALE DATA','数据已过期'):status.isDemo?t('DEMO DATA','演示数据'):status.state==='live'?t('LIVE DATA','实时数据'):current?t('Recently updated','近期更新'):t('Unavailable','暂无数据');
+  return <div className={`data-availability data-availability-${tone}`} role="status">
+    <span className="status-dot" /><div><strong>{label??t('Base catalogue','基础目录')} · {tag}</strong>
+    <small>{t('Catalogue updated','目录更新于')} {status.lastUpdated.slice(0,10)}</small></div>
+  </div>;
 }
 
 export function PlayerDirectoryPage() { return <NBAPlayerStatsPage />; }
 
+function useTeamPeriod(){
+  const data=useData();
+  const {t,params,change}=usePage();
+  const seasons=[...new Set(data.teamStats.map(r=>r.season))].sort().reverse();
+  const season=params.get('season')||seasons[0]||data.seasons[0];
+  const type=params.get('type')==='playoffs'?'playoffs' as const:'regular' as const;
+  const updated=data.teamStats.find(r=>r.season===season&&r.seasonType===type)?.updatedAt;
+  const filters=<><label className="field"><span>{t('Season','赛季')}</span>
+    <select value={season} onChange={e=>change({season:e.target.value})}>
+      {[...new Set([...seasons,season])].map(s=><option key={s}>{s}</option>)}</select></label>
+    <label className="field"><span>{t('Stage','赛段')}</span><select value={type} onChange={e=>change({type:e.target.value})}>
+      <option value="regular">{t('Regular season','常规赛')}</option><option value="playoffs">{t('Playoffs','季后赛')}</option>
+    </select></label>
+    <small>{updated&&season===data.manifest.teamStatsSeason&&data.manifest.advancedThrough?t('Team stats through ','球队数据截至 ')+data.manifest.advancedThrough:updated?t('Team stats updated ','球队数据更新于 ')+updated.slice(0,10):t('No verified statistics for this stage.','本赛段暂无已核验的球队统计。')}</small>
+  </>;
+  return {data,season,type,filters,query:'?season='+encodeURIComponent(season)+'&type='+type};
+}
+
+function TeamCard({id,season,type,query}:{id:string;season:string;type:'regular'|'playoffs';query:string}){
+ const data=useData();
+ const {t,en}=usePage();
+ const team=data.teams.find(team=>team.id===id);
+ if(!team)return <article className="unavailable-panel"><h2>{t('Select a team','请选择球队')}</h2></article>;
+ const row=getTeamStats(data,id,{season,type})[0];
+ const pct=(value?:number|null)=>value==null?'—':number(value*100)+'%';
+ return <article className="directory-card">
+   <div className="team-mark" aria-hidden="true">{team.abbreviation}</div>
+   <div><h3>{en?team.name:team.chineseName}</h3><p>{team.abbreviation} · {season}</p></div>
+   <dl>
+    <div><dt>{t('Offensive rating','进攻效率')}</dt><dd>{number(row?.offensiveRating)}</dd></div>
+    <div><dt>{t('Defensive rating','防守效率')}</dt><dd>{number(row?.defensiveRating)}</dd></div>
+    <div><dt>{t('Pace','节奏')}</dt><dd>{number(row?.pace)}</dd></div>
+    <div><dt>{t('eFG%','有效命中率')}</dt><dd>{pct(row?.effectiveFieldGoalPercentage)}</dd></div>
+    <div><dt>{t('TS%','真实命中率')}</dt><dd>{pct(row?.trueShootingPercentage)}</dd></div>
+   </dl>
+   <Link className="card-link" to={'/teams/'+team.id+query}>{t('Team profile','查看球队详情')} →</Link>
+ </article>;
+}
+
 export function TeamDirectoryPage() {
-  const { pathname: routePath } = useLocation();
-  if (routePath === '/team' || routePath === '/team/') return <TeamScatterPage />;
-  const data = useData(); const [query, setQuery] = useState(''); const [page, setPage] = useState(1); const pageSize = 12;
-  const season = [...new Set(data.teamStats.map((row) => row.season))].sort().reverse()[0] ?? data.seasons[0] ?? '';
-  const rows = data.teams.filter((t) => [t.id, t.name, t.chineseName, t.abbreviation].some((v) => v.toLowerCase().includes(query.toLowerCase()))).slice((page - 1) * pageSize, page * pageSize);
-  return <><PageHead eyebrow="TEAM DIRECTORY" title="球队数据" description="查看 NBA 球队目录与已发布的球队统计入口；球队数据只显示当前数据集真实覆盖范围。" /><StatusCard /><section className="directory-toolbar"><label className="field"><span><Search size={14} /> 搜索球队</span><input value={query} placeholder="球队名称或缩写" onChange={(e) => { setQuery(e.target.value); setPage(1); }} /></label></section><section className="directory-grid team-directory">{rows.map((team) => { const stats = getTeamStats(data, team.id, { season })[0]; return <article className="directory-card" key={team.id}><div className="team-mark" aria-hidden="true">{team.abbreviation.slice(0, 2)}</div><div><h3>{team.chineseName}</h3><p>{team.name} · {season}</p></div><dl><div><dt>进攻效率</dt><dd>{number(stats?.offensiveRating)}</dd></div><div><dt>防守效率</dt><dd>{number(stats?.defensiveRating)}</dd></div><div><dt>节奏</dt><dd>{number(stats?.pace)}</dd></div></dl><Link className="card-link" to={`/teams/${team.id}`}>查看球队详情 →</Link></article>; })}</section>{!rows.length && <Empty title="没有匹配的球队" message="请使用球队名称或缩写搜索。" />}<Pagination page={page} total={data.teams.filter((t) => [t.id, t.name, t.chineseName, t.abbreviation].some((v) => v.toLowerCase().includes(query.toLowerCase()))).length} pageSize={pageSize} onChange={setPage} /></>;
+  const {pathname}=useLocation();
+  return /^\/team\/?$/.test(pathname)?<TeamScatterPage/>:<TeamDirectoryCards/>;
+}
+function TeamDirectoryCards(){
+  const period=useTeamPeriod();
+  const {t}=usePage();
+  const [q,setQ]=useState('');
+  const rows=period.data.teams.filter(team=>[team.id,team.name,team.chineseName,team.abbreviation].some(v=>v.toLowerCase().includes(q.trim().toLowerCase())));
+  return <><TeamLinks/><PageHead eyebrow="TEAM DIRECTORY" title={t('Teams','球队数据')} description={t('Explore team efficiency by season and stage.','按赛季和赛段查看各队效率。')}/><StatusCard/>
+    <section className="directory-toolbar"><label className="field"><span><Search size={14}/> {t('Search teams','搜索球队')}</span>
+      <input value={q} placeholder={t('Name or abbreviation','球队名称或缩写')} onChange={e=>setQ(e.target.value)}/></label>{period.filters}</section>
+    <section className="directory-grid team-directory">{rows.map(team=><TeamCard key={team.id} id={team.id} {...period}/>)}</section>
+    {!rows.length&&<Empty title={t('No matching teams','没有匹配的球队')} message={t('Try a different name or abbreviation.','请尝试其他名称或缩写。')}/>}
+  </>;
 }
 
 export function TeamScatterPage() {
-  const data = useData(); const [params, setParams] = useSearchParams();
-  const teamSeasons = [...new Set(data.teamStats.map((row) => row.season))].sort().reverse();
-  const season = params.get('season') ?? teamSeasons[0] ?? data.seasons[0] ?? ''; const type = params.get('type') === 'playoffs' ? 'playoffs' : 'regular'; const flip = params.get('flip') === '1'; const display = params.get('display') === 'fill' ? 'fill' : 'number';
-  const stats = data.teams.map((team) => ({ team, stats: getTeamStats(data, team.id, { season, type })[0] })).filter((row) => row.stats?.offensiveRating != null && row.stats.defensiveRating != null);
-  const update = (key: string, value: string) => { const next = new URLSearchParams(params); if (value) next.set(key, value); else next.delete(key); setParams(next, { replace: true }); };
-  const rows = stats.map(({ team, stats: row }) => ({ id: team.id, name: team.abbreviation, possessions: row?.pace ?? 0, efficiency: flip ? row!.defensiveRating! : row!.offensiveRating!, points: row?.wins ?? 0 }));
-  return <><PageHead eyebrow="TEAM SCATTER" title="联盟散点" description="用已发布的球队攻防指标观察联盟分布；缺少真实球队统计时，页面明确显示不可用状态。" /><StatusCard /><section className="directory-toolbar"><label className="field"><span>赛季</span><select value={season} onChange={(event) => update('season', event.target.value)}>{teamSeasons.map((item) => <option key={item}>{item}</option>)}</select></label><label className="field"><span>比赛类型</span><select value={type} onChange={(event) => update('type', event.target.value)}><option value="regular">常规赛</option><option value="playoffs">季后赛</option></select></label><label className="check-field"><input type="checkbox" checked={flip} onChange={(event) => update('flip', event.target.checked ? '1' : '')}/><span>互换 X/Y 轴</span></label><div className="display-toggle" role="group" aria-label="图表显示模式"><Button variant={display === 'number' ? 'default' : 'secondary'} onClick={() => update('display', 'number')}>Number</Button><Button variant={display === 'fill' ? 'default' : 'secondary'} onClick={() => update('display', 'fill')}>Fill</Button></div></section>{rows.length ? <Chart title="球队攻防分布" description={`${season} · ${flip ? '防守效率' : '进攻效率'}与节奏分布；点击球队名称进入球队详情。`} option={scatterOption(rows, rows.reduce((sum, row) => sum + row.efficiency, 0) / rows.length, 0)} onClick={(id) => { window.location.href = `/courtmatch-analytics/teams/${id}`; }} /> : <section className="unavailable-panel"><BarChart3 size={30} /><h2>当前数据目录未发布球队统计</h2><p>球队散点需要真实的球队效率和节奏字段；当前页面保留筛选与图表入口，等待 team_stats 数据接入后自动启用。</p><Link className="card-link" to="/teams">查看球队目录 →</Link></section>}<DataMethodNote /></>;
+ const {data,season,type,filters,query}=useTeamPeriod();
+ const {t,params,change}=usePage();
+ const defense=params.get('rating')==='defense',flip=params.get('flip')==='1',fill=params.get('display')==='fill';
+ const label=defense?t('Defensive rating','防守效率'):t('Offensive rating','进攻效率'),pace=t('Pace','比赛节奏');
+ const rows=data.teams.flatMap(team=>{
+   const row=getTeamStats(data,team.id,{season,type})[0];
+   const rating=defense?row?.defensiveRating:row?.offensiveRating;
+   if(rating==null||row?.pace==null)return [];
+   return [{team,x:flip?rating:row.pace,y:flip?row.pace:rating,rating}];
+ });
+ const sx=rows.map(r=>r.x),sy=rows.map(r=>r.y);
+ const plot=useRef<HTMLDivElement>(null);
+ const [size,setSize]=useState({w:0,h:0});
+ const visible=rows.length>0;
+ useLayoutEffect(()=>{
+  const el=plot.current;
+  if(!el)return;
+  const measure=()=>setSize(s=>s.w===el.clientWidth&&s.h===el.clientHeight?s:{w:el.clientWidth,h:el.clientHeight});
+  const resize=new ResizeObserver(measure);measure();resize.observe(el);
+  return ()=>resize.disconnect();
+ },[visible]);
+ const width=size.w<520?38:46, height=(size.w<520?31:38)-(fill?7:0);
+ const points=(()=>{
+  const scale=(v:number,series:number[])=>{
+    const min=Math.min(...series),max=Math.max(...series);
+    return min===max ? .5 : .07+(v-min)*.86/(max-min);
+  };
+  const ax=sx.map((a,i)=>({x:scale(a,sx)*size.w,y:(1-scale(sy[i],sy))*size.h}));
+  const labels=teamLabelPositions(ax,size.w,size.h,width,height);
+  return ax.map((pt,i)=>({pt,target:labels[i]??pt}));
+ })();
+ const x=flip?label:pace,y=flip?pace:label;
+ const average=rows.reduce((n,r)=>n+r.rating,0)/rows.length;
+ const chosen=rows.find(r=>r.team.id===params.get('focus'));
+ return <><TeamLinks/><PageHead eyebrow="TEAM SCATTER" title={t('Team scatter','球队散点')} description={t('Select a team to see its pace and efficiency. Lower defensive ratings mean fewer points allowed.','选择球队查看比赛节奏和效率。防守效率越低，每百回合失分越少。')}/>
+   <section className="directory-toolbar">{filters}
+    <label className="field"><span>{t('Metric','指标')}</span><select value={defense?'defense':'offense'} onChange={e=>change({rating:e.target.value})}>
+     <option value="offense">{t('Offense','进攻效率')}</option><option value="defense">{t('Defense','防守效率')}</option></select></label>
+    <label className="check-field"><input type="checkbox" checked={flip} onChange={e=>change({flip:e.target.checked?'1':''})}/>{t('Swap axes','交换坐标轴')}</label>
+    <Button variant={fill?'default':'secondary'} aria-pressed={fill} onClick={()=>change({display:fill?'number':'fill'})}>{fill?t('Fill','填色'):t('Number','数值')}</Button>
+   </section>
+   {!rows.length?<p className="sl-box">{t('No pace and efficiency pairs available.','缺少同赛段的节奏与效率数据。')}</p>:<section className="sl sl-box">
+    <p>↑ {y} · {num(Math.min(...sy))} – {num(Math.max(...sy))} {fill&&<> · {t('Orange indicates better than the team average','橙色表示优于球队平均值')} {num(average)}</>}</p>
+    <div className="sl-team-plot" ref={plot}>
+     <svg width="100%" height="100%" aria-hidden="true">
+       {points.map(({pt,target},i)=><line key={i} x1={pt.x} y1={pt.y} x2={target.x} y2={target.y} stroke="var(--muted)" strokeOpacity=".58"/>)}
+       {points.map(({pt},i)=><circle key={i} cx={pt.x} cy={pt.y} r={chosen?.team.id===rows[i].team.id?5:3}
+        fill={chosen?.team.id===rows[i].team.id?'var(--accent)':'var(--text)'}/>)}
+     </svg>
+     {rows.map(({team,x:a,y:b,rating},i)=><button key={team.id} title={team.abbreviation+' · '+x+' '+num(a)+' · '+y+' '+num(b)}
+      aria-label={team.abbreviation+' · '+x+' '+num(a)+' · '+y+' '+num(b)} aria-pressed={chosen?.team.id===team.id} className={fill&&(defense?rating<average:rating>average)?'above':''}
+      style={{left:points[i].target.x,top:points[i].target.y,width,height}} onClick={()=>change({focus:chosen?.team.id===team.id?'':team.id})}>{team.abbreviation}{!fill&&<small>{num(rating)}</small>}</button>)}</div>
+    <p>→ {x} · {num(Math.min(...sx))} – {num(Math.max(...sx))}</p>
+    {chosen&&<p><Link to={'/teams/'+chosen.team.id+query}>{chosen.team.abbreviation} · {x} {num(chosen.x)} · {y} {num(chosen.y)} ↗</Link></p>}
+    <Grid labels={[t('Team','球队'),x,y]}>{rows.map(r=><tr key={r.team.id}><td><Link to={'/teams/'+r.team.id+query}>{r.team.abbreviation} ↗</Link></td><td>{num(r.x)}</td><td>{num(r.y)}</td></tr>)}</Grid>
+   </section>}
+ </>;
 }
 
-export function TeamDetailPage() {
-  const data = useData(); const { teamId } = useParams(); const team = data.teams.find((t) => t.id === teamId); const season = [...new Set(data.teamStats.map((row) => row.season))].sort().reverse()[0] ?? data.seasons[0] ?? ''; const stats = team ? getTeamStats(data, team.id, { season })[0] : undefined;
-  if (!team) return <Empty title="未找到球队" message="请从球队数据目录选择有效球队。"><Button asChild><Link to="/teams">返回球队数据</Link></Button></Empty>;
-  const seasonPlayers = data.playerStats.filter((row) => row.season === season && row.seasonType === 'regular' && row.teamId === team.id).sort((a, b) => b.pointsPerGame - a.pointsPerGame);
-  const players = seasonPlayers.length ? seasonPlayers : data.players.filter((p) => p.teamId === team.id).map((player) => ({ playerId: player.id, playerName: player.name, player }));
-  return <><PageHead eyebrow="TEAM PROFILE" title={`${team.chineseName} · ${team.abbreviation}`} description={`${team.name} 的球队目录、赛季效率和当前发布数据覆盖。`} /><StatusCard /><div className="metrics-grid"><article className="metric"><span className="metric-label">进攻效率</span><strong>{number(stats?.offensiveRating)}</strong><p>{season} · 每100回合得分</p></article><article className="metric"><span className="metric-label">防守效率</span><strong>{number(stats?.defensiveRating)}</strong><p>每100回合失分 · 越低越好</p></article><article className="metric"><span className="metric-label">节奏</span><strong>{number(stats?.pace)}</strong><p>回合/场 · {stats?.gamesPlayed ?? 0} 场样本</p></article><article className="metric"><span className="metric-label">有效命中率 eFG%</span><strong>{stats?.effectiveFieldGoalPercentage == null ? '—' : `${number(stats.effectiveFieldGoalPercentage * 100)}%`}</strong><p>来源球队统计</p></article><article className="metric"><span className="metric-label">真实命中率 TS%</span><strong>{stats?.trueShootingPercentage == null ? '—' : `${number(stats.trueShootingPercentage * 100)}%`}</strong><p>来源球队统计</p></article></div>{!stats && <div className="unavailable-panel" role="status"><h2>当前赛季没有已验证的球队统计快照</h2><p>球员数据不会被用来估算球队效率。</p></div>}<section className="section"><div className="section-title"><h2>球队球员</h2><Link to="/players">打开球员目录 →</Link></div><div className="directory-list">{players.map((row) => { const player = 'player' in row ? row.player : data.players.find((item) => item.id === row.playerId); const name = player?.name ?? ('playerName' in row ? row.playerName : row.playerId); return player ? <PlayerLink key={row.playerId} player={player} /> : <span key={row.playerId}>{name}</span>; })}</div></section><DataMethodNote /></>;
+export function TeamDetailPage(){
+ const period=useTeamPeriod();
+ const {data,season,type,query,filters}=period;
+ const {teamId}=useParams(),{en,t}=usePage();
+ const team=data.teams.find(team=>team.id===teamId);
+ if(!team)return <Empty title={t('Unknown team','未找到球队')} message={t('Select a team from the directory.','请从球队目录选择球队。')}><Link to="/teams">{t('Teams','球队目录')}</Link></Empty>;
+ const rows=data.playerStats.filter(r=>r.season===season&&r.seasonType===type&&(r.teamId===team.id||r.teamCodes?.includes(team.abbreviation))).sort((a,b)=>b.pointsPerGame-a.pointsPerGame);
+ const stats=getTeamStats(data,team.id,{season,type})[0];
+ return <><TeamLinks/><PageHead eyebrow="TEAM PROFILE" title={en?team.name:team.chineseName} description={t('Points scored and allowed per 100 possessions. A lower defensive rating is better.','进攻与防守效率分别为每百回合得分和失分，防守效率越低越好。')}/>
+  <section className="directory-toolbar">{filters}</section>
+  <TeamCard id={team.id} {...period} />
+  <p>{t('Games','场次')} {stats?.gamesPlayed??'—'} · <Link to={'/team/pk'+query+'&team='+team.id}>{t('Play types','球队打法')} ↗</Link></p>
+  <section className="section"><div className="section-title"><h2>{t('Players by season','赛季球员')}</h2><Link to={'/players'+query}>{t('All players','全部球员')} →</Link></div>
+  <div className="directory-list">{rows.length?rows.map(r=>{
+   const player=data.players.find(p=>p.id===r.playerId);
+   const to='/players/'+r.playerId+query;
+   return player?<PlayerLink key={r.playerId} to={to} player={player}/>:<Link key={r.playerId} to={to}>{r.playerName??r.playerId} ↗</Link>;
+  }):t('No verified roster for this stage.','当前赛段暂无已验证名单。')}</div></section></>;
 }
 
 export function TeamAnalysisPage() {
-  const data = useData();
+  const data = useData(); const {t,en}=usePage();
   const [params, setParams] = useSearchParams();
   const teamId = params.get('team') ?? data.teams[0]?.id ?? '';
   const season = params.get('season') ?? [...new Set(data.teamStats.map((row) => row.season))].sort().reverse()[0] ?? data.seasons[0] ?? '';
@@ -59,61 +181,37 @@ export function TeamAnalysisPage() {
   const stats = team ? getTeamStats(data, team.id, { season, type: seasonType })[0] : undefined;
   const playRows = team ? getTeamPlayTypes(data, team.id, { season, type: seasonType }).filter((row) => row.grouping === grouping).sort((a, b) => b.possessions - a.possessions) : [];
   const maxPossessions = Math.max(...playRows.map((row) => row.possessions), 0.1);
-  const sourceUpdated = data.manifest.teamPlaytypesSourceUpdatedAt?.slice(0, 10) ?? '—';
-  const teamStatsUpdated = (season === data.manifest.teamStatsSeason ? data.manifest.teamStatsSeasonSourceUpdatedAt : data.manifest.teamStatsSourceUpdatedAt)?.slice(0, 10) ?? '—';
+  const modeled=season==='2026-27'&&seasonType==='regular'&&!data.manifest.isDemo;
+  const sourceUpdated = modeled?(data.manifest.adjustedStylesUpdatedAt?.slice(0,10)??'—'):playRows.length?data.manifest.teamPlaytypesSourceUpdatedAt?.slice(0,10)??'—':'—';
+  const teamStatsUpdated = (season===data.manifest.teamStatsSeason&&stats?data.manifest.advancedThrough:undefined) ?? stats?.updatedAt?.slice(0,10) ?? (season === data.manifest.teamStatsSeason ? data.manifest.teamStatsSeasonSourceUpdatedAt : data.manifest.teamStatsSourceUpdatedAt)?.slice(0, 10) ?? '—';
   const setFilter = (key: string, value: string) => { const next = new URLSearchParams(params); if (value) next.set(key, value); else next.delete(key); setParams(next, { replace: true }); };
   const playLabels: Record<string, string> = { Isolation: '单打', Transition: '转换进攻', PRBallHandler: '挡拆持球', PRRollman: '挡拆顺下', Postup: '低位', Spotup: '定点投篮', Handoff: '手递手', Cut: '空切', OffScreen: '绕掩护', OffRebound: '进攻篮板', Misc: '其他' };
-  return <><PageHead eyebrow="TEAM ANALYSIS" title="球队打法与攻防" description="使用可追溯球队统计与 NBA Synergy 球队打法快照，查看效率、节奏、命中质量和攻防方式。" /><StatusCard /><section className="directory-toolbar team-analysis-filters"><label className="field"><span>选择球队</span><select value={teamId} onChange={(event) => setFilter('team', event.target.value)}>{data.teams.map((item) => <option key={item.id} value={item.id}>{teamOptionLabel(item, 'zh')}</option>)}</select></label><label className="field"><span>赛季</span><select value={season} onChange={(event) => setFilter('season', event.target.value)}>{[...new Set(data.teamStats.map((row) => row.season))].sort().reverse().map((item) => <option key={item}>{item}</option>)}</select></label><label className="field"><span>赛段</span><select value={seasonType} onChange={(event) => setFilter('type', event.target.value)}><option value="regular">常规赛</option><option value="playoffs">季后赛</option></select></label></section>{team ? <><div className="metrics-grid"><article className="metric"><span className="metric-label">进攻效率</span><strong>{number(stats?.offensiveRating)}</strong><p>{season} · 每100回合得分</p></article><article className="metric"><span className="metric-label">防守效率</span><strong>{number(stats?.defensiveRating)}</strong><p>每100回合失分；越低越好</p></article><article className="metric"><span className="metric-label">比赛节奏</span><strong>{number(stats?.pace)}</strong><p>回合/场 · 来源球队统计</p></article><article className="metric"><span className="metric-label">有效命中率 eFG%</span><strong>{stats?.effectiveFieldGoalPercentage == null ? '—' : `${number(stats.effectiveFieldGoalPercentage * 100)}%`}</strong><p>包含三分球额外价值</p></article><article className="metric"><span className="metric-label">真实命中率 TS%</span><strong>{stats?.trueShootingPercentage == null ? '—' : `${number(stats.trueShootingPercentage * 100)}%`}</strong><p>综合投篮与罚球得分效率</p></article></div>{!stats && <div className="unavailable-panel" role="status"><BarChart3 size={24} /><h2>当前赛段没有已验证的球队统计</h2><p>没有数据时保留空值；不会用球员数据估算球队效率。球队统计源快照：{teamStatsUpdated}。</p></div>}<section className="team-playtype-panel section"><header className="team-playtype-header"><div><span className="eyebrow">NBA SYNERGY · TEAM</span><h2>{team.chineseName}打法分布</h2><p>{season} · {seasonType === 'regular' ? '常规赛' : '季后赛'} · 来源快照 {sourceUpdated}</p></div><div className="playtype-tabs" role="group" aria-label="球队打法攻防分组"><Button variant={grouping === 'offensive' ? 'default' : 'secondary'} onClick={() => setGrouping('offensive')}>进攻打法</Button><Button variant={grouping === 'defensive' ? 'default' : 'secondary'} onClick={() => setGrouping('defensive')}>防守端</Button></div></header>{playRows.length ? <><div className="team-playtype-summary"><span><strong>{playRows.length}</strong> 类打法</span><span><strong>{playRows[0]?.gamesPlayed ?? 0}</strong> 场样本</span><span>{grouping === 'offensive' ? '进攻每回合得分' : '对手每回合得分'}均值 <strong>{number(playRows.reduce((sum, row) => sum + (row.pointsPerPossession ?? 0), 0) / Math.max(1, playRows.filter((row) => row.pointsPerPossession != null).length), 3)}</strong></span></div><div className="team-playtype-list">{playRows.map((row, index) => <article className="team-playtype-row" key={`${row.teamId}-${row.playType}-${row.grouping}-${row.seasonType}`}><span className="team-playtype-rank">{String(index + 1).padStart(2, '0')}</span><div className="team-playtype-name"><strong>{playLabels[row.playType] ?? row.playType}</strong><small>{row.playType}</small></div><div className="team-playtype-volume"><div><span>场均回合 {number(row.possessions)}</span><span>使用占比 {row.possessionShare == null ? '—' : `${number(row.possessionShare * 100)}%`}</span></div><i><b style={{ width: `${Math.max(2, row.possessions / maxPossessions * 100)}%` }} /></i></div><div className="team-playtype-metric"><small>{grouping === 'offensive' ? '每回合得分' : '对手每回合得分'}</small><strong>{number(row.pointsPerPossession, 3)}</strong></div><div className="team-playtype-metric"><small>提供方百分位</small><strong>{row.percentile == null ? '—' : `${Math.round(row.percentile * 100)}%`}</strong></div></article>)}</div><p className="team-playtype-source">字段来自参考仓库公布的 NBA Synergy 球队导出；场均回合和使用占比是频率口径，不是赛季累计。来源更新日期：{sourceUpdated}。<a href="https://github.com/suren504/surennba_stats/blob/main/team_playtype.py" target="_blank" rel="noreferrer">查看采集脚本 ↗</a></p></> : <div className="unavailable-panel"><BarChart3 size={24} /><h2>该赛段暂无已发布球队打法记录</h2><p>当前数据源没有提供 {season} {seasonType === 'regular' ? '常规赛' : '季后赛'}的这支球队记录；不会使用球员数据推算球队打法。</p></div>}</section><section className="notice-card"><Shield size={18} /><span>效率使用实际球队得分与回合计算；eFG% 和 TS% 来自来源球队导出。打法百分位是来源样本内的相对位置，不是 NBA 官方排名。球队统计快照：{teamStatsUpdated}；Synergy 快照：{sourceUpdated}。</span></section><Link className="card-link" to={`/teams/${team.id}`}>打开 {team.chineseName} 球队详情 →</Link></> : <Empty title="未找到球队" message="请从球队选择器中选择有效球队。" />}</>;
+  return <><TeamLinks/><PageHead eyebrow={t("TEAM ANALYSIS","球队分析")} title={t("Team play types & efficiency","球队打法与攻防")} description={t("Explore team pace, shooting and play types. Each season identifies its source and model.","查看效率、节奏、命中质量和攻防打法。每个赛季分别标注数据来源和计算方式。")} /><StatusCard /><section className="directory-toolbar team-analysis-filters"><label className="field"><span>{t("Team","选择球队")}</span><select value={teamId} onChange={(event) => setFilter('team', event.target.value)}>{data.teams.map((item) => <option key={item.id} value={item.id}>{teamOptionLabel(item,en?'en':'zh')}</option>)}</select></label><label className="field"><span>{t("Season","赛季")}</span><select value={season} onChange={(event) => setFilter('season', event.target.value)}>{[...new Set(data.teamStats.map((row) => row.season))].sort().reverse().map((item) => <option key={item}>{item}</option>)}</select></label><label className="field"><span>{t("Stage","赛段")}</span><select value={seasonType} onChange={(event) => setFilter('type', event.target.value)}><option value="regular">{t("Regular season","常规赛")}</option><option value="playoffs">{t("Playoffs","季后赛")}</option></select></label></section>{team ? <><div className="metrics-grid"><article className="metric"><span className="metric-label">{t("Offensive rating","进攻效率")}</span><strong>{number(stats?.offensiveRating)}</strong><p>{season}{t(" · Points per 100 possessions"," · 每100回合得分")}</p></article><article className="metric"><span className="metric-label">{t("Defensive rating","防守效率")}</span><strong>{number(stats?.defensiveRating)}</strong><p>{t("Allowed per 100 possessions · lower is better","每100回合失分；越低越好")}</p></article><article className="metric"><span className="metric-label">{t("Pace","比赛节奏")}</span><strong>{number(stats?.pace)}</strong><p>{t("Possessions per game","回合/场 · 来源球队统计")}</p></article><article className="metric"><span className="metric-label">{t("Effective FG%","有效命中率 eFG%")}</span><strong>{stats?.effectiveFieldGoalPercentage == null ? '—' : `${number(stats.effectiveFieldGoalPercentage * 100)}%`}</strong><p>{t("Accounts for the added value of threes","包含三分球额外价值")}</p></article><article className="metric"><span className="metric-label">{t("True shooting","真实命中率 TS%")}</span><strong>{stats?.trueShootingPercentage == null ? '—' : `${number(stats.trueShootingPercentage * 100)}%`}</strong><p>{t("Includes free throws","综合投篮与罚球得分效率")}</p></article></div>{!stats && <div className="unavailable-panel" role="status"><BarChart3 size={24} /><h2>{t("No verified team statistics for this stage","当前赛段没有已验证的球队统计")}</h2><p>{t("No estimates from player figures. Team snapshot · ","没有数据时保留空值；不会用球员数据估算球队效率。球队统计源快照：")}{teamStatsUpdated}{t(". ","。")}</p></div>}<section className="team-playtype-panel section"><header className="team-playtype-header"><div><span className="eyebrow">{modeled?'SPORTSDATAVERSE · TEAM':'NBA SYNERGY · TEAM'}</span><h2>{en?team.name:team.chineseName}{t(" · Play types","打法分布")}</h2><p>{season} · {seasonType==='regular'?t('Regular season','常规赛'):t('Playoffs','季后赛')}{t(" · Source updated "," · 来源快照 ")}{sourceUpdated}</p></div><div className="playtype-tabs" role="group" aria-label={t("Play type grouping","球队打法攻防分组")}><Button variant={grouping === 'offensive' ? 'default' : 'secondary'} onClick={() => setGrouping('offensive')}>{t("Offense","进攻打法")}</Button><Button variant={grouping === 'defensive' ? 'default' : 'secondary'} onClick={() => setGrouping('defensive')}>{t("Defense","防守端")}</Button></div></header>{modeled?<TeamStyle id={team.id} labels={playLabels} off={grouping==='offensive'}/>:playRows.length ? <><div className="team-playtype-summary"><span><strong>{playRows.length}</strong>{t(" play types"," 类打法")}</span><span><strong>{playRows[0]?.gamesPlayed ?? 0}</strong>{t(" games"," 场样本")}</span><span>{grouping === 'offensive' ? t('Offensive PPP','进攻每回合得分') : t('Opponent PPP','对手每回合得分')}{t(" average ","均值 ")}<strong>{number(playRows.reduce((sum, row) => sum + (row.pointsPerPossession ?? 0), 0) / Math.max(1, playRows.filter((row) => row.pointsPerPossession != null).length), 3)}</strong></span></div><div className="team-playtype-list">{playRows.map((row, index) => <article className="team-playtype-row" key={`${row.teamId}-${row.playType}-${row.grouping}-${row.seasonType}`}><span className="team-playtype-rank">{String(index + 1).padStart(2, '0')}</span><div className="team-playtype-name"><strong>{en?row.playType:playLabels[row.playType]??row.playType}</strong></div><div className="team-playtype-volume"><div><span>{t("Plays per game ","场均回合 ")}{number(row.possessions)}</span><span>{t("Share ","使用占比 ")}{row.possessionShare == null ? '—' : `${number(row.possessionShare * 100)}%`}</span></div><i><b style={{ width: `${Math.max(2, row.possessions / maxPossessions * 100)}%` }} /></i></div><div className="team-playtype-metric"><small>{grouping === 'offensive' ? t('PPP','每回合得分') : t('Opponent PPP','对手每回合得分')}</small><strong>{number(row.pointsPerPossession, 3)}</strong></div><div className="team-playtype-metric"><small>{t("Source percentile","提供方百分位")}</small><strong>{row.percentile == null ? '—' : `${Math.round(row.percentile * 100)}%`}</strong></div></article>)}</div><p className="team-playtype-source">{t("NBA Synergy team export · per-game plays and frequency. Source updated ","字段来自参考仓库公布的 NBA Synergy 球队导出；场均回合和使用占比是频率口径，不是赛季累计。来源更新日期：")}{sourceUpdated}{t(". ","。")}<a href="https://github.com/suren504/surennba_stats/blob/main/team_playtype.py" target="_blank" rel="noreferrer">{t("Collection script ↗","查看采集脚本 ↗")}</a></p></> : <div className="unavailable-panel"><BarChart3 size={24} /><h2>{t("No team play types available","该赛段暂无已发布球队打法记录")}</h2><p>{t("No team data for ","当前数据源没有提供 ")}{season} {seasonType==='regular'?t('Regular season','常规赛'):t('Playoffs','季后赛')}{t(".","的这支球队记录；不会使用球员数据推算球队打法。")}</p></div>}</section><section className="notice-card"><Shield size={18} /><span>{modeled?t("Ratings use team scoring and possessions. Adjusted play type estimates are shown separately. Team stats through ","球队效率按实际得分和回合计算，打法单独展示调整后的估计值。球队统计截至 "):t("Ratings use team scoring and possessions. Play type percentiles refer to the source sample. Team snapshot · ","球队效率按实际得分和回合计算，打法百分位表示来源样本内的相对位置。球队统计快照 ")}{teamStatsUpdated}{t(" · Play types · ","；打法快照：")}{sourceUpdated}{t(". ","。")}</span></section><Link className="card-link" to={`/teams/${team.id}?season=${encodeURIComponent(season)}&type=${seasonType}`}>{t("Open ","打开 ")}{en?team.name:team.chineseName}{t(" profile →"," 球队详情 →")}</Link></> : <Empty title={t("Unknown team","未找到球队")} message={t("Select a team from the list.","请从球队选择器中选择有效球队。")} />}</>;
 }
 
-export function TeamComparePage() {
-  const data = useData();
-  const [params, setParams] = useSearchParams();
-  const season = [...new Set(data.teamStats.map((row) => row.season))].sort().reverse()[0] ?? data.seasons[0] ?? '';
-  const leftId = params.get('left') ?? data.teams[0]?.id ?? '';
-  const rightId = params.get('right') ?? data.teams[1]?.id ?? data.teams[0]?.id ?? '';
-  const left = data.teams.find((item) => item.id === leftId);
-  const right = data.teams.find((item) => item.id === rightId);
-  const update = (key: string, value: string) => { const next = new URLSearchParams(params); next.set(key, value); setParams(next, { replace: true }); };
-  const card = (team: typeof left) => { if (!team) return <article className="unavailable-panel"><h2>未选择球队</h2></article>; const stats = getTeamStats(data, team.id, { season })[0]; return <article className="directory-card"><div className="team-mark" aria-hidden="true">{team.abbreviation.slice(0, 2)}</div><h2>{team.chineseName}</h2><p>{team.name} · {season}</p><dl><div><dt>进攻效率</dt><dd>{number(stats?.offensiveRating)}</dd></div><div><dt>防守效率</dt><dd>{number(stats?.defensiveRating)}</dd></div><div><dt>节奏</dt><dd>{number(stats?.pace)}</dd></div><div><dt>eFG%</dt><dd>{stats?.effectiveFieldGoalPercentage == null ? '—' : `${number(stats.effectiveFieldGoalPercentage * 100)}%`}</dd></div><div><dt>TS%</dt><dd>{stats?.trueShootingPercentage == null ? '—' : `${number(stats.trueShootingPercentage * 100)}%`}</dd></div></dl><Link className="card-link" to={`/teams/${team.id}`}>查看详情 →</Link></article>; };
-  return <><PageHead eyebrow="TEAM COMPARISON" title="球队对比" description="并排查看两支 NBA 球队的已发布赛季效率指标；空值保持为 —。" /><StatusCard /><section className="directory-toolbar"><label className="field"><span>左侧球队</span><select value={leftId} onChange={(event) => update('left', event.target.value)}>{data.teams.map((item) => <option key={item.id} value={item.id}>{teamOptionLabel(item, 'zh')}</option>)}</select></label><label className="field"><span>右侧球队</span><select value={rightId} onChange={(event) => update('right', event.target.value)}>{data.teams.map((item) => <option key={item.id} value={item.id}>{teamOptionLabel(item, 'zh')}</option>)}</select></label></section><div className="directory-grid team-directory">{card(left)}{card(right)}</div><DataMethodNote /></>;
-}
-
-export function SalariesPage() {
-  const [showAudit, setShowAudit] = useState(false);
-  const { language } = useLanguage();
-  const en = language === 'en';
-  const fields = [
-    [en ? 'Player salary' : '球员薪资', en ? 'Not published' : '未发布', en ? 'Player-level season salary and currency fields are required.' : '需要逐球员赛季薪资与币种字段'],
-    [en ? 'Contract length' : '合同年限', en ? 'Not published' : '未发布', en ? 'Contract start/end seasons and option-year fields are required.' : '需要合同起止赛季和选项年字段'],
-    [en ? 'Total contract value' : '合同总额', en ? 'Not published' : '未发布', en ? 'A traceable contract source and verification date are required.' : '需要可追溯的合同来源与校验时间'],
-    [en ? 'Team payroll' : '球队工资总额', en ? 'Not published' : '未发布', en ? 'A team-level season payroll total is required.' : '需要球队赛季薪资汇总字段'],
-  ];
-  return <>
-    <PageHead eyebrow="SALARY VAULT" title={en ? 'Salary vault' : '薪金仓库'} description={en ? 'Salary data needs reliable, traceable public sources; the published dataset does not include contract fields.' : '薪资数据需要可靠、可追溯的公开来源；当前数据目录未发布薪资字段。'} />
-    <StatusCard label={en ? 'Data status' : '数据状态'} />
-    <section className="salary-overview-grid" aria-label={en ? 'Salary data status' : '薪资数据状态'}>
-      <article className="salary-overview-card salary-overview-card-primary"><WalletCards size={24} /><span>{en ? 'Current status' : '当前状态'}</span><strong>{en ? 'Awaiting verified sources' : '等待可信数据源'}</strong><p>{en ? 'No estimated or outdated contract amounts are used.' : '不会用估算值或旧合同填充金额。'}</p></article>
-      <article className="salary-overview-card"><span>{en ? 'Verified public scripts' : '已核验公开脚本'}</span><strong>{en ? '0 salary fields' : '0 个薪资字段'}</strong><p>{en ? 'The reference repository currently focuses on matchups, play types, teams and player logs.' : '参考仓库当前公开脚本聚焦对位、打法、球队与球员日志。'}</p></article>
-      <article className="salary-overview-card"><span>{en ? 'Integration requirements' : '接入门槛'}</span><strong>{en ? '4 checks' : '4 项校验'}</strong><p>{en ? 'Source, season, currency and update time must be included in the manifest.' : '来源、赛季、币种、更新时间均需进入 manifest。'}</p></article>
-    </section>
-    <SalaryVault />
-    <section id="salary-fields" className="section salary-fields-section">
-      <div className="section-title"><div><span className="eyebrow">SCHEMA CHECK</span><h2>{en ? 'Planned salary fields' : '计划接入字段'}</h2></div><button className="text-button" type="button" onClick={() => setShowAudit((value) => !value)}>{showAudit ? (en ? 'Hide audit notes' : '收起核验说明') : (en ? 'View audit notes' : '查看核验说明')} ↗</button></div>
-      <div className="salary-fields-grid">{fields.map(([label, state, detail]) => <article className="salary-field-card" key={label}><span className="status-dot status-dot-muted" /><div><strong>{label}</strong><small>{state}</small><p>{detail}</p></div></article>)}</div>
-      {showAudit && <div className="salary-audit-note"><strong>{en ? 'Audit finding' : '核验结论'}</strong><p>{en ? <>The reference site and <code>suren504/surennba_stats</code> README/scripts were reviewed; no reusable salary, contract or payroll output is currently published. A dedicated source must pass field-completeness, season-consistency and freshness checks before integration.</> : <>已检查参考站公开页面与 <code>suren504/surennba_stats</code> 的 README 及脚本目录：当前没有可直接复用的 salary / contract / payroll 输出。接入前需要新增独立数据源，并通过字段完整性、赛季一致性和更新时间校验。</>}</p></div>}
-    </section>
-    <section id="salary-sources" className="section salary-sources-section"><div className="section-title"><div><span className="eyebrow">SOURCE MAP</span><h2>{en ? 'Traceable data sources' : '可追溯数据入口'}</h2></div><span>{en ? 'Open source reference' : '点击查看原始来源'}</span></div><div className="salary-source-list"><a href="https://www.nba.com/stats" target="_blank" rel="noreferrer"><span>NBA Stats</span><small>{en ? 'Official stats portal; salary fields are not currently provided here.' : '官方统计入口，不代表当前已提供薪资字段'}</small><ExternalLink size={16} /></a><a href="https://github.com/suren504/surennba_stats" target="_blank" rel="noreferrer"><span>{en ? 'Reference GitHub repository' : '参考 GitHub 仓库'}</span><small>{en ? 'Review public collection scripts and data publishing notes.' : '查看公开抓取脚本与数据发布说明'}</small><ExternalLink size={16} /></a><Link to="/methodology"><span>{en ? 'CourtMatch methodology' : 'CourtMatch 数据口径'}</span><small>{en ? 'Review publishing, quality gates and field definitions.' : '查看发布、质量门禁和字段说明'}</small><ExternalLink size={16} /></Link></div></section>
-  </>;
+export function TeamComparePage(){
+ const period=useTeamPeriod();
+ const {params,change,t,en}=usePage();
+ const teams=period.data.teams;
+ const left=teams.find(x=>x.id===params.get('left'))??teams[0];
+ const right=teams.find(x=>x.id===params.get('right')&&x!==left)??teams.find(x=>x!==left);
+ return <><TeamLinks/><PageHead eyebrow="TEAM COMPARISON" title={t('Team comparison','球队对比')} description={t('Compare two teams in the same season and stage. Missing statistics are shown as dashes.','对比同赛季、同赛段的两支球队。暂缺的指标显示为横线。')}/>
+  <StatusCard/><section className="directory-toolbar">
+   {(['left','right'] as const).map((side,i)=><label key={side} className="field"><span>{i?t('Second team','右侧球队'):t('First team','左侧球队')}</span>
+    <select value={(i?right:left)?.id??''} onChange={e=>change({left:left?.id,right:right?.id,[side]:e.target.value})}>
+     {teams.map(item=><option disabled={item===(i?left:right)} key={item.id} value={item.id}>{teamOptionLabel(item,en?'en':'zh')}</option>)}
+    </select></label>)}
+   {period.filters}
+  </section>
+  <div className="directory-grid team-directory sl-team-pair">{[left,right].map(team=>team&&<TeamCard key={team.id} id={team.id} {...period}/>)}</div>
+ </>;
 }
 
 export function FuturePage() { return <><PageHead eyebrow="PRODUCT ROADMAP" title="未来展望" description="CourtMatch 的公开产品路线图：只标记已完成、开发中和计划中的功能。" /><section className="roadmap-grid">{[['已完成','NBA-only 数据边界、GitHub JSON 发布层、对位筛选、排行榜、双人比较、抽屉导航'],['正在开发','官方球员目录 ID 映射、生产数据管线、数据质量报告'],['计划开发','历史赛季扩展、更多球队画像、可审计的每日摘要'],['明确边界','WNBA 暂不支持；预测模型不会在可靠数据和验证方案完成前上线']].map(([title, copy], i) => <article className="roadmap-card" key={title}><span>0{i + 1}</span><Rocket size={18} /><h2>{title}</h2><p>{copy}</p></article>)}</section><DataMethodNote /></>; }
 
-export function ImpactPage() { const data = useData(); const rankings = getRankings(data, { season: data.seasons[0], type: 'regular', minPossessions: 25, metric: 'edge', order: 'desc' }).slice(0, 12); return <><PageHead eyebrow="OFFENSE × DEFENSE" title="攻防影响" description="用当前数据集中的对位效率、对位回合和联盟基准观察攻防影响；不把结果解释为因果评分。" /><StatusCard /><DataMethodNote /><section className="section"><div className="section-title"><h2>当前覆盖范围的攻防影响</h2><span>{rankings.length} 位达到最低样本门槛的球员</span></div><div className="impact-list">{rankings.map((r) => <article key={r.player.id}><PlayerLink player={r.player} /><span><b>{number(r.offense)}</b><small>进攻 /100</small></span><span><b>{number(r.defense)}</b><small>被攻 /100</small></span><span className={r.edge && r.edge >= 0 ? 'positive' : 'negative'}><b>{r.edge == null ? '—' : `${r.edge >= 0 ? '+' : ''}${number(r.edge)}`}</b><small>防守压制</small></span></article>)}</div></section></>; }
+export function ImpactPage() { const data = useData(); const {t}=usePage(); const rankings = getRankings(data, { season: data.manifest.selectedSeason??data.seasons[0], type: data.manifest.selectedType??'regular', minPossessions: 25, metric: 'edge', order: 'desc' }).slice(0, 12); return <><PageHead eyebrow="OFFENSE × DEFENSE" title={t("Matchup impact","攻防影响")} description={t("Direct matchup ratings against the league baseline. These comparisons do not establish causality.","通过直接对位和联盟基准观察攻防影响，结果不代表因果关系。")} /><StatusCard /><DataMethodNote /><section className="section"><div className="section-title"><h2>{t("Matchup leaders","当前覆盖范围的攻防影响")}</h2><span>{rankings.length}{t(" qualified players"," 位达到最低样本门槛的球员")}</span></div><div className="impact-list">{rankings.map((r) => <article key={r.player.id}><PlayerLink player={r.player} /><span><b>{number(r.offense)}</b><small>{t("Scored /100","进攻 /100")}</small></span><span><b>{number(r.defense)}</b><small>{t("Allowed /100","被攻 /100")}</small></span><span className={r.edge && r.edge >= 0 ? 'positive' : 'negative'}><b>{r.edge == null ? '—' : `${r.edge >= 0 ? '+' : ''}${number(r.edge)}`}</b><small>{t("Defensive edge","防守压制")}</small></span></article>)}</div></section></>; }
 
 export function DailyPage() { return <NBADailyPage />; }
-
-export function CountriesPage() { const data = useData(); const countries = [{ name: 'Unknown / 未知', count: data.players.length, players: data.players }]; return <><PageHead eyebrow="PLAYER ORIGINS" title="球员国家" description="国家字段只有在可靠球员目录映射后才会发布；当前目录尚未提供可验证国家字段。" /><StatusCard /><section className="unavailable-panel"><Globe2 size={30} /><h2>当前球员国家字段不可用</h2><p>不根据姓名、球队或其他线索猜测国家。未映射球员统一保留为 Unknown。</p><div className="country-summary"><strong>{countries[0].count}</strong><span>名球员待映射</span></div></section><section className="section"><div className="section-title"><h2>未映射报告</h2><Link to="/players">查看球员目录 →</Link></div><div className="directory-list">{countries[0].players.slice(0, 8).map((p) => <PlayerLink key={p.id} player={p} />)}</div></section></>; }
 
 export function ChangelogPage() {
   const data = useData();
@@ -148,3 +246,8 @@ export function ChangelogPage() {
 }
 
 export function PlayerDetailRoute() { return null; }
+
+function TeamLinks(){
+ const en=useLanguage().language==='en';
+ return <nav className="sl-links"><Link to="/standings">{en?'Standings & history':'战绩与跨季数据'} ↗</Link><Link to="/lineups">{en?'Lineups':'五人阵容'} ↗</Link><Link to="/onoff">{en?'On / off':'在场与离场'} ↗</Link></nav>;
+}

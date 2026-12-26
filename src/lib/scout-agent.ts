@@ -29,13 +29,13 @@ const nbaTeamNames: Record<string, [string, string]> = {
 
 export type WatchlistOptions = { query?: string; season?: string; seasonType?: SeasonType; recentGames?: number };
 
-function requestedPeriod(data: Dataset, query = '', options?: WatchlistOptions) {
-  const match = query.match(/(20\d{2})\s*[-–—/]\s*(20\d{2}|\d{2})/);
+export function requestedPeriod(data: Dataset, query = '', options?: WatchlistOptions) {
+  const match = query.match(/(20\d{2})\s*[-–—/]\s*(20\d{2}|\d{2})(?!\d|[-/]\d)/);
   const endYear = query.match(/(20\d{2})\s*(?:年\s*)?(?:季后赛|playoffs|postseason)/i)?.[1];
-  const season = match ? `${match[1]}-${match[2].slice(-2)}` : endYear ? `${Number(endYear) - 1}-${endYear.slice(-2)}` : options?.season ?? currentSeason(data);
+  const season = match ? `${match[1]}-${match[2].slice(-2)}` : endYear ? `${Number(endYear) - 1}-${endYear.slice(-2)}` : options?.season ?? data.manifest.selectedSeason ?? currentSeason(data);
   const playoffs = /季后赛|\bplayoffs?\b|\bpostseason\b/i.test(query);
   const regular = /常规赛|\bregular(?:\s+season)?\b/i.test(query);
-  const seasonType: SeasonType = playoffs ? 'playoffs' : regular ? 'regular' : options?.seasonType ?? 'regular';
+  const seasonType: SeasonType = playoffs ? 'playoffs' : regular ? 'regular' : options?.seasonType ?? data.manifest.selectedType ?? 'regular';
   return { season, seasonType, mixed: playoffs && regular };
 }
 

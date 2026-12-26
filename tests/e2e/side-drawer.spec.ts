@@ -23,7 +23,7 @@ test.describe('CourtMatch side drawer', () => {
     await drawer.getByRole('button', { name: /球员数据/ }).click();
     await drawer.getByRole('link', { name: /球员总览/ }).click();
     await expect(page).toHaveURL(/\/players\/?$/);
-    await expect(page.getByRole('heading', { name: '球员数据' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'NBA 球员统计榜' })).toBeVisible();
     await expect(page.getByRole('dialog')).toBeHidden();
   });
 });

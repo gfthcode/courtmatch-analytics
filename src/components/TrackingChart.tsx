@@ -163,6 +163,9 @@ export function TrackingChart(props: ChartProps) {
       <label>{en ? 'Face size' : '头像大小'} <input aria-label={en ? 'Face size' : '头像大小'} type="range" min={30} max={80} step={5}
         value={size} onChange={e => onSize(Number(e.target.value))} /><output>{size}</output></label>
     </div>
+    {(high || low) && <><div className="mt-picks">{spotlight(defense ? low : high,true)}{spotlight(defense ? high : low,false)}</div>
+      <p>{en ? 'Picks favor high volume and extreme efficiency relative to this view. They are not league rankings.' :
+        '只从回合高于图中均值的对手里，综合回合量和效率选出两端代表。结果仅适用于当前筛选。'}</p></>}
     {dots.length ? <div className="mt-chart-bed" style={{ padding: (size/2 + 8) + 'px ' + (size/2 + 12) + 'px ' + (size/2 + 36) + 'px 52px' }}>
       <div className="mt-plot" ref={plot}>
         {ticks.map(i => <div key={i}>
@@ -175,7 +178,7 @@ export function TrackingChart(props: ChartProps) {
         <i className="mt-corner bottom">{en?'High volume · low efficiency':'高回合 · 低效率'}</i>
         {dots.map(({ r, x, y }, i) => {
           const { id, name } = r.player;
-          const label = name + ' · ' + format(x, 'possessions') + (en ? ' poss. · ' : ' 回合 · ') + axis + ' ' + format(y,metric);
+          const label = name + ' · ' + format(x, 'possessions') + (en ? ' poss. · ' : ' 回合 · ') + axis + ' ' + format(y,metric)+' · '+r.games+(en?' GP':' 场')+' · '+r.points+(en?' PTS':' 分')+' · '+format(r.fg,'fg')+' · '+r.turnovers+(en?' TOV':' 失误');
           return <button key={id} data-player={id} className={'mt-point' + (peek?.player.id === id ? ' is-pinned' : '')}
             aria-pressed={focus === id} aria-label={label} title={label} style={{ left: x/xEnd*100+'%', bottom: y/yEnd*100+'%',
               zIndex: peek?.player.id === id ? dots.length+1 : dots.length-i }}
@@ -196,13 +199,10 @@ export function TrackingChart(props: ChartProps) {
         <Portrait player={peek.player} />
         <b>{peek.player.name}</b>
         <span>{format(peek.possessions,'possessions')} {en?'poss.':'回合'} · {peek.points} {en?'pts':'分'} · {axis} {format(peek[metric],metric)} · {en?'FG':'投篮'} {peek.fgm}/{peek.fga}
-          {' · '}{en?'3PT':'三分'} {peek.fg3m}/{peek.fg3a} · {peek.assists} {en?'AST':'助攻'} · {peek.turnovers} {en?'TOV':'失误'}</span>
+          {' · '}{peek.games} {en?'games':'场'} · {en?'FG':'命中率'} {format(peek.fg,'fg')} · {en?'3PT':'三分'} {peek.fg3m}/{peek.fg3a} · {peek.assists} {en?'AST':'助攻'} · {peek.turnovers} {en?'TOV':'失误'}</span>
         <Link to={pairUrl(peek.player.id)}>{en?'Head-to-head':'双向对位'} <ArrowUpRight size={15}/></Link>
         {focus && <button aria-label={en?'Unpin':'取消锁定'} onClick={() => onFocus()}><X size={16}/></button>}
       </> : <span>{en ? 'Pin a player here or select their row below to inspect the matchup.' : '点选头像或下方表格的球员，可在这里查看对位数据。'}</span>}
     </div>
-    {(high || low) && <><div className="mt-picks">{spotlight(defense ? low : high,true)}{spotlight(defense ? high : low,false)}</div>
-      <p>{en ? 'Picks favor high volume and extreme efficiency relative to this view. They are not league rankings.' :
-        '只从回合高于图中均值的对手里，综合回合量和效率选出两端代表。结果仅适用于当前筛选。'}</p></>}
   </section>;
 }

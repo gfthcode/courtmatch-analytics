@@ -7,7 +7,7 @@ import { readNewsTranslationCache, saveNewsTranslation, translateNewsTextToChine
 import './news.css';
 
 const NEWS_URL = `${import.meta.env.BASE_URL}data/news.json`;
-const CACHE_KEY = 'courtmatch-nba-news-v1';
+const CACHE_KEY = 'courtmatch-nba-news-v2';
 const CACHE_TTL = 10 * 60 * 1000;
 
 type NewsItem = { id: string; title: string; summary: string; titleZh?: string; summaryZh?: string; url: string; publishedAt: string; image?: string; authors: string[]; category: 'court' | 'off-court' | 'general' };
@@ -40,7 +40,7 @@ function readCache(): { items: NewsItem[]; fetchedAt: number } | null {
     const raw = localStorage.getItem(CACHE_KEY);
     if (!raw) return null;
     const value = JSON.parse(raw) as { items?: NewsItem[]; fetchedAt?: number };
-    if (!Array.isArray(value.items) || typeof value.fetchedAt !== 'number') return null;
+    if (!Array.isArray(value.items) || typeof value.fetchedAt !== 'number' || !Number.isFinite(value.fetchedAt) || value.fetchedAt<=0 || value.fetchedAt>Date.now()) return null;
     return { items: value.items, fetchedAt: value.fetchedAt };
   } catch { return null; }
 }
@@ -72,13 +72,14 @@ export function NewsPage() {
       const articles = Array.isArray(payload.articles) ? payload.articles : [];
       const next = articles.map(normalize).filter((item): item is NewsItem => Boolean(item)).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
       if (!next.length) throw new Error('No articles in response');
-      const publishedUpdate = payload.updatedAt ? Date.parse(payload.updatedAt) : Date.now();
-      const time = Number.isFinite(publishedUpdate) ? publishedUpdate : Date.now();
+      const time = Date.parse(payload.updatedAt ?? '');
+      if (!Number.isFinite(time) || time<=0 || time>Date.now()) throw new Error('Missing or invalid feed timestamp');
+      if (cached && cached.fetchedAt>time) throw new Error('Older feed snapshot');
       setItems(next); setFetchedAt(time); setError('');
       try { localStorage.setItem(CACHE_KEY, JSON.stringify({ items: next, fetchedAt: time })); } catch { /* private mode or storage quota */ }
     } catch {
-      if (cached?.items.length) { setItems(cached.items); setFetchedAt(cached.fetchedAt); setError(en ? 'Live refresh failed; showing the last saved feed.' : '实时更新暂不可用，当前显示上次成功缓存的新闻。'); }
-      else { setError(en ? 'Could not load the live ESPN feed. Check your connection and retry.' : '暂时无法读取 ESPN 实时新闻，请检查网络后重试。'); }
+      if (cached?.items.length) { setItems(cached.items); setFetchedAt(cached.fetchedAt); setError(en ? 'Refresh failed. Showing the last saved feed.' : '更新暂不可用，当前显示上次成功缓存的新闻。'); }
+      else { setError(en ? 'Could not load the ESPN snapshot. Check your connection and retry.' : '暂时无法读取 ESPN 新闻快照，请检查网络后重试。'); }
     } finally { window.clearTimeout(timeout); setLoading(false); }
   }, [en]);
 
@@ -144,10 +145,10 @@ export function NewsPage() {
   const lastRefresh = fetchedAt ? relativeTime(new Date(fetchedAt).toISOString()) : '';
 
   return <div className="news-page">
-    <PageHead eyebrow="NBA NEWS DESK" title={en ? 'NBA News' : 'NBA 新闻'} description={en ? 'Daily on-court and off-court stories about NBA players, with direct links to the original reporting.' : '每日汇集 NBA 球员场内表现与场外动态，并直达原始报道来源。'}>
+    <PageHead eyebrow={en?'NBA NEWS DESK':'NBA 新闻台'} title={en ? 'NBA News' : 'NBA 新闻'} description={en ? 'Daily on-court and off-court stories about NBA players, with direct links to the original reporting.' : '每日汇集 NBA 球员场内表现与场外动态，并直达原始报道来源。'}>
       <Button variant="secondary" onClick={() => void refresh(true)} disabled={loading}><RefreshCw size={15} className={loading ? 'news-spinning' : ''} />{en ? 'Refresh' : '刷新新闻'}</Button>
     </PageHead>
-    <div className="news-source-note"><span className="news-source-mark">ESPN</span><span><strong>{en ? 'Live source: ESPN NBA' : '实时来源：ESPN NBA'}</strong><small>{en ? `Feed checked on demand · Last successful update ${lastRefresh || '—'}` : `按需读取新闻源 · 最近成功更新 ${lastRefresh || '—'}`}</small></span><a href="https://www.espn.com/nba/" target="_blank" rel="noreferrer">{en ? 'Source' : '来源'} <ExternalLink size={13}/></a></div>
+    <div className="news-source-note"><span className="news-source-mark">ESPN</span><span><strong>{en ? 'ESPN NBA snapshot' : 'ESPN NBA 新闻快照'}</strong><small>{en ? `Source file updated ${lastRefresh || '—'}` : `来源文件更新于 ${lastRefresh || '—'}`}</small></span><a href="https://www.espn.com/nba/" target="_blank" rel="noreferrer">{en ? 'Source' : '来源'} <ExternalLink size={13}/></a></div>
     <div className="news-toolbar">
       <label className="news-search"><Search size={16}/><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder={en ? 'Search players or headlines' : '搜索球员或新闻标题'} aria-label={en ? 'Search NBA news' : '搜索 NBA 新闻'} /></label>
       <div className="news-filters" role="group" aria-label={en ? 'News category' : '新闻类别'}><Filter size={15}/>{([['all', en ? 'All' : '全部'], ['court', en ? 'On-court' : '场内'], ['off-court', en ? 'Off-court' : '场外']] as const).map(([key, label]) => <button key={key} className={filter === key ? 'is-selected' : ''} onClick={() => setFilter(key)}>{label}</button>)}</div>

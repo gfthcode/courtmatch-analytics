@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/game/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/standings/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/lineups/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/duo/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/teammates/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/player/scatter/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/player/filter/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/player/multi/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/injury/</loc></url>
+  <url><loc>https://gfthcode.github.io/courtmatch-analytics/transactions/</loc></url>
   <url><loc>https://gfthcode.github.io/courtmatch-analytics/</loc></url>
   <url><loc>https://gfthcode.github.io/courtmatch-analytics/matchups/</loc></url>
   <url><loc>https://gfthcode.github.io/courtmatch-analytics/players/</loc></url>
