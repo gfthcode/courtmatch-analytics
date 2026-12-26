@@ -1,8 +1,31 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-26T09:57:47.513008+00:00",
+  "updatedAt": "2026-12-26T17:40:03.635622+00:00",
   "articles": [
+    {
+      "id": "50884610",
+      "title": "Fantasy basketball adds and NBA bets: Vucevic, Flemings stand out on Saturday",
+      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50884610/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-26T17:29:09+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764331_2_1296x729_16-9.jpg",
+      "author": "Jim McCormick",
+      "categories": [
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Kingston Flemings",
+        "Jalen Suggs",
+        "Nikola Vucevic",
+        "Toumani Camara",
+        "Aaron Nesmith",
+        "Jim McCormick"
+      ]
+    },
     {
       "id": "50850095",
       "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
@@ -656,22 +679,6 @@
         "Verts - Exclude Content",
         "Minnesota Timberwolves",
         "Donte DiVincenzo"
-      ]
-    },
-    {
-      "id": "50874247",
-      "title": "David Dennis Jr.: 'Joel Embiid looks like a shell of himself'",
-      "summary": "David Dennis Jr.: 'Joel Embiid looks like a shell of himself'",
-      "url": "https://www.espn.com/video/clip/_/id/50874247/joel-embiid-looks-shell-himself",
-      "publishedAt": "2026-12-24T18:24:27+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_122428925_3805537/ss_20261224_122428925_3805537.jpg",
-      "author": "",
-      "categories": [
-        "Philadelphia 76ers",
-        "2 Star Rating",
-        "NBA",
-        "Joel Embiid",
-        "Verts - Exclude Content"
       ]
     },
     {
