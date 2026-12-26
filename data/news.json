@@ -1,14 +1,14 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-26T01:10:27.622101+00:00",
+  "updatedAt": "2026-12-26T09:57:47.513008+00:00",
   "articles": [
     {
       "id": "50850095",
       "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
       "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
       "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
-      "publishedAt": "2026-12-26T01:09:22+00:00",
+      "publishedAt": "2026-12-26T06:41:38+00:00",
       "image": "https://a.espncdn.com/photo/2026/1224/261225_nba_christams-games_16x9_608x342.jpg",
       "author": "Zach Kram",
       "categories": [
@@ -23,7 +23,163 @@
         "Miami Heat",
         "Philadelphia 76ers",
         "Boston Celtics",
+        "daily",
         "Zach Kram"
+      ]
+    },
+    {
+      "id": "50881751",
+      "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel",
+      "summary": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper.",
+      "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+      "publishedAt": "2026-12-26T06:38:31+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764238_600x400_3-2.jpg",
+      "author": "Dave McMenamin",
+      "categories": [
+        "news",
+        "NBA",
+        "Philadelphia 76ers",
+        "Los Angeles Lakers",
+        "LeBron James",
+        "Bronny James",
+        "Dave McMenamin"
+      ]
+    },
+    {
+      "id": "50882467",
+      "title": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+      "summary": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50882467/game-highlights",
+      "publishedAt": "2026-12-26T06:15:25+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/600744d50c554dc7af8ca9aeac1e1ce075/600744d50c554dc7af8ca9aeac1e1ce075.jpg",
+      "author": "",
+      "categories": [
+        "Stephen Curry",
+        "Jamal Murray",
+        "Denver Nuggets",
+        "SC4U - Full Highlight",
+        "Golden State Warriors",
+        "Bryce Hopkins",
+        "NBA",
+        "Nikola Jokic",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Denver Nuggets @ Golden State Warriors"
+      ]
+    },
+    {
+      "id": "47987750",
+      "title": "Which NBA players have the most triple-doubles of all time?",
+      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
+      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
+      "publishedAt": "2026-12-26T06:09:04+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
+      "author": "Keith Jenkins",
+      "categories": [
+        "NBA",
+        "Nikola Jokic",
+        "Luka Doncic",
+        "LeBron James",
+        "James Harden",
+        "Giannis Antetokounmpo",
+        "Draymond Green",
+        "seo explainer"
+      ]
+    },
+    {
+      "id": "50881903",
+      "title": "LeBron James gets mixed reception but reflects fondly on time in L.A.",
+      "summary": "LeBron James reflected fondly on his time in L.A. after his first game against the Lakers since departing to Philadelphia in free agency.",
+      "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
+      "publishedAt": "2026-12-26T05:08:09+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764241_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "news",
+        "NBA",
+        "Philadelphia 76ers",
+        "Los Angeles Lakers",
+        "LeBron James",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50881900",
+      "title": "Oklahoma City Thunder vs. Minnesota Timberwolves: Game Highlights",
+      "summary": "Oklahoma City Thunder vs. Minnesota Timberwolves: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50881900/game-highlights",
+      "publishedAt": "2026-12-26T03:49:27+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f53b9d5f-5e95-4a68-9118-4947cc83e7f9/f53b9d5f-5e95-4a68-9118-4947cc83e7f9.jpg",
+      "author": "",
+      "categories": [
+        "Minnesota Timberwolves",
+        "Jared McCain",
+        "Oklahoma City Thunder",
+        "SC4U - Full Highlight",
+        "NBA",
+        "Jaden McDaniels",
+        "Donte DiVincenzo",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "Shai Gilgeous-Alexander",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Oklahoma City Thunder @ Minnesota Timberwolves"
+      ]
+    },
+    {
+      "id": "50875854",
+      "title": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals",
+      "summary": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion",
+      "publishedAt": "2026-12-26T03:35:53+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764152_1296x729_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "New York Knicks",
+        "San Antonio Spurs",
+        "Miami Heat",
+        "Boston Celtics",
+        "Los Angeles Lakers",
+        "Philadelphia 76ers",
+        "Minnesota Timberwolves",
+        "Oklahoma City Thunder",
+        "Denver Nuggets",
+        "Golden State Warriors",
+        "LeBron James",
+        "Victor Wembanyama",
+        "Karl-Anthony Towns",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50881227",
+      "title": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
+      "summary": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50881227/game-highlights",
+      "publishedAt": "2026-12-26T01:25:22+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f8a60afa-dbc6-49f4-870f-c544fa383051/f8a60afa-dbc6-49f4-870f-c544fa383051.jpg",
+      "author": "",
+      "categories": [
+        "Philadelphia 76ers",
+        "Los Angeles Lakers",
+        "SC4U - Full Highlight",
+        "NBA",
+        "LeBron James",
+        "VJ Edgecombe",
+        "SC4U  - Eligible",
+        "Tyrese Maxey",
+        "4 Star Rating",
+        "Quentin Grimes",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Philadelphia 76ers @ Los Angeles Lakers"
       ]
     },
     {
@@ -124,32 +280,6 @@
         "nba highlight",
         "Fantasy NBA",
         "San Antonio Spurs @ New York Knicks"
-      ]
-    },
-    {
-      "id": "50875854",
-      "title": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals",
-      "summary": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
-      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion",
-      "publishedAt": "2026-12-25T23:07:09+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764152_1296x729_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "New York Knicks",
-        "San Antonio Spurs",
-        "Miami Heat",
-        "Boston Celtics",
-        "Los Angeles Lakers",
-        "Philadelphia 76ers",
-        "Minnesota Timberwolves",
-        "Oklahoma City Thunder",
-        "Denver Nuggets",
-        "Golden State Warriors",
-        "LeBron James",
-        "Victor Wembanyama",
-        "Karl-Anthony Towns",
-        "ESPN Staff Profile"
       ]
     },
     {
@@ -461,45 +591,6 @@
       ]
     },
     {
-      "id": "50849172",
-      "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-      "publishedAt": "2026-12-25T01:56:24+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
-      "author": "NBA Insiders",
-      "categories": [
-        "NBA",
-        "San Antonio Spurs",
-        "New York Knicks",
-        "Miami Heat",
-        "Boston Celtics",
-        "Philadelphia 76ers",
-        "Oklahoma City Thunder",
-        "Minnesota Timberwolves",
-        "Denver Nuggets",
-        "Golden State Warriors",
-        "LeBron James",
-        "Jalen Brunson",
-        "Karl-Anthony Towns",
-        "Giannis Antetokounmpo",
-        "Victor Wembanyama",
-        "Stephon Castle",
-        "VJ Edgecombe",
-        "Jaylen Brown",
-        "Jayson Tatum",
-        "Shai Gilgeous-Alexander",
-        "LaMelo Ball",
-        "Nikola Jokic",
-        "Jamal Murray",
-        "Stephen Curry",
-        "Yaxel Lendeborg",
-        "Draymond Green",
-        "Paul George",
-        "NBA Insiders"
-      ]
-    },
-    {
       "id": "50875643",
       "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
       "summary": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
@@ -546,23 +637,6 @@
         "Minnesota Timberwolves",
         "Anthony Edwards",
         "news"
-      ]
-    },
-    {
-      "id": "50872471",
-      "title": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
-      "summary": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
-      "publishedAt": "2026-12-24T19:11:54+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763857_1296x729_16-9.jpg",
-      "author": "Dave McMenamin and Shams Charania",
-      "categories": [
-        "NBA",
-        "Minnesota Timberwolves",
-        "Donte DiVincenzo",
-        "news",
-        "Dave McMenamin",
-        "Shams Charania"
       ]
     },
     {
@@ -614,125 +688,6 @@
         "NBA",
         "news",
         "Shams Charania"
-      ]
-    },
-    {
-      "id": "50874003",
-      "title": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
-      "summary": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
-      "url": "https://www.espn.com/video/clip/_/id/50874003/kevin-durant-deserved-lot-better-nike",
-      "publishedAt": "2026-12-24T16:37:00+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_111311563_3805504/ss_20261224_111311563_3805504.jpg",
-      "author": "",
-      "categories": [
-        "Kevin Durant",
-        "Houston Rockets",
-        "NBA",
-        "Monica McNutt",
-        "First Take",
-        "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50873371",
-      "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-      "summary": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-      "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
-      "publishedAt": "2026-12-24T16:25:41+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_100710537_3805461/ss_20261224_100710537_3805461.jpg",
-      "author": "",
-      "categories": [
-        "OG Anunoby",
-        "Karl-Anthony Towns",
-        "New York Knicks",
-        "Jalen Brunson",
-        "NBA",
-        "Mikal Bridges",
-        "Josh Hart",
-        "fantasy",
-        "Fantasy NBA",
-        "Verts - Exclude Content",
-        "Get Up!"
-      ]
-    },
-    {
-      "id": "50871633",
-      "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
-      "summary": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
-      "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-      "publishedAt": "2026-12-24T16:24:02+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "news",
-        "NBA",
-        "New York Knicks",
-        "Josh Hart",
-        "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50872922",
-      "title": "Kevin Durant: 'My heart is with Nike at all times'",
-      "summary": "Kevin Durant: 'My heart is with Nike at all times'",
-      "url": "https://www.espn.com/video/clip/_/id/50872922/my-heart-nike-all-s",
-      "publishedAt": "2026-12-24T14:25:47+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_090748791_3805441556/ss_20261224_090748791_3805441556.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Kevin Durant",
-        "Get Up!",
-        "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50868864",
-      "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
-      "summary": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
-      "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-      "publishedAt": "2026-12-24T13:44:45+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763749_576x324_16-9.jpg",
-      "author": "Dave McMenamin",
-      "categories": [
-        "NBA",
-        "Minnesota Timberwolves",
-        "Donte DiVincenzo",
-        "Anthony Edwards",
-        "Damian Lillard",
-        "Tyrese Haliburton",
-        "Jayson Tatum",
-        "Dave McMenamin"
-      ]
-    },
-    {
-      "id": "50869310",
-      "title": "NBA on Christmas Day: 2026 schedule, where to watch",
-      "summary": "Marquee NBA games are taking place on Christmas Day.",
-      "url": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch",
-      "publishedAt": "2026-12-24T13:15:42+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_163718124_38048131023/ss_20261223_163718124_38048131023.jpg",
-      "author": "ESPN",
-      "categories": [
-        "NBA",
-        "seo h2w"
-      ]
-    },
-    {
-      "id": "50872572",
-      "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
-      "summary": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
-      "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
-      "publishedAt": "2026-12-24T13:02:16+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763873_1296x729_16-9.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "Stephen Curry",
-        "Golden State Warriors",
-        "LA Clippers",
-        "news",
-        "NBA",
-        "Anthony Slater"
       ]
     }
   ]
