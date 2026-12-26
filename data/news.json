@@ -1,8 +1,46 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-26T17:40:03.635622+00:00",
+  "updatedAt": "2026-12-26T21:49:13.034593+00:00",
   "articles": [
+    {
+      "id": "50885757",
+      "title": "Travel-weary Trent held scoreless in debut with Blazers",
+      "summary": "Gary Trent Jr. was held scoreless in his first game for the Trail Blazers on Saturday after being released by the Bucks.",
+      "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
+      "publishedAt": "2026-12-26T21:43:34+00:00",
+      "image": "https://a.espncdn.com/photo/2017/0802/r239027_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Portland Trail Blazers",
+        "Gary Trent Jr",
+        "news"
+      ]
+    },
+    {
+      "id": "50886215",
+      "title": "Portland Trail Blazers vs. Washington Wizards: Game Highlights",
+      "summary": "Portland Trail Blazers vs. Washington Wizards: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50886215/game-highlights",
+      "publishedAt": "2026-12-26T21:02:05+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/dd6a448a-1322-41db-bcff-47aa871ed7be/dd6a448a-1322-41db-bcff-47aa871ed7be.jpg",
+      "author": "",
+      "categories": [
+        "Ja Morant",
+        "Washington Wizards",
+        "Portland Trail Blazers",
+        "Alex Sarr",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Portland Trail Blazers @ Washington Wizards"
+      ]
+    },
     {
       "id": "50884610",
       "title": "Fantasy basketball adds and NBA bets: Vucevic, Flemings stand out on Saturday",
@@ -645,56 +683,6 @@
         "NBA Today",
         "Shams Charania",
         "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50874652",
-      "title": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
-      "summary": "Timberwolves star guard Anthony Edwards has begun on-court workouts and is targeting a mid-to-late January return, according to ESPN's Shams Charania.",
-      "url": "https://www.espn.com/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return",
-      "publishedAt": "2026-12-24T20:21:45+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1027/r1737262_1296x729_16-9.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Minnesota Timberwolves",
-        "Anthony Edwards",
-        "news"
-      ]
-    },
-    {
-      "id": "50874523",
-      "title": "Shams: Donte DiVincenzo will make his return on Christmas Day",
-      "summary": "Shams: Donte DiVincenzo will make his return on Christmas Day",
-      "url": "https://www.espn.com/video/clip/_/id/50874523/donte-divincenzo-make-return-christmas-day",
-      "publishedAt": "2026-12-24T19:11:25+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_134433280_3805567842/ss_20261224_134433280_3805567842.jpg",
-      "author": "",
-      "categories": [
-        "2 Star Rating",
-        "NBA",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Verts - Exclude Content",
-        "Minnesota Timberwolves",
-        "Donte DiVincenzo"
-      ]
-    },
-    {
-      "id": "50874352",
-      "title": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
-      "summary": "Sixers star Jaylen Brown partnered with Chinese company ANTA to power his independently owned brand, 741 Performance, globally, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741",
-      "publishedAt": "2026-12-24T18:00:01+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763967_1296x729_16-9.jpg",
-      "author": "Shams Charania",
-      "categories": [
-        "Jaylen Brown",
-        "Philadelphia 76ers",
-        "NBA",
-        "news",
-        "Shams Charania"
       ]
     }
   ]
