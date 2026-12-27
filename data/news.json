@@ -1,14 +1,225 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-26T21:49:13.034593+00:00",
+  "updatedAt": "2026-12-27T05:44:12.329598+00:00",
   "articles": [
+    {
+      "id": "50889353",
+      "title": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
+      "summary": "Bulls rookie Caleb Wilson scored eight points in his return from a broken hand, coming off the bench for what he believes was the first time since middle school.",
+      "url": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury",
+      "publishedAt": "2026-12-27T05:30:37+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764523_2_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "NBA",
+        "Chicago Bulls",
+        "Caleb Wilson",
+        "news",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50888189",
+      "title": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+      "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday.",
+      "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
+      "publishedAt": "2026-12-27T04:31:40+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764490_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "NBA",
+        "Detroit Pistons",
+        "John Collins",
+        "news",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50889043",
+      "title": "Dyson Daniels stars with 22 points, 14 rebounds in Hawks' loss",
+      "summary": "Dyson Daniels finishes with an impressive double-double in the Atlanta Hawks' loss to the Charlotte Hornets.",
+      "url": "https://www.espn.com/video/clip/_/id/50889043/dyson-daniels-stars-22-points-14-rebounds-hawks-loss",
+      "publishedAt": "2026-12-27T04:30:06+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_NBA_Highlight_Dyson_Daniels_stars_with_22_points_14_rebounds_in_Hawks_loss_20261227_PACRIM/dm_261226_NBA_Highlight_Dyson_Daniels_stars_with_22_points_14_rebounds_in_Hawks_loss_20261227_PACRIM.jpg",
+      "author": "",
+      "categories": [
+        "NBA"
+      ]
+    },
+    {
+      "id": "50888775",
+      "title": "Phoenix Suns vs. Dallas Mavericks: Game Highlights",
+      "summary": "Phoenix Suns vs. Dallas Mavericks: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50888775/game-highlights",
+      "publishedAt": "2026-12-27T03:52:08+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e8e9926b-2ec5-4198-87cb-3c6342902819/e8e9926b-2ec5-4198-87cb-3c6342902819.jpg",
+      "author": "",
+      "categories": [
+        "Daniel Gafford",
+        "Phoenix Suns",
+        "Dallas Mavericks",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Devin Booker",
+        "Cooper Flagg",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Phoenix Suns @ Dallas Mavericks"
+      ]
+    },
+    {
+      "id": "50888773",
+      "title": "Detroit Pistons vs. Chicago Bulls: Game Highlights",
+      "summary": "Detroit Pistons vs. Chicago Bulls: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50888773/game-highlights",
+      "publishedAt": "2026-12-27T03:45:51+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/1642cfce-2bc2-4f03-81ab-3754608adfdd/1642cfce-2bc2-4f03-81ab-3754608adfdd.jpg",
+      "author": "",
+      "categories": [
+        "Detroit Pistons",
+        "Isaiah Joe",
+        "Ronald Holland II",
+        "Buddy Hield",
+        "SC4U - Full Highlight",
+        "Chicago Bulls",
+        "NBA",
+        "SC4U  - Eligible",
+        "Norman Powell",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Detroit Pistons @ Chicago Bulls"
+      ]
+    },
+    {
+      "id": "50888339",
+      "title": "Toronto Raptors vs. Orlando Magic: Game Highlights",
+      "summary": "Toronto Raptors vs. Orlando Magic: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50888339/game-highlights",
+      "publishedAt": "2026-12-27T02:37:59+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/30cabfcf-a5ed-425c-9633-5781ebcff519/30cabfcf-a5ed-425c-9633-5781ebcff519.jpg",
+      "author": "",
+      "categories": [
+        "Orlando Magic",
+        "Toronto Raptors",
+        "Desmond Bane",
+        "RJ Barrett",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Anthony Black",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Toronto Raptors @ Orlando Magic"
+      ]
+    },
+    {
+      "id": "50888058",
+      "title": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
+      "summary": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50888058/game-highlights",
+      "publishedAt": "2026-12-27T01:59:45+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/3293a59f-497a-45a1-a900-2340850b09c7/3293a59f-497a-45a1-a900-2340850b09c7.jpg",
+      "author": "",
+      "categories": [
+        "Saddiq Bey",
+        "Michael Porter Jr",
+        "Jeremiah Fears",
+        "Julius Randle",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "New Orleans Pelicans",
+        "Zion Williamson",
+        "Trey Murphy III",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "New Orleans Pelicans @ Brooklyn Nets"
+      ]
+    },
+    {
+      "id": "50887731",
+      "title": "Indiana Pacers vs. Utah Jazz: Game Highlights",
+      "summary": "Indiana Pacers vs. Utah Jazz: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50887731/game-highlights",
+      "publishedAt": "2026-12-27T00:45:18+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/5b6c87ab-e971-4eb5-991a-ee396ac34db0/5b6c87ab-e971-4eb5-991a-ee396ac34db0.jpg",
+      "author": "",
+      "categories": [
+        "Jaxson Hayes",
+        "Pascal Siakam",
+        "Lauri Markkanen",
+        "Utah Jazz",
+        "Indiana Pacers",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Keyonte George",
+        "Aaron Nesmith",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Indiana Pacers @ Utah Jazz"
+      ]
+    },
+    {
+      "id": "50886862",
+      "title": "Pistons' Cunningham (knee) to miss at least two more weeks",
+      "summary": "Pistons star Cade Cunningham will miss at least two more weeks while he recovers from right knee tendinopathy, the team announced Saturday.",
+      "url": "https://www.espn.com/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks",
+      "publishedAt": "2026-12-27T00:28:33+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0428/r1650278_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "news",
+        "NBA",
+        "Detroit Pistons",
+        "Cade Cunningham",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50887068",
+      "title": "Charlotte Hornets vs. Atlanta Hawks: Game Highlights",
+      "summary": "Charlotte Hornets vs. Atlanta Hawks: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50887068/game-highlights",
+      "publishedAt": "2026-12-26T23:30:01+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/6907ae10-299c-4817-b8e9-153fa9de065f/6907ae10-299c-4817-b8e9-153fa9de065f.jpg",
+      "author": "",
+      "categories": [
+        "Dyson Daniels",
+        "Nickeil Alexander-Walker",
+        "Dennis Schroder",
+        "Onyeka Okongwu",
+        "Atlanta Hawks",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "Naz Reid",
+        "Charlotte Hornets",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Charlotte Hornets @ Atlanta Hawks"
+      ]
+    },
     {
       "id": "50885757",
       "title": "Travel-weary Trent held scoreless in debut with Blazers",
       "summary": "Gary Trent Jr. was held scoreless in his first game for the Trail Blazers on Saturday after being released by the Bucks.",
       "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
-      "publishedAt": "2026-12-26T21:43:34+00:00",
+      "publishedAt": "2026-12-26T22:18:25+00:00",
       "image": "https://a.espncdn.com/photo/2017/0802/r239027_600x400_3-2.jpg",
       "author": "",
       "categories": [
@@ -435,22 +646,6 @@
       ]
     },
     {
-      "id": "50875713",
-      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-      "summary": "The reigning NBA champion Knicks and Karl-Anthony Towns agreed on a four-year, $220 million extension, securing one of the team's cornerstones through the 2030-31 season.",
-      "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-      "publishedAt": "2026-12-25T18:04:50+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1108/r1742757_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "NBA",
-        "New York Knicks",
-        "Karl-Anthony Towns",
-        "news",
-        "Vincent Goodwill"
-      ]
-    },
-    {
       "id": "50878783",
       "title": "Shaqtin' a Fool: Christmas edition",
       "summary": "Shaqtin' a Fool: Christmas edition",
@@ -466,34 +661,6 @@
         "Fantasy NBA",
         "Inside the NBA",
         "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "35302687",
-      "title": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
-      "summary": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
-      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys",
-      "publishedAt": "2026-12-25T16:56:42+00:00",
-      "image": "https://a.espncdn.com/photo/2022/1222/r1109620_608x342_16-9.jpg",
-      "author": "Brianna Williams",
-      "categories": [
-        "daily",
-        "culture",
-        "NBA",
-        "Stephen Curry",
-        "LeBron James",
-        "Los Angeles Lakers",
-        "Dallas Mavericks",
-        "Chris Paul",
-        "LA Clippers",
-        "Miami Heat",
-        "New York Knicks",
-        "Kevin Durant",
-        "Washington Wizards",
-        "Cleveland Cavaliers",
-        "Golden State Warriors",
-        "Chicago Bulls",
-        "Brianna Williams"
       ]
     },
     {
@@ -514,25 +681,6 @@
         "daily",
         "culture",
         "Anthony Gharib"
-      ]
-    },
-    {
-      "id": "39612477",
-      "title": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
-      "summary": "The New York Knicks and San Antonio Spurs face off on Christmas for the first time since the 2026 NBA Finals.",
-      "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches",
-      "publishedAt": "2026-12-25T16:55:11+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1763029_608x342_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "daily",
-        "culture",
-        "Oklahoma City Thunder",
-        "Indiana Pacers",
-        "San Antonio Spurs",
-        "New York Knicks",
-        "ESPN Staff Profile"
       ]
     },
     {
@@ -564,124 +712,6 @@
         "Los Angeles Lakers",
         "Monica McNutt",
         "Get Up!",
-        "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50878224",
-      "title": "Why did KAT's Knicks extension come together now?",
-      "summary": "Why did KAT's Knicks extension come together now?",
-      "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now",
-      "publishedAt": "2026-12-25T13:56:03+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_083515974_3805832525/ss_20261225_083515974_3805832525.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Verts - Exclude Content",
-        "Karl-Anthony Towns",
-        "New York Knicks",
-        "Vincent Goodwill",
-        "Get Up!"
-      ]
-    },
-    {
-      "id": "50868971",
-      "title": "NBA awards watch: The latest on the MVP, Rookie of the Year and other races",
-      "summary": "Andre Snellings looks at the updated odds and explains which bets to make and which to avoid.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027",
-      "publishedAt": "2026-12-25T12:40:28+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763760_1296x729_16-9.jpg",
-      "author": "Andre Snellings",
-      "categories": [
-        "NBA",
-        "news - nba",
-        "Sports Betting",
-        "Luka Doncic",
-        "Victor Wembanyama",
-        "Giannis Antetokounmpo",
-        "Jayson Tatum",
-        "Cooper Flagg",
-        "Nikola Jokic",
-        "Shai Gilgeous-Alexander",
-        "Darius Acuff Jr",
-        "Yaxel Lendeborg",
-        "Cameron Boozer",
-        "AJ Dybantsa",
-        "Darryn Peterson",
-        "Mikel Brown Jr",
-        "Caleb Wilson",
-        "Kingston Flemings",
-        "Aday Mara",
-        "Keaton Wagler",
-        "Brayden Burries",
-        "Jrue Holiday",
-        "Payton Pritchard",
-        "Cam Spencer",
-        "Jared McCain",
-        "Aaron Wiggins",
-        "Terrence Shannon Jr",
-        "Anthony Black",
-        "Rudy Gobert",
-        "Dyson Daniels",
-        "Ausar Thompson",
-        "Davion Mitchell",
-        "Scottie Barnes",
-        "Jaden McDaniels",
-        "Cedric Coward",
-        "Dylan Harper",
-        "Daniss Jenkins",
-        "Ayo Dosunmu",
-        "Kel'el Ware",
-        "Andre Snellings"
-      ]
-    },
-    {
-      "id": "50876022",
-      "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
-      "summary": "Lakers star Luka Doncic, who suffered a right quad contusion in Wednesday's loss to Denver, will sit out on Christmas Day against the Sixers.",
-      "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-      "publishedAt": "2026-12-25T05:29:51+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1754055_600x400_3-2.jpg",
-      "author": "Dave McMenamin",
-      "categories": [
-        "NBA",
-        "Los Angeles Lakers",
-        "Luka Doncic",
-        "news",
-        "Dave McMenamin"
-      ]
-    },
-    {
-      "id": "50875643",
-      "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
-      "summary": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
-      "publishedAt": "2026-12-25T01:56:03+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763363_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "NBA",
-        "Denver Nuggets",
-        "DeMar DeRozan",
-        "news",
-        "Anthony Slater"
-      ]
-    },
-    {
-      "id": "50874758",
-      "title": "Shams: Anthony Edwards aiming to return by mid-to-late January",
-      "summary": "Shams: Anthony Edwards aiming to return by mid-to-late January",
-      "url": "https://www.espn.com/video/clip/_/id/50874758/anthony-edwards-aiming-return-mid-late-january",
-      "publishedAt": "2026-12-24T20:38:58+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_151148059_3805601/ss_20261224_151148059_3805601.jpg",
-      "author": "",
-      "categories": [
-        "2 Star Rating",
-        "NBA",
-        "fantasy",
-        "Fantasy NBA",
-        "NBA Today",
-        "Shams Charania",
         "Verts - Exclude Content"
       ]
     }
