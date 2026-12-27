@@ -78,3 +78,11 @@ body{background:var(--bg)!important}
 }
 .drawer-github svg:first-child {color:var(--accent)}
 .drawer-github:hover svg:first-child, .drawer-github:focus-visible svg:first-child {fill:currentColor}
+
+/* Keep the source and sample explanations readable beside a long stats link. */
+@media (max-width: 760px) {
+  .data-method-note { grid-template-columns: minmax(0, 1fr); row-gap: 7px; line-height: 1.55; }
+  .data-method-note > * { min-width: 0; overflow-wrap: anywhere; }
+  .data-method-note small { grid-column: 1; }
+  .data-method-note a { text-decoration: underline; text-underline-offset: 3px; }
+}

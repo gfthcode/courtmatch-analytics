@@ -333,3 +333,27 @@ test('team style data dates and news snapshot use the upstream times',async({pag
   await expect(page.locator('.news-source-note small')).toHaveText(stamp);
   await expect(page.locator('main')).not.toContainText('Unverified story');
 });
+
+test('ranking sources and sample notes use the full phone width in both languages', async ({page}) => {
+  for (const locale of ['en', 'zh']) {
+    await page.setViewportSize({width:390, height:844});
+    await page.goto('rankings/');
+    await page.evaluate(value => localStorage.setItem('cm-language', value), locale);
+    await page.reload();
+    const note = page.locator('main .data-method-note');
+    await expect(note.locator('a')).toBeVisible();
+    await expect(note).toContainText(locale === 'zh' ? '对位追踪快照' : 'NBA tracking snapshot');
+    for (const width of [320, 390, 720]) {
+      await page.setViewportSize({width, height:844});
+      const sizes = await note.evaluate(el => ({
+        widths: Array.from(el.children, child => child.getBoundingClientRect().width / el.clientWidth),
+        overflow: document.documentElement.scrollWidth - innerWidth,
+      }));
+      expect(sizes.overflow).toBeLessThanOrEqual(0);
+      expect(Math.min(...sizes.widths)).toBeGreaterThan(0.85);
+    }
+    await page.setViewportSize({width:1360, height:900});
+    await expect.poll(() => note.evaluate(el => el.children[0].getBoundingClientRect().top ===
+      el.children[1].getBoundingClientRect().top)).toBe(true);
+  }
+});
