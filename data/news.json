@@ -1,8 +1,64 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-27T13:15:25.184606+00:00",
+  "updatedAt": "2026-12-27T19:46:22.473703+00:00",
   "articles": [
+    {
+      "id": "50892707",
+      "title": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
+      "summary": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
+      "url": "https://www.espn.com/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle",
+      "publishedAt": "2026-12-27T19:10:23+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764112_1296x729_16-9.jpg",
+      "author": "Michael C. Wright",
+      "categories": [
+        "Victor Wembanyama",
+        "San Antonio Spurs",
+        "NBA",
+        "news",
+        "Michael C. Wright"
+      ]
+    },
+    {
+      "id": "50889353",
+      "title": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
+      "summary": "Bulls rookie Caleb Wilson scored eight points in his return from a broken hand, coming off the bench for what he believes was the first time since middle school.",
+      "url": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury",
+      "publishedAt": "2026-12-27T16:59:31+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764523_2_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "NBA",
+        "Chicago Bulls",
+        "Caleb Wilson",
+        "news",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50890572",
+      "title": "Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers",
+      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50890572/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-27T15:52:03+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764584_576x324_16-9.jpg",
+      "author": "Jim McCormick",
+      "categories": [
+        "Fantasy NBA",
+        "news - nba",
+        "news - fantasy basketball",
+        "news - fantasy",
+        "fantasy",
+        "NBA",
+        "Dennis Schroder",
+        "Aaron Nesmith",
+        "Tari Eason",
+        "Toumani Camara",
+        "Aday Mara",
+        "Quentin Grimes",
+        "Jim McCormick"
+      ]
+    },
     {
       "id": "50889567",
       "title": "Memphis Grizzlies vs. LA Clippers: Game Highlights",
@@ -27,22 +83,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Memphis Grizzlies @ LA Clippers"
-      ]
-    },
-    {
-      "id": "50889353",
-      "title": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
-      "summary": "Bulls rookie Caleb Wilson scored eight points in his return from a broken hand, coming off the bench for what he believes was the first time since middle school.",
-      "url": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury",
-      "publishedAt": "2026-12-27T05:30:37+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764523_2_600x400_3-2.jpg",
-      "author": "Jamal Collier",
-      "categories": [
-        "NBA",
-        "Chicago Bulls",
-        "Caleb Wilson",
-        "news",
-        "Jamal Collier"
       ]
     },
     {
@@ -498,37 +538,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Philadelphia 76ers @ Los Angeles Lakers"
-      ]
-    },
-    {
-      "id": "50880221",
-      "title": "Celtics run win streak to 11 with blowout victory over Heat",
-      "summary": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on Friday.",
-      "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
-      "publishedAt": "2026-12-26T00:51:43+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764146_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Boston Celtics",
-        "Miami Heat",
-        "news"
-      ]
-    },
-    {
-      "id": "50880361",
-      "title": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
-      "summary": "Victor Wembanyama and the Spurs played with a \"special anger\" in their NBA Finals rematch, as the Frenchman powered through a physical Knicks defense for 41 points.",
-      "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
-      "publishedAt": "2026-12-25T23:54:55+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764182_600x400_3-2.jpg",
-      "author": "Michael C. Wright",
-      "categories": [
-        "news",
-        "NBA",
-        "San Antonio Spurs",
-        "Victor Wembanyama",
-        "Michael C. Wright"
       ]
     },
     {
