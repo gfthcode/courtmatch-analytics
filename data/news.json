@@ -1,8 +1,143 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-28T11:28:44.617225+00:00",
+  "updatedAt": "2026-12-28T22:27:29.999439+00:00",
   "articles": [
+    {
+      "id": "50903491",
+      "title": "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
+      "summary": "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with an AC joint sprain in his right shoulder, league sources told ESPN's Shams Charania.",
+      "url": "https://www.espn.com/soccer/story/_/id/50903491/timberwolves-kuminga-weeks-shoulder-sprain",
+      "publishedAt": "2026-12-28T22:00:50+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1026/r1736543_1296x729_16-9.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "Minnesota Timberwolves",
+        "NBA",
+        "news",
+        "Jonathan Kuminga",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50898164",
+      "title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
+      "summary": "Warriors star Stephen Curry will get an MRI on his hyperextended right knee and sit out at least Monday's game in Phoenix.",
+      "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee",
+      "publishedAt": "2026-12-28T20:41:48+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764879_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Golden State Warriors",
+        "Stephen Curry",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50902680",
+      "title": "Sources: Nuggets granting veteran DeMar DeRozan his release",
+      "summary": "The Nuggets are granting veteran wing DeMar DeRozan his release, league sources told ESPN's Shams Charania, ending the partnership less than halfway through DeRozan's lone season in Denver.",
+      "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
+      "publishedAt": "2026-12-28T20:20:47+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763363_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Denver Nuggets",
+        "DeMar DeRozan",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50902209",
+      "title": "Risers and fallers: Nikola Vucevic back on radar, Amen Thompson taking step back",
+      "summary": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50902209/fantasy-basketball-risers-fallers-keep-cut-add-today",
+      "publishedAt": "2026-12-28T19:53:44+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1765006_1296x729_16-9.jpg",
+      "author": "Steve Alexander",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "AJ Dybantsa",
+        "Stephon Castle",
+        "Amen Thompson",
+        "Collin Gillespie",
+        "Nikola Vucevic",
+        "Tari Eason",
+        "Steve Alexander"
+      ]
+    },
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-12-28T19:33:03+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1015/r1731334_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50901680",
+      "title": "Fantasy adds, NBA bets to make for Monday: Big night ahead for Yaxel Lendeborg?",
+      "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50901680/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-28T18:58:19+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764995_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Brandon Williams",
+        "Kris Dunn",
+        "Saddiq Bey",
+        "Neemias Queta",
+        "Collin Gillespie",
+        "Andre Snellings"
+      ]
+    },
+    {
+      "id": "50860930",
+      "title": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
+      "summary": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
+      "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
+      "publishedAt": "2026-12-28T15:43:59+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756601_1296x729_16-9.jpg",
+      "author": "NBA Insiders",
+      "categories": [
+        "NBA",
+        "NBA Draft",
+        "nba free agency",
+        "nba trade deadline",
+        "Portland Trail Blazers",
+        "Philadelphia 76ers",
+        "Golden State Warriors",
+        "Cleveland Cavaliers",
+        "Toronto Raptors",
+        "Atlanta Hawks",
+        "Anthony Davis",
+        "LeBron James",
+        "Washington Wizards",
+        "NBA Insiders"
+      ]
+    },
     {
       "id": "50898970",
       "title": "Orlando Magic's Desmond Bane says Nigerian influence on NBA deserves more recognition",
@@ -98,22 +233,6 @@
         "Minnesota Timberwolves",
         "Jonathan Kuminga",
         "Golden State Warriors",
-        "Anthony Slater"
-      ]
-    },
-    {
-      "id": "50898164",
-      "title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
-      "summary": "Warriors star Stephen Curry will get an MRI on his hyperextended right knee and sit out at least Monday's game in Phoenix.",
-      "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee",
-      "publishedAt": "2026-12-28T06:36:21+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764879_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Golden State Warriors",
-        "Stephen Curry",
         "Anthony Slater"
       ]
     },
@@ -214,21 +333,6 @@
       ]
     },
     {
-      "id": "50895606",
-      "title": "Tyler Herro (back) returns to Bucks' starting lineup in loss to Magic",
-      "summary": "Tyler Herro was back in the starting lineup for the Bucks against the Magic in Orlando on Sunday after missing four games because of a back injury.",
-      "url": "https://www.espn.com/nba/story/_/id/50895606/tyler-herro-back-returns-bucks-starting-lineup-magic",
-      "publishedAt": "2026-12-28T03:33:51+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764803_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "Milwaukee Bucks",
-        "Tyler Herro"
-      ]
-    },
-    {
       "id": "50896392",
       "title": "Jarrett Allen turns back the clock with Chuck Taylor All Stars",
       "summary": "In a clever play on All-Star voting, the Cavaliers center brought a classic sneaker back to the NBA hardwood.",
@@ -295,21 +399,6 @@
       ]
     },
     {
-      "id": "50895377",
-      "title": "Jenkins: Terminating Gary Trent Jr.'s contract was 'best decision' for Bucks",
-      "summary": "Speaking before a 113-92 loss to the Magic in Orlando, Milwaukee coach Taylor Jenkins said that the organization's decision to terminate the contract of Gary Trent Jr. was in the best interests of the franchise and that the Bucks \"wish him all the best.\"",
-      "url": "https://www.espn.com/nba/story/_/id/50895377/releasing-trent-best-interests-bucks-jenkins-says",
-      "publishedAt": "2026-12-28T02:11:20+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764779_600x600_1-1.jpg",
-      "author": "",
-      "categories": [
-        "news",
-        "NBA",
-        "Milwaukee Bucks",
-        "Portland Trail Blazers"
-      ]
-    },
-    {
       "id": "50895707",
       "title": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
       "summary": "After the Knicks signed Karl-Anthony Towns to an extension last week, Josh Hart reflected Sunday, \"I could get extended tomorrow, I could get traded tomorrow. The NBA is an interesting place, so you go with it.\"",
@@ -323,22 +412,6 @@
         "New York Knicks",
         "Josh Hart",
         "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50895374",
-      "title": "76ers rule out LeBron James (lower back) vs. Clippers",
-      "summary": "LeBron James was ruled out for Sunday night's game at the Clippers as the 76ers continue to manage his lower back issues.",
-      "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
-      "publishedAt": "2026-12-28T01:50:10+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1024/r1735508_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "news",
-        "NBA",
-        "Philadelphia 76ers",
-        "LeBron James",
-        "Kris Rhim"
       ]
     },
     {
@@ -461,46 +534,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Washington Wizards @ Cleveland Cavaliers"
-      ]
-    },
-    {
-      "id": "50895411",
-      "title": "Oklahoma City Thunder vs. Houston Rockets: Game Highlights",
-      "summary": "Oklahoma City Thunder vs. Houston Rockets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50895411/game-highlights",
-      "publishedAt": "2026-12-27T23:16:16+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/1fb2d79f-73a6-4387-bd4e-b48e318ee1de/1fb2d79f-73a6-4387-bd4e-b48e318ee1de.jpg",
-      "author": "",
-      "categories": [
-        "Houston Rockets",
-        "Jared McCain",
-        "Oklahoma City Thunder",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Alperen Sengun",
-        "Nikola Topic",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Oklahoma City Thunder @ Houston Rockets"
-      ]
-    },
-    {
-      "id": "50892707",
-      "title": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
-      "summary": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
-      "url": "https://www.espn.com/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle",
-      "publishedAt": "2026-12-27T19:10:23+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764112_1296x729_16-9.jpg",
-      "author": "Michael C. Wright",
-      "categories": [
-        "Victor Wembanyama",
-        "San Antonio Spurs",
-        "NBA",
-        "news",
-        "Michael C. Wright"
       ]
     }
   ]
