@@ -1,8 +1,124 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-27T19:46:22.473703+00:00",
+  "updatedAt": "2026-12-28T01:04:49.849719+00:00",
   "articles": [
+    {
+      "id": "50896265",
+      "title": "Thunder crush Rockets as 17.5-point dogs in season's largest upset",
+      "summary": "- Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
+      "url": "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset",
+      "publishedAt": "2026-12-28T00:44:01+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764831_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Houston Rockets",
+        "Oklahoma City Thunder"
+      ]
+    },
+    {
+      "id": "50895707",
+      "title": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
+      "summary": "After the Knicks signed Karl-Anthony Towns to an extension last week, Josh Hart reflected Sunday, \"I could get extended tomorrow, I could get traded tomorrow. The NBA is an interesting place, so you go with it.\"",
+      "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
+      "publishedAt": "2026-12-28T00:02:00+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764802_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "news",
+        "NBA",
+        "New York Knicks",
+        "Josh Hart",
+        "Vincent Goodwill"
+      ]
+    },
+    {
+      "id": "50895606",
+      "title": "Tyler Herro (back) returns to Bucks' starting lineup vs. Magic",
+      "summary": "Tyler Herro was back in the starting lineup for the Bucks against the Magic in Orlando on Sunday after missing four games because of a back injury.",
+      "url": "https://www.espn.com/nba/story/_/id/50895606/tyler-herro-back-returns-bucks-starting-lineup-magic",
+      "publishedAt": "2026-12-27T23:47:02+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764803_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Milwaukee Bucks",
+        "Tyler Herro"
+      ]
+    },
+    {
+      "id": "50895377",
+      "title": "Jenkins: Terminating Gary Trent Jr.'s contract was 'best decision' for Bucks",
+      "summary": "Speaking before a game against the Magic in Orlando, Milwaukee coach Taylor Jenkins said that the organization's decision to terminate the contract of Gary Trent Jr. was in the best interests of the team and that the Bucks \"wish him all the best.\"",
+      "url": "https://www.espn.com/nba/story/_/id/50895377/releasing-trent-best-interests-bucks-jenkins-says",
+      "publishedAt": "2026-12-27T23:44:58+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764779_600x600_1-1.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Milwaukee Bucks",
+        "Portland Trail Blazers"
+      ]
+    },
+    {
+      "id": "50895374",
+      "title": "76ers rule out LeBron James (lower back) vs. Clippers",
+      "summary": "LeBron James was ruled out for Sunday night's game at the Clippers as the 76ers continue to manage his lower back issues.",
+      "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
+      "publishedAt": "2026-12-27T23:35:36+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1024/r1735508_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "news",
+        "NBA",
+        "Philadelphia 76ers",
+        "LeBron James",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50895411",
+      "title": "Oklahoma City Thunder vs. Houston Rockets: Game Highlights",
+      "summary": "Oklahoma City Thunder vs. Houston Rockets: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50895411/game-highlights",
+      "publishedAt": "2026-12-27T23:16:16+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/1fb2d79f-73a6-4387-bd4e-b48e318ee1de/1fb2d79f-73a6-4387-bd4e-b48e318ee1de.jpg",
+      "author": "",
+      "categories": [
+        "Houston Rockets",
+        "Jared McCain",
+        "Oklahoma City Thunder",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "Alperen Sengun",
+        "Nikola Topic",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Oklahoma City Thunder @ Houston Rockets"
+      ]
+    },
+    {
+      "id": "50888189",
+      "title": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+      "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls.",
+      "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
+      "publishedAt": "2026-12-27T20:07:57+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764490_600x400_3-2.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "NBA",
+        "Detroit Pistons",
+        "John Collins",
+        "news",
+        "Jamal Collier"
+      ]
+    },
     {
       "id": "50892707",
       "title": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
@@ -83,22 +199,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Memphis Grizzlies @ LA Clippers"
-      ]
-    },
-    {
-      "id": "50888189",
-      "title": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
-      "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday.",
-      "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
-      "publishedAt": "2026-12-27T04:31:40+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764490_600x400_3-2.jpg",
-      "author": "Jamal Collier",
-      "categories": [
-        "NBA",
-        "Detroit Pistons",
-        "John Collins",
-        "news",
-        "Jamal Collier"
       ]
     },
     {
@@ -366,24 +466,6 @@
       ]
     },
     {
-      "id": "50881751",
-      "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel",
-      "summary": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper.",
-      "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-      "publishedAt": "2026-12-26T06:38:31+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764238_600x400_3-2.jpg",
-      "author": "Dave McMenamin",
-      "categories": [
-        "news",
-        "NBA",
-        "Philadelphia 76ers",
-        "Los Angeles Lakers",
-        "LeBron James",
-        "Bronny James",
-        "Dave McMenamin"
-      ]
-    },
-    {
       "id": "50882467",
       "title": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
       "summary": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
@@ -404,8 +486,7 @@
         "SC4U  - Eligible",
         "fantasy",
         "nba highlight",
-        "Fantasy NBA",
-        "Denver Nuggets @ Golden State Warriors"
+        "Fantasy NBA"
       ]
     },
     {
@@ -442,116 +523,6 @@
         "Los Angeles Lakers",
         "LeBron James",
         "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50881900",
-      "title": "Oklahoma City Thunder vs. Minnesota Timberwolves: Game Highlights",
-      "summary": "Oklahoma City Thunder vs. Minnesota Timberwolves: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50881900/game-highlights",
-      "publishedAt": "2026-12-26T03:49:27+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f53b9d5f-5e95-4a68-9118-4947cc83e7f9/f53b9d5f-5e95-4a68-9118-4947cc83e7f9.jpg",
-      "author": "",
-      "categories": [
-        "Minnesota Timberwolves",
-        "Jared McCain",
-        "Oklahoma City Thunder",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Jaden McDaniels",
-        "Donte DiVincenzo",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "Shai Gilgeous-Alexander",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Oklahoma City Thunder @ Minnesota Timberwolves"
-      ]
-    },
-    {
-      "id": "50875854",
-      "title": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals",
-      "summary": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
-      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion",
-      "publishedAt": "2026-12-26T03:35:53+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764152_1296x729_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "New York Knicks",
-        "San Antonio Spurs",
-        "Miami Heat",
-        "Boston Celtics",
-        "Los Angeles Lakers",
-        "Philadelphia 76ers",
-        "Minnesota Timberwolves",
-        "Oklahoma City Thunder",
-        "Denver Nuggets",
-        "Golden State Warriors",
-        "LeBron James",
-        "Victor Wembanyama",
-        "Karl-Anthony Towns",
-        "ESPN Staff Profile"
-      ]
-    },
-    {
-      "id": "50881227",
-      "title": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-      "summary": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50881227/game-highlights",
-      "publishedAt": "2026-12-26T01:25:22+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/f8a60afa-dbc6-49f4-870f-c544fa383051/f8a60afa-dbc6-49f4-870f-c544fa383051.jpg",
-      "author": "",
-      "categories": [
-        "Philadelphia 76ers",
-        "Los Angeles Lakers",
-        "SC4U - Full Highlight",
-        "NBA",
-        "LeBron James",
-        "VJ Edgecombe",
-        "SC4U  - Eligible",
-        "Tyrese Maxey",
-        "4 Star Rating",
-        "Quentin Grimes",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Philadelphia 76ers @ Los Angeles Lakers"
-      ]
-    },
-    {
-      "id": "50880974",
-      "title": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-      "summary": "LeBron 'ultra proud' of Bronny after Christmas showdown",
-      "url": "https://www.espn.com/video/clip/_/id/50880974/lebron-ultra-proud-bronny-christmas-showdown",
-      "publishedAt": "2026-12-26T01:04:21+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_195407829_3806161/ss_20261225_195407829_3806161.jpg",
-      "author": "",
-      "categories": [
-        "Philadelphia 76ers",
-        "Los Angeles Lakers",
-        "2 Star Rating",
-        "NBA",
-        "LeBron James",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Philadelphia 76ers @ Los Angeles Lakers"
-      ]
-    },
-    {
-      "id": "50880469",
-      "title": "Shaq shoved into Christmas tree twice during holiday hijinks",
-      "summary": "Shaq shoved into Christmas tree twice during holiday hijinks",
-      "url": "https://www.espn.com/video/clip/_/id/50880469/shaq-shoved-christmas-tree-twice-holiday-hijinks",
-      "publishedAt": "2026-12-25T23:49:22+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_183724675_38061121123/ss_20261225_183724675_38061121123.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Inside the NBA",
-        "Verts - Exclude Content"
       ]
     }
   ]
