@@ -1,8 +1,369 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-29T17:15:35.835445+00:00",
+  "updatedAt": "2026-12-29T23:37:35.608501+00:00",
   "articles": [
+    {
+      "id": "50913113",
+      "title": "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+      "summary": "The Spurs' Victor Wembanyama is the early vote leader for the NBA All-Star Game in the Western Conference, while Miami's Giannis Antetokounmpo tops the East.",
+      "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote",
+      "publishedAt": "2026-12-29T22:57:23+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755792_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Victor Wembanyama",
+        "Giannis Antetokounmpo",
+        "San Antonio Spurs",
+        "Miami Heat",
+        "Luka Doncic",
+        "Los Angeles Lakers",
+        "Stephen Curry",
+        "Golden State Warriors",
+        "Cooper Flagg",
+        "Dallas Mavericks",
+        "Shai Gilgeous-Alexander",
+        "Oklahoma City Thunder",
+        "Jayson Tatum",
+        "Boston Celtics",
+        "Scottie Barnes",
+        "Toronto Raptors",
+        "Jalen Brunson",
+        "New York Knicks",
+        "LeBron James",
+        "Philadelphia 76ers",
+        "news"
+      ]
+    },
+    {
+      "id": "50913274",
+      "title": "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+      "summary": "Jaylen Brown is out for the 76ers' Tuesday night game in Sacramento for left hamstring management. Philadelphia plays again Wednesday in Phoenix.",
+      "url": "https://www.espn.com/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings",
+      "publishedAt": "2026-12-29T22:09:23+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765392_1296x729_16-9.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "news",
+        "Jaylen Brown",
+        "LeBron James",
+        "Joel Embiid",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50911589",
+      "title": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions",
+      "summary": "Anthony Davis is headed to Golden State, and Draymond Green is headed to Washington. Are the Warriors much improved? Our experts weigh in.",
+      "url": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
+      "publishedAt": "2026-12-29T21:47:41+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765320_608x342_16-9.jpg",
+      "author": "NBA Insiders",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "Washington Wizards",
+        "Draymond Green",
+        "Anthony Davis",
+        "Moses Moody",
+        "Jimmy Butler III",
+        "Stephen Curry",
+        "NBA Insiders"
+      ]
+    },
+    {
+      "id": "50910604",
+      "title": "Fantasy basketball notebook: Karabell on Towns, Gobert and others",
+      "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50910604/fantasy-basketball-trends-nba-2026-2027",
+      "publishedAt": "2026-12-29T21:43:04+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765275_1296x729_16-9.jpg",
+      "author": "Eric Karabell",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Collin Murray-Boyles",
+        "Dejounte Murray",
+        "Rudy Gobert",
+        "Joel Embiid",
+        "Baba Miller",
+        "Eric Karabell"
+      ]
+    },
+    {
+      "id": "50910736",
+      "title": "Fantasy adds, NBA bets to make for Tuesday: Flagg looks to add to historic run",
+      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50910736/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-29T21:34:17+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765277_1296x729_16-9.jpg",
+      "author": "Eric Moody",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Toumani Camara",
+        "Jalen Suggs",
+        "Tobias Harris",
+        "Brook Lopez",
+        "Tari Eason",
+        "Robert Williams III"
+      ]
+    },
+    {
+      "id": "50911857",
+      "title": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
+      "summary": "The NBA wasn't done delivering surprises in 2026, and its latest blockbuster trade had athletes buzzing.",
+      "url": "https://www.espn.com/nba/story/_/id/50911857/anthony-davis-draymond-green-warriors-wizards-reaction",
+      "publishedAt": "2026-12-29T21:33:22+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_1296x729_16-9.jpg",
+      "author": "Kalan Hooks",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "Draymond Green",
+        "Washington Wizards",
+        "Anthony Davis",
+        "Kalan Hooks"
+      ]
+    },
+    {
+      "id": "50912385",
+      "title": "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?",
+      "summary": "Andre Snellings breaks down the many ways Anthony Davis' trade to Golden State will impact fantasy hoops.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50912385/fantasy-basketball-anthony-davis-trade-reaction",
+      "publishedAt": "2026-12-29T21:26:19+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765357_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Anthony Davis",
+        "Yaxel Lendeborg",
+        "Andre Snellings"
+      ]
+    },
+    {
+      "id": "50423627",
+      "title": "2026-27 NBA trade grades: Anthony Davis, Aaron Gordon and more",
+      "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn.",
+      "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+      "publishedAt": "2026-12-29T21:04:17+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761048_608x342_16-9.jpg",
+      "author": "Zach Kram",
+      "categories": [
+        "NBA",
+        "nba trade deadline",
+        "Oklahoma City Thunder",
+        "Sacramento Kings",
+        "New Orleans Pelicans",
+        "Phoenix Suns",
+        "Denver Nuggets",
+        "LA Clippers",
+        "Rui Hachimura",
+        "Derrick Jones Jr",
+        "Kris Dunn",
+        "Jalen Green",
+        "Dejounte Murray",
+        "Golden State Warriors",
+        "Washington Wizards",
+        "Draymond Green",
+        "Anthony Davis",
+        "Moses Moody",
+        "Kristaps Porzingis",
+        "Zach Kram"
+      ]
+    },
+    {
+      "id": "50911526",
+      "title": "Shams breaks down massive blockbuster that sends AD to Warriors",
+      "summary": "Shams breaks down massive blockbuster that sends AD to Warriors",
+      "url": "https://www.espn.com/video/clip/_/id/50911526/shams-breaks-massive-blockbuster-sends-ad-warriors",
+      "publishedAt": "2026-12-29T20:52:58+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/ss_20261229_135037616_3809481835/ss_20261229_135037616_3809481835.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Washington Wizards",
+        "Golden State Warriors",
+        "Anthony Davis",
+        "Verts - Exclude Content",
+        "The Pat McAfee Show",
+        "Shams Charania"
+      ]
+    },
+    {
+      "id": "50911348",
+      "title": "NBA trade grades: Davis to Warriors, Green to Wizards",
+      "summary": "Breaking down the stunning blockbuster that sent Anthony Davis to the Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-rounder.",
+      "url": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
+      "publishedAt": "2026-12-29T20:51:51+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765307_608x342_16-9.jpg",
+      "author": "Zach Kram",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "Washington Wizards",
+        "Anthony Davis",
+        "Draymond Green",
+        "Moses Moody",
+        "Kristaps Porzingis",
+        "Zach Kram"
+      ]
+    },
+    {
+      "id": "50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "publishedAt": "2026-12-29T20:33:32+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1015/r1731334_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "daily",
+        "nba free agency",
+        "news - frontpage",
+        "nba trade deadline",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50911368",
+      "title": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
+      "summary": "The Warriors have acquired Anthony Davis in a blockbuster deal that sends Draymond Green to the Wizards, sources told ESPN's Shams Charania.",
+      "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+      "publishedAt": "2026-12-29T20:30:24+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_1296x729_16-9.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "news",
+        "Washington Wizards",
+        "Anthony Davis",
+        "Draymond Green",
+        "Kristaps Porzingis",
+        "Moses Moody",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50912452",
+      "title": "Hornets PG White to miss at least 2 weeks with groin strain",
+      "summary": "Hornets point guard Coby White will miss at least two weeks with a left groin strain that occurred in last week's game against Orlando.",
+      "url": "https://www.espn.com/nba/story/_/id/50912452/hornets-pg-white-miss-least-2-weeks-groin-strain",
+      "publishedAt": "2026-12-29T20:24:29+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0615/r1673749_600x400_3-2.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Charlotte Hornets",
+        "Coby White",
+        "news"
+      ]
+    },
+    {
+      "id": "28925920",
+      "title": "Draymond Green latest among athletes to suit up far from where they became stars",
+      "summary": "Draymond Green wearing a uniform other than the Warriors' doesn't feel quite right. It wouldn't be the first time.",
+      "url": "https://www.espn.com/nfl/story/_/id/28925920/nba-nhl-nfl-wnba-stars-left-iconic-teams",
+      "publishedAt": "2026-12-29T19:44:49+00:00",
+      "image": "https://a.espncdn.com/photo/2024/0115/r1277669_1296x729_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "list",
+        "NFL",
+        "MLB",
+        "NBA",
+        "NHL",
+        "English Premier League",
+        "Tom Brady",
+        "Brett Favre",
+        "Michael Jordan",
+        "Tony Parker",
+        "Martin Brodeur",
+        "Russell Wilson",
+        "Denver Broncos",
+        "Seattle Seahawks",
+        "Aaron Rodgers",
+        "New York Jets",
+        "Green Bay Packers",
+        "Portland Trail Blazers",
+        "Damian Lillard",
+        "Atlanta Falcons",
+        "New England Patriots",
+        "Klay Thompson",
+        "Golden State Warriors",
+        "Pittsburgh Steelers",
+        "Giannis Antetokounmpo",
+        "Draymond Green",
+        "Washington Wizards",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "43671482",
+      "title": "Anthony Davis-Draymond Green trade leads list of surprising NBA deals",
+      "summary": "The NBA has seen its fair share of shocking trades this century -- the latest being Anthony Davis to the Warriors.",
+      "url": "https://www.espn.com/nba/story/_/id/43671482/most-surprising-shocking-unexpected-nba-trades-2000",
+      "publishedAt": "2026-12-29T19:35:24+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756606_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "Los Angeles Lakers",
+        "Luka Doncic",
+        "Dallas Mavericks",
+        "daily",
+        "culture",
+        "nba trade deadline",
+        "Washington Wizards",
+        "Anthony Davis",
+        "Golden State Warriors",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50433531",
+      "title": "NBA trade tracker: Every deal of the 2026-27 season",
+      "summary": "Here's every trade of the 2026-27 season ahead of the Feb. 11 trade deadline.",
+      "url": "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
+      "publishedAt": "2026-12-29T18:38:49+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_608x342_16-9.jpg",
+      "author": "ESPN",
+      "categories": [
+        "NBA",
+        "nba trade deadline"
+      ]
+    },
+    {
+      "id": "50911182",
+      "title": "Blazers' Damian Lillard to return after missing time due to blood clot concern",
+      "summary": "Blazers guard Damian Lillard is expected to return Tuesday vs. the Nets after missing 14 games for an issue with his right calf that caused blood clot concerns.",
+      "url": "https://www.espn.com/nba/story/_/id/50911182/blazers-damian-lillard-blood-clot-concern-cleared-play",
+      "publishedAt": "2026-12-29T18:32:03+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1120/r1748447_1296x729_16-9.jpg",
+      "author": "Tim MacMahon",
+      "categories": [
+        "NBA",
+        "Portland Trail Blazers",
+        "Damian Lillard",
+        "news",
+        "Tim MacMahon"
+      ]
+    },
     {
       "id": "50685952",
       "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
@@ -273,22 +634,6 @@
       ]
     },
     {
-      "id": "50898164",
-      "title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
-      "summary": "Warriors star Stephen Curry will get an MRI on his hyperextended right knee and sit out at least Monday's game in Phoenix.",
-      "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee",
-      "publishedAt": "2026-12-28T20:41:48+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764879_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Golden State Warriors",
-        "Stephen Curry",
-        "Anthony Slater"
-      ]
-    },
-    {
       "id": "50902209",
       "title": "Risers and fallers: Nikola Vucevic back on radar, Amen Thompson taking step back",
       "summary": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.",
@@ -309,23 +654,6 @@
         "Nikola Vucevic",
         "Tari Eason",
         "Steve Alexander"
-      ]
-    },
-    {
-      "id": "50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "publishedAt": "2026-12-28T19:33:03+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1015/r1731334_608x342_16-9.jpg",
-      "author": "ESPN staff",
-      "categories": [
-        "NBA",
-        "daily",
-        "nba free agency",
-        "news - frontpage",
-        "nba trade deadline",
-        "ESPN Staff Profile"
       ]
     },
     {
@@ -407,135 +735,6 @@
         "Tyrese Maxey",
         "Joel Embiid",
         "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50898395",
-      "title": "Warriors' Draymond Green admits 'awful' play of late, vows to fix it",
-      "summary": "While admitting to what he has twice described as \"awful\" play recently, Warriors forward Draymond Green vowed to correct it in time to make a larger impact before his team's season flounders.",
-      "url": "https://www.espn.com/nba/story/_/id/50898395/warriors-draymond-green-admits-awful-play-urges-updated-discourse-fix-it",
-      "publishedAt": "2026-12-28T07:42:59+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764887_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "Draymond Green",
-        "NBA",
-        "Golden State Warriors",
-        "Anthony Slater"
-      ]
-    },
-    {
-      "id": "50898420",
-      "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
-      "summary": "After the Los Angeles Lakers suffered their worst loss of the season on Christmas, Austin Reaves endured a sleepless night due to an illness, but he was able to shed it in time to help his club orchestrate Sunday's 110-98 win over the Memphis Grizzlies.",
-      "url": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies",
-      "publishedAt": "2026-12-28T07:09:03+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764885_600x600_1-1.jpg",
-      "author": "Ben Golliver",
-      "categories": [
-        "news",
-        "NBA",
-        "Los Angeles Lakers",
-        "Memphis Grizzlies",
-        "Austin Reaves",
-        "Ben Golliver"
-      ]
-    },
-    {
-      "id": "50897911",
-      "title": "Memphis Grizzlies vs. Los Angeles Lakers: Game Highlights",
-      "summary": "Memphis Grizzlies vs. Los Angeles Lakers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50897911/game-highlights",
-      "publishedAt": "2026-12-28T04:45:20+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/e5371934-5b56-4a65-b81e-c431b695dc27/e5371934-5b56-4a65-b81e-c431b695dc27.jpg",
-      "author": "",
-      "categories": [
-        "Los Angeles Lakers",
-        "Isaiah Stewart",
-        "SC4U - Full Highlight",
-        "Memphis Grizzlies",
-        "Austin Reaves",
-        "Ziaire Williams",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Cam Spencer",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Memphis Grizzlies @ Los Angeles Lakers"
-      ]
-    },
-    {
-      "id": "50897904",
-      "title": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-      "summary": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50897904/game-highlights",
-      "publishedAt": "2026-12-28T04:45:14+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/6383056e-679c-4cbe-9046-cdc4f40fce6e/6383056e-679c-4cbe-9046-cdc4f40fce6e.jpg",
-      "author": "",
-      "categories": [
-        "Philadelphia 76ers",
-        "Adem Bona",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Brook Lopez",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Tyrese Maxey",
-        "LA Clippers",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Philadelphia 76ers @ LA Clippers"
-      ]
-    },
-    {
-      "id": "50897786",
-      "title": "Minnesota Timberwolves vs. Golden State Warriors: Game Highlights",
-      "summary": "Minnesota Timberwolves vs. Golden State Warriors: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50897786/game-highlights",
-      "publishedAt": "2026-12-28T04:13:22+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/bb0f7110-e596-48aa-91d0-20f06a50b76a/bb0f7110-e596-48aa-91d0-20f06a50b76a.jpg",
-      "author": "",
-      "categories": [
-        "Minnesota Timberwolves",
-        "Yaxel Lendeborg",
-        "SC4U - Full Highlight",
-        "Golden State Warriors",
-        "NBA",
-        "Jaden McDaniels",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Ayo Dosunmu",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Minnesota Timberwolves @ Golden State Warriors"
-      ]
-    },
-    {
-      "id": "50897749",
-      "title": "Indiana Pacers vs. Denver Nuggets: Game Highlights",
-      "summary": "Indiana Pacers vs. Denver Nuggets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50897749/game-highlights",
-      "publishedAt": "2026-12-28T04:10:00+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/929ab948-9a8c-4bcc-a666-9ee6dcd7cde1/929ab948-9a8c-4bcc-a666-9ee6dcd7cde1.jpg",
-      "author": "",
-      "categories": [
-        "Jamal Murray",
-        "Denver Nuggets",
-        "Indiana Pacers",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Jay Huff",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Indiana Pacers @ Denver Nuggets"
       ]
     }
   ]
