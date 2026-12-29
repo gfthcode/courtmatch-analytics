@@ -1,8 +1,113 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-29T07:05:55.244292+00:00",
+  "updatedAt": "2026-12-29T17:15:35.835445+00:00",
   "articles": [
+    {
+      "id": "50685952",
+      "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+      "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details.",
+      "url": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
+      "publishedAt": "2026-12-29T14:29:35+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1215/r1760282_608x342_16-9.jpg",
+      "author": "ESPN staff",
+      "categories": [
+        "NBA",
+        "NBA Draft",
+        "nba trade deadline",
+        "Sacramento Kings",
+        "New Orleans Pelicans",
+        "Washington Wizards",
+        "Charlotte Hornets",
+        "Chicago Bulls",
+        "Oklahoma City Thunder",
+        "Houston Rockets",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50909063",
+      "title": "Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line",
+      "summary": "Rudy Gobert was on the verge of his 1st career NBA 3-pointer, but his shot went in the books as a 2-pointer in the Timberwolves' 113-101 win over the Nuggets.",
+      "url": "https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line",
+      "publishedAt": "2026-12-29T14:17:05+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765229_1296x729_16-9.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Minnesota Timberwolves",
+        "Rudy Gobert",
+        "news"
+      ]
+    },
+    {
+      "id": "50900926",
+      "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+      "summary": "Let's evaluate the NBA's MVP race, tiering eight stars based on where they stand heading into the new year. Are Luka and Wemby separating themselves?",
+      "url": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis",
+      "publishedAt": "2026-12-29T13:53:46+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1228/guide_to_mvp_race_608x342.png",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "NBA",
+        "Luka Doncic",
+        "Victor Wembanyama",
+        "Giannis Antetokounmpo",
+        "Miami Heat",
+        "Jayson Tatum",
+        "Boston Celtics",
+        "San Antonio Spurs",
+        "Los Angeles Lakers",
+        "Cooper Flagg",
+        "Dallas Mavericks",
+        "Nikola Jokic",
+        "Shai Gilgeous-Alexander",
+        "Oklahoma City Thunder",
+        "Denver Nuggets",
+        "Alperen Sengun",
+        "Houston Rockets",
+        "Vincent Goodwill"
+      ]
+    },
+    {
+      "id": "50859868",
+      "title": "What's wrong with the Knicks? Could they make a trade? Answering big questions",
+      "summary": "The Knicks have started 16-16 and struggled on both ends of the court. Do they have any flexibility to improve before the trade deadline?",
+      "url": "https://www.espn.com/nba/story/_/id/50859868/knicks-biggest-questions-roster-trades",
+      "publishedAt": "2026-12-29T12:00:42+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1765018_608x342_16-9.jpg",
+      "author": "NBA Insiders",
+      "categories": [
+        "NBA",
+        "New York Knicks",
+        "Jalen Brunson",
+        "Karl-Anthony Towns",
+        "Mikal Bridges",
+        "Josh Hart",
+        "Tyler Kolek",
+        "OG Anunoby",
+        "Jose Alvarado",
+        "Landry Shamet",
+        "NBA Insiders"
+      ]
+    },
+    {
+      "id": "50907446",
+      "title": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
+      "summary": "",
+      "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom",
+      "publishedAt": "2026-12-29T07:31:10+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
+      "author": "Colin Udoh",
+      "categories": [
+        "Soccer",
+        "Nigeria",
+        "Moses Usor",
+        "Charles Bassey",
+        "NBA",
+        "Olympics"
+      ]
+    },
     {
       "id": "50907322",
       "title": "WNBA legend Chiney Ogwumike helps open Nigeria's first girls' basketball facility",
@@ -338,23 +443,6 @@
       ]
     },
     {
-      "id": "50897619",
-      "title": "Wolves' Jonathan Kuminga exits vs. former team with shoulder injury",
-      "summary": "Timberwolves wing Jonathan Kuminga injured his right shoulder in the third quarter of Sunday's game vs. Golden State and was later ruled out.",
-      "url": "https://www.espn.com/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury",
-      "publishedAt": "2026-12-28T06:36:34+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764869_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Minnesota Timberwolves",
-        "Jonathan Kuminga",
-        "Golden State Warriors",
-        "Anthony Slater"
-      ]
-    },
-    {
       "id": "50897911",
       "title": "Memphis Grizzlies vs. Los Angeles Lakers: Game Highlights",
       "summary": "Memphis Grizzlies vs. Los Angeles Lakers: Game Highlights",
@@ -448,47 +536,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Indiana Pacers @ Denver Nuggets"
-      ]
-    },
-    {
-      "id": "50896392",
-      "title": "Jarrett Allen turns back the clock with Chuck Taylor All Stars",
-      "summary": "In a clever play on All-Star voting, the Cavaliers center brought a classic sneaker back to the NBA hardwood.",
-      "url": "https://www.espn.com/nba/story/_/id/50896392/jarrett-allen-converse-chuck-taylor-nba-all-stars",
-      "publishedAt": "2026-12-28T03:30:37+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764836_608x342_16-9.jpg",
-      "author": "Anthony Gharib",
-      "categories": [
-        "NBA",
-        "Cleveland Cavaliers",
-        "Jarrett Allen",
-        "Anthony Gharib"
-      ]
-    },
-    {
-      "id": "50897312",
-      "title": "Portland Trail Blazers vs. Detroit Pistons: Game Highlights",
-      "summary": "Portland Trail Blazers vs. Detroit Pistons: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50897312/game-highlights",
-      "publishedAt": "2026-12-28T02:46:31+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/91bc0f92-e0c4-480c-95c6-cb0e0b528ee1/91bc0f92-e0c4-480c-95c6-cb0e0b528ee1.jpg",
-      "author": "",
-      "categories": [
-        "Ja Morant",
-        "Portland Trail Blazers",
-        "Paul Reed",
-        "Detroit Pistons",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Kevin Huerter",
-        "Jrue Holiday",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Toumani Camara",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Portland Trail Blazers @ Detroit Pistons"
       ]
     }
   ]
