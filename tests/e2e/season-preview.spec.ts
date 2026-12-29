@@ -357,3 +357,51 @@ test('ranking sources and sample notes use the full phone width in both language
       el.children[1].getBoundingClientRect().top)).toBe(true);
   }
 });
+
+test('Agent leaves the phone ranking slider and all five navigation targets usable', async ({page}) => {
+  for (const lang of ['en', 'zh']) {
+    await page.addInitScript(locale => localStorage.setItem('cm-language', locale), lang);
+    await page.goto('rankings/');
+    const slider = page.locator('input.possessions-slider').first();
+    const agent = page.locator('button.scout-launcher');
+    await expect(slider).toBeVisible();
+    await expect(page.locator('html')).toHaveAttribute('lang', new RegExp('^' + lang));
+    for (const width of [320, 390, 800]) {
+      await page.setViewportSize({width, height:844});
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await expect(page.locator('.bottom-nav a')).toHaveCount(5);
+      await expect.poll(() => page.evaluate(() => {
+        const nav = document.querySelector('.bottom-nav')!.getBoundingClientRect();
+        const button = document.querySelector('button.scout-launcher')!.getBoundingClientRect();
+        const links = Array.from(document.querySelectorAll('.bottom-nav a'));
+        const visible = links.every(a => {
+          const rect = a.getBoundingClientRect();
+          return rect.width >= 44 && rect.right <= button.left && a.scrollWidth <= a.clientWidth;
+        });
+        return visible && button.width >= 44 && button.height >= 44 && button.top >= nav.top &&
+          button.right <= innerWidth && button.bottom <= innerHeight && document.documentElement.scrollWidth <= innerWidth;
+      })).toBe(true);
+      if (width === 390) {
+        const hit = await slider.evaluate(el => {
+          const r = el.getBoundingClientRect();
+          return [.1, .5, .85].every(x => document.elementFromPoint(r.x + r.width * x, r.y + r.height / 2) === el);
+        });
+        expect(hit).toBe(true);
+        const box = (await slider.boundingBox())!;
+        const before = await slider.inputValue();
+        await page.mouse.click(box.x + box.width * .85, box.y + box.height / 2);
+        await expect(slider).not.toHaveValue(before);
+        await expect(page).toHaveURL(/minPossessions=/);
+        await expect(page.locator('#scout-question')).toHaveCount(0);
+      }
+    }
+    await page.setViewportSize({width:390,height:844});
+    await agent.click();
+    await expect(page.locator('#scout-question')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(page.locator('#scout-question')).not.toBeVisible();
+    await page.setViewportSize({width:1360, height:900});
+    await expect(page.locator('.bottom-nav')).toBeHidden();
+    await expect(agent.locator('span')).toBeVisible();
+  }
+});

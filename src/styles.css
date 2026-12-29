@@ -86,3 +86,29 @@ body{background:var(--bg)!important}
   .data-method-note small { grid-column: 1; }
   .data-method-note a { text-decoration: underline; text-underline-offset: 3px; }
 }
+
+/* Dock the assistant beside the five mobile tabs so it cannot intercept the sample slider. */
+@media (max-width: 800px) {
+  body:has(main .possessions-slider) .bottom-nav {
+    box-sizing: border-box;
+    min-height: calc(54px + env(safe-area-inset-bottom, 0px));
+    padding: 0 58px env(safe-area-inset-bottom, 0px) 2px;
+  }
+  body:has(main .possessions-slider) .bottom-nav a {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-inline: 0;
+  }
+  body:has(main .possessions-slider) button.scout-launcher {
+    box-sizing: border-box;
+    right: 7px;
+    bottom: calc(5px + env(safe-area-inset-bottom, 0px));
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    justify-content: center;
+    box-shadow: none;
+    transform: none;
+  }
+  body:has(main .possessions-slider) button.scout-launcher span { display: none; }
+}
