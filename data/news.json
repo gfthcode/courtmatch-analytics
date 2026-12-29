@@ -1,8 +1,156 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-28T22:27:29.999439+00:00",
+  "updatedAt": "2026-12-29T07:05:55.244292+00:00",
   "articles": [
+    {
+      "id": "50907322",
+      "title": "WNBA legend Chiney Ogwumike helps open Nigeria's first girls' basketball facility",
+      "summary": "Former WNBA star Chiney Ogwumike says she is continuing a family tradition of giving back to her community with the unveiling of Nigeria's first basketball facility dedicated to girls.",
+      "url": "https://www.espn.com/espn/story/_/id/50907322/wnba-legend-chiney-ogwumike-helps-open-nigeria-first-girls-basketball-facility",
+      "publishedAt": "2026-12-29T06:57:36+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765186_968x545_16-9.png",
+      "author": "Colin Udoh",
+      "categories": [
+        "WNBA",
+        "Chiney Ogwumike",
+        "FIBA",
+        "NBA",
+        "espnw",
+        "espnw - sports",
+        "espnw sport"
+      ]
+    },
+    {
+      "id": "50907181",
+      "title": "Minnesota Timberwolves vs. Denver Nuggets: Game Highlights",
+      "summary": "Minnesota Timberwolves vs. Denver Nuggets: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50907181/game-highlights",
+      "publishedAt": "2026-12-29T06:12:34+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1229/3c162f5a-3e4a-42ca-970d-a6c8676a48b6/3c162f5a-3e4a-42ca-970d-a6c8676a48b6.jpg",
+      "author": "",
+      "categories": [
+        "Jamal Murray",
+        "Rudy Gobert",
+        "Minnesota Timberwolves",
+        "Denver Nuggets",
+        "NBA",
+        "Jaden McDaniels",
+        "Nikola Jokic",
+        "Donte DiVincenzo",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "SC4U - Full Highlight",
+        "SC4U  - Eligible",
+        "Minnesota Timberwolves @ Denver Nuggets"
+      ]
+    },
+    {
+      "id": "50906759",
+      "title": "Golden State Warriors vs. Phoenix Suns: Game Highlights",
+      "summary": "Golden State Warriors vs. Phoenix Suns: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50906759/game-highlights",
+      "publishedAt": "2026-12-29T04:59:45+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1229/3a5f30aa-720a-4af1-bfb2-89d2fd30a417/3a5f30aa-720a-4af1-bfb2-89d2fd30a417.jpg",
+      "author": "",
+      "categories": [
+        "Ryan Dunn",
+        "Phoenix Suns",
+        "SC4U - Full Highlight",
+        "Golden State Warriors",
+        "Brandon Williams",
+        "NBA",
+        "SC4U  - Eligible",
+        "Devin Booker",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Golden State Warriors @ Phoenix Suns"
+      ]
+    },
+    {
+      "id": "50906364",
+      "title": "Cleveland Cavaliers vs. Boston Celtics: Game Highlights",
+      "summary": "Cleveland Cavaliers vs. Boston Celtics: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50906364/game-highlights",
+      "publishedAt": "2026-12-29T04:06:46+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1229/c21f7a5c-772e-4810-83cb-946eb05fac88/c21f7a5c-772e-4810-83cb-946eb05fac88.jpg",
+      "author": "",
+      "categories": [
+        "Paul George",
+        "Donovan Mitchell",
+        "Boston Celtics",
+        "Evan Mobley",
+        "SC4U - Full Highlight",
+        "Cleveland Cavaliers",
+        "NBA",
+        "SC4U  - Eligible",
+        "Payton Pritchard",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Cleveland Cavaliers @ Boston Celtics"
+      ]
+    },
+    {
+      "id": "50906150",
+      "title": "New Orleans Pelicans vs. Toronto Raptors: Game Highlights",
+      "summary": "New Orleans Pelicans vs. Toronto Raptors: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50906150/game-highlights",
+      "publishedAt": "2026-12-29T03:15:01+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1229/a36eb0bd-c286-424b-a21e-7b3d9b5ca9af/a36eb0bd-c286-424b-a21e-7b3d9b5ca9af.jpg",
+      "author": "",
+      "categories": [
+        "Saddiq Bey",
+        "Toronto Raptors",
+        "RJ Barrett",
+        "SC4U - Full Highlight",
+        "NBA",
+        "Collin Murray-Boyles",
+        "SC4U  - Eligible",
+        "New Orleans Pelicans",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "New Orleans Pelicans @ Toronto Raptors"
+      ]
+    },
+    {
+      "id": "50902680",
+      "title": "Nuggets grant veteran DeMar DeRozan his release",
+      "summary": "The Nuggets granted veteran wing DeMar DeRozan his release on Monday, ending the partnership less than halfway through DeRozan's lone season in Denver.",
+      "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
+      "publishedAt": "2026-12-29T02:45:00+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763363_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "news",
+        "NBA",
+        "Denver Nuggets",
+        "DeMar DeRozan",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50905088",
+      "title": "Warriors' Stephen Curry day-to-day with right knee bone bruise",
+      "summary": "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.",
+      "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise",
+      "publishedAt": "2026-12-29T01:13:51+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765131_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "Stephen Curry",
+        "NBA",
+        "Golden State Warriors",
+        "news",
+        "Anthony Slater"
+      ]
+    },
     {
       "id": "50903491",
       "title": "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
@@ -32,22 +180,6 @@
         "NBA",
         "Golden State Warriors",
         "Stephen Curry",
-        "Anthony Slater"
-      ]
-    },
-    {
-      "id": "50902680",
-      "title": "Sources: Nuggets granting veteran DeMar DeRozan his release",
-      "summary": "The Nuggets are granting veteran wing DeMar DeRozan his release, league sources told ESPN's Shams Charania, ending the partnership less than halfway through DeRozan's lone season in Denver.",
-      "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
-      "publishedAt": "2026-12-28T20:20:47+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763363_600x400_3-2.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "news",
-        "NBA",
-        "Denver Nuggets",
-        "DeMar DeRozan",
         "Anthony Slater"
       ]
     },
@@ -170,20 +302,6 @@
         "Tyrese Maxey",
         "Joel Embiid",
         "Kris Rhim"
-      ]
-    },
-    {
-      "id": "50896265",
-      "title": "Thunder crush Rockets as 17.5-point 'dogs in season's largest upset",
-      "summary": "Jared McCain had 29 points, Nikola Topic scored a career-high 20 and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
-      "url": "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset",
-      "publishedAt": "2026-12-28T08:13:58+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764831_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Houston Rockets",
-        "Oklahoma City Thunder"
       ]
     },
     {
@@ -371,169 +489,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Portland Trail Blazers @ Detroit Pistons"
-      ]
-    },
-    {
-      "id": "50897222",
-      "title": "Atlanta Hawks vs. San Antonio Spurs: Game Highlights",
-      "summary": "Atlanta Hawks vs. San Antonio Spurs: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50897222/game-highlights",
-      "publishedAt": "2026-12-28T02:43:45+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/fbca5ec7-6ac1-4925-8544-3bb0772bfdc8/fbca5ec7-6ac1-4925-8544-3bb0772bfdc8.jpg",
-      "author": "",
-      "categories": [
-        "Dylan Harper",
-        "Tarris Reed Jr",
-        "San Antonio Spurs",
-        "Onyeka Okongwu",
-        "Atlanta Hawks",
-        "Carter Bryant",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Atlanta Hawks @ San Antonio Spurs"
-      ]
-    },
-    {
-      "id": "50895707",
-      "title": "Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
-      "summary": "After the Knicks signed Karl-Anthony Towns to an extension last week, Josh Hart reflected Sunday, \"I could get extended tomorrow, I could get traded tomorrow. The NBA is an interesting place, so you go with it.\"",
-      "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
-      "publishedAt": "2026-12-28T01:53:34+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764802_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
-      "categories": [
-        "news",
-        "NBA",
-        "New York Knicks",
-        "Josh Hart",
-        "Vincent Goodwill"
-      ]
-    },
-    {
-      "id": "50896914",
-      "title": "Brooklyn Nets vs. New York Knicks: Game Highlights",
-      "summary": "Brooklyn Nets vs. New York Knicks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50896914/game-highlights",
-      "publishedAt": "2026-12-28T01:50:00+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/4c42c2dd-ae7c-4bb0-8935-5fd0c02a368a/4c42c2dd-ae7c-4bb0-8935-5fd0c02a368a.jpg",
-      "author": "",
-      "categories": [
-        "OG Anunoby",
-        "Karl-Anthony Towns",
-        "New York Knicks",
-        "Julius Randle",
-        "Jalen Brunson",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Mikal Bridges",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Brooklyn Nets @ New York Knicks"
-      ]
-    },
-    {
-      "id": "50896933",
-      "title": "Charlotte Hornets vs. Miami Heat: Game Highlights",
-      "summary": "Charlotte Hornets vs. Miami Heat: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50896933/game-highlights",
-      "publishedAt": "2026-12-28T01:49:40+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/5299175c-c840-43a4-b20d-130c4f2dcb66/5299175c-c840-43a4-b20d-130c4f2dcb66.jpg",
-      "author": "",
-      "categories": [
-        "Miami Heat",
-        "Giannis Antetokounmpo",
-        "Ryan Conwell",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Bam Adebayo",
-        "Charlotte Hornets",
-        "Brandon Miller",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Charlotte Hornets @ Miami Heat"
-      ]
-    },
-    {
-      "id": "50896827",
-      "title": "Utah Jazz vs. Sacramento Kings: Game Highlights",
-      "summary": "Utah Jazz vs. Sacramento Kings: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50896827/game-highlights",
-      "publishedAt": "2026-12-28T01:42:44+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/c8c46a87-def5-469e-a846-9caba9dc5a1b/c8c46a87-def5-469e-a846-9caba9dc5a1b.jpg",
-      "author": "",
-      "categories": [
-        "Darius Acuff Jr",
-        "Lauri Markkanen",
-        "Ace Bailey",
-        "Utah Jazz",
-        "SC4U - Full Highlight",
-        "Precious Achiuwa",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Utah Jazz @ Sacramento Kings"
-      ]
-    },
-    {
-      "id": "50896801",
-      "title": "Milwaukee Bucks vs. Orlando Magic: Game Highlights",
-      "summary": "Milwaukee Bucks vs. Orlando Magic: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50896801/game-highlights",
-      "publishedAt": "2026-12-28T01:38:54+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/965de650-969f-431a-90cb-5876a6bb53ec/965de650-969f-431a-90cb-5876a6bb53ec.jpg",
-      "author": "",
-      "categories": [
-        "Orlando Magic",
-        "Desmond Bane",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Brayden Burries",
-        "Kel'el Ware",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Anthony Black",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Milwaukee Bucks @ Orlando Magic"
-      ]
-    },
-    {
-      "id": "50896795",
-      "title": "Washington Wizards vs. Cleveland Cavaliers: Game Highlights",
-      "summary": "Washington Wizards vs. Cleveland Cavaliers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50896795/game-highlights",
-      "publishedAt": "2026-12-28T01:35:26+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/da7c6800-8965-419c-8583-7b8cb2a9fa99/da7c6800-8965-419c-8583-7b8cb2a9fa99.jpg",
-      "author": "",
-      "categories": [
-        "Donovan Mitchell",
-        "Washington Wizards",
-        "Trae Young",
-        "Evan Mobley",
-        "SC4U - Full Highlight",
-        "Cleveland Cavaliers",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Washington Wizards @ Cleveland Cavaliers"
       ]
     }
   ]
