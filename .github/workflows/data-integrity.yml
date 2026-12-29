@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
     paths:
+      - 'README.md'
+      - 'courtmatch-home-*.png'
+      - 'public/courtmatch-home-*.png'
       - 'data/**'
       - 'scripts/**'
       - 'index.html'
@@ -13,6 +16,9 @@ on:
       - '.github/workflows/**'
   pull_request:
     paths:
+      - 'README.md'
+      - 'courtmatch-home-*.png'
+      - 'public/courtmatch-home-*.png'
       - 'data/**'
       - 'scripts/**'
       - 'index.html'
@@ -51,6 +57,7 @@ jobs:
             python scripts/build_id_maps.py
             python -m unittest discover -s scripts -p 'test_*.py'
             node --test scripts/*.test.mjs
+            node scripts/project-overview.mjs --check
             node scripts/validate-data.mjs data
             node scripts/validate-game-details.mjs data
             python scripts/validate_pages.py

@@ -9,7 +9,7 @@ import { constants } from 'node:fs';
 const archives = ['players','teams','daily','matchups','player-stats','team-stats','playtypes','team-playtypes'];
 const current = ['nba-schedule-2026-27','game-details-2026-27','season-changes','season-contracts','season-styles','season-teams','season-units','season-wire'];
 const reviewed = ['manifest.json','news.json','mappings/team-id-map.json','mappings/player-id-map.json','reports/player-position-report.json'];
-const assets = ['courtmatch-preview.png','james-brooks-preview.png','jokic-gobert-preview.png'];
+const assets = ['courtmatch-home-2026-27.png','courtmatch-preview.png','james-brooks-preview.png','jokic-gobert-preview.png'];
 
 export function publicFiles(manifest, details) {
   assert(!manifest.isDemo && manifest.league==='NBA' && manifest.provider==='github-json','Expected published NBA catalogue');

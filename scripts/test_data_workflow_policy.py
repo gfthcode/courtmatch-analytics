@@ -9,6 +9,10 @@ class DataWorkflowPolicyTests(unittest.TestCase):
         workflow = (ROOT / ".github/workflows/data-integrity.yml").read_text()
         self.assertIn("pull_request:", workflow)
         self.assertIn("schedule:", workflow)
+        self.assertEqual(workflow.count("      - 'README.md'"), 2)
+        self.assertIn("node --test scripts/*.test.mjs", workflow)
+        self.assertIn("project-overview.mjs --check", workflow)
+        self.assertNotIn("project-overview.mjs --write", workflow)
         self.assertNotIn("workflow_dispatch:", workflow)
         self.assertIn("contents: read", workflow)
         self.assertNotIn("contents: write", workflow)
@@ -31,7 +35,9 @@ class DataWorkflowPolicyTests(unittest.TestCase):
         self.assertNotIn("git add data", workflow)
         self.assertNotIn("git diff --cached --name-only", workflow)
         gates = ["validate-season-preview.mjs data", "assert-live-candidate.mjs data",
-                 "data-release-paths.mjs", "git --literal-pathspecs add",
+                 "data-release-paths.mjs", 'if (( ${#allowed[@]} )); then',
+                 "git diff --exit-code HEAD -- README.md", "project-overview.mjs --write",
+                 "project-overview.mjs --check", "allowed+=(README.md)", "git --literal-pathspecs add",
                  "check-release-scope.mjs --allow", "git commit", "git push"]
         positions = [workflow.index(gate) for gate in gates]
         self.assertEqual(positions, sorted(positions))

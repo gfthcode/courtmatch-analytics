@@ -66,7 +66,7 @@ function escape(value) {
 const restoreScript = `<script>(function(){var u=new URL(location.href),r=u.searchParams.get('__route');if(r&&r.startsWith(${JSON.stringify(base)})&&!r.startsWith('//')){history.replaceState(null,'',r)}})();</script>`;
 for (const [path, title, description] of routes) {
   const url = `${publicUrl}${path ? `${path}/` : ''}`;
-  let html = shell
+  const html = shell
     .replace(/<title>.*?<\/title>/, `<title>${escape(title)}</title>`)
     .replace(/<meta name="description" content="[^"]*"\s*\/?>/, `<meta name="description" content="${escape(description)}">`)
     .replace(/<meta property="og:title" content="[^"]*"\s*\/?>/, `<meta property="og:title" content="${escape(title)}">`)
@@ -74,7 +74,6 @@ for (const [path, title, description] of routes) {
     .replace(/<meta name="twitter:title" content="[^"]*"\s*\/?>/, `<meta name="twitter:title" content="${escape(title)}">`)
     .replace(/<meta name="twitter:description" content="[^"]*"\s*\/?>/, `<meta name="twitter:description" content="${escape(description)}">`)
     .replace('</head>', `<link rel="canonical" href="${url}"><meta property="og:url" content="${url}">${restoreScript}</head>`);
-  html = html.replace(/(<meta property="og:image" content=")[^"]*(")/, `$1${publicUrl}courtmatch-preview.png$2`);
   const folder = resolve(dist, path);
   await mkdir(folder, { recursive: true });
   await writeFile(resolve(folder, 'index.html'), html);

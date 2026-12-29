@@ -111,6 +111,10 @@ export async function writeDuels({ root, dist, base, publicUrl, restoreScript })
 <div><a class="switch" href="${base + pathFor(pair,!en)}" lang="${en ? 'zh-CN' : 'en'}">${t('EN', '中文')}</a>
 <a class="star" href="https://github.com/gfthcode/courtmatch-analytics" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☆</span> ${t('在 GitHub 点 Star', 'Star on GitHub')}</a></div>
 </header>
+<aside class="archive-note">
+  <span>2025–26 · ${t('历史对位', 'Matchup archive')}</span>
+  <a href="${base}">${t('查看当前赛季', 'Open current season')} <span aria-hidden="true">→</span></a>
+</aside>
 <nav aria-label="${t('选择对位', 'Choose a matchup')}">${pairs.map(p =>
   '<a href="' + base + pathFor(p,en) + '"' + (pair === p ? ' aria-current="page"' : '') + '>' +
   (en ? p.en : p.zh).join(' / ') + '</a>').join('')}</nav>

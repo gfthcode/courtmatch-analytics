@@ -30,6 +30,9 @@ button,a { font:inherit; color:inherit; background:none; border:0; cursor:pointe
 button:focus-visible,a:focus-visible,input:focus-visible { outline:3px solid #ffb192; outline-offset:4px }
 button:hover, a:hover { color:var(--orange) }
 header { padding:25px 0; border-bottom:1px solid var(--line) }
+.archive-note { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0 8px; padding-top:6px; color:var(--faint); font-size:clamp(.75rem,2.8vw,.88rem) }
+.archive-note a { display:inline-flex; align-items:center; gap:6px; min-height:44px; color:var(--orange); font-weight:700 }
+.archive-note a:hover { text-decoration:underline; text-underline-offset:4px }
 .mark { font-weight:950; font-size:1.72rem; line-height:1; letter-spacing:-.075em; font-style:italic }
 .mark span, .star span { color:var(--orange) }
 header div { gap:23px; font-size:.85rem; font-weight:600 }
@@ -121,6 +124,10 @@ footer p { max-width:62ch; line-height:1.65 }
 <div><a class="switch" href="/courtmatch-analytics/duel/james-brooks/en/" lang="en">EN</a>
 <a class="star" href="https://github.com/gfthcode/courtmatch-analytics" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☆</span> 在 GitHub 点 Star</a></div>
 </header>
+<aside class="archive-note">
+  <span>2025–26 · 历史对位</span>
+  <a href="/courtmatch-analytics/">查看当前赛季 <span aria-hidden="true">→</span></a>
+</aside>
 <nav aria-label="选择对位"><a href="/courtmatch-analytics/duel/">文班亚马 / 格林</a><a href="/courtmatch-analytics/duel/jokic-gobert/">约基奇 / 戈贝尔</a><a href="/courtmatch-analytics/duel/james-brooks/" aria-current="page">詹姆斯 / 布鲁克斯</a></nav>
 <section class="matchup">
   <div class="lead">

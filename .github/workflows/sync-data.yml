@@ -63,13 +63,20 @@ jobs:
         run: node scripts/validate-season-preview.mjs data
       - name: Require a complete Live candidate before any commit
         run: node scripts/assert-live-candidate.mjs data
-      - name: Publish only the exact validated data files
+      - name: Publish validated data and its generated README coverage
         run: |
           set -euo pipefail
           plan="$RUNNER_TEMP/courtmatch-validated-paths"
           node scripts/data-release-paths.mjs > "$plan"
           mapfile -d '' allowed < "$plan"
           if (( ${#allowed[@]} )); then
+            # Keep the original data-only path policy. Only the generated README block may accompany it.
+            git diff --exit-code HEAD -- README.md
+            node scripts/project-overview.mjs --write
+            node scripts/project-overview.mjs --check
+            if ! git diff --quiet -- README.md; then
+              allowed+=(README.md)
+            fi
             git --literal-pathspecs add -- "${allowed[@]}"
             node scripts/check-release-scope.mjs --allow "${allowed[@]}"
             git diff --exit-code -- data
