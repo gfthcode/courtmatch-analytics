@@ -1,14 +1,151 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-30T16:59:36.113101+00:00",
+  "updatedAt": "2026-12-30T23:37:52.452136+00:00",
   "articles": [
+    {
+      "id": "50923822",
+      "title": "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
+      "summary": "Pistons center Jalen Duren will make his return Wednesday night against the New Orleans Pelicans following six games on the bench with a right hamstring injury.",
+      "url": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans",
+      "publishedAt": "2026-12-30T23:22:28+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0227/r1620886_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "news",
+        "NBA",
+        "Detroit Pistons",
+        "Jalen Duren",
+        "Vincent Goodwill"
+      ]
+    },
+    {
+      "id": "50923142",
+      "title": "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
+      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.",
+      "url": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors",
+      "publishedAt": "2026-12-30T21:59:24+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763853_1296x729_16-9.jpg",
+      "author": "Michael C. Wright",
+      "categories": [
+        "news",
+        "NBA",
+        "Houston Rockets",
+        "Kevin Durant",
+        "Fred VanVleet",
+        "Michael C. Wright"
+      ]
+    },
+    {
+      "id": "44679680",
+      "title": "Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
+      "summary": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
+      "publishedAt": "2026-12-30T21:42:35+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765813_1296x729_16-9.jpg",
+      "author": "Doug Greenberg",
+      "categories": [
+        "NBA",
+        "Sports Betting",
+        "news – sports betting",
+        "news - nba",
+        "Luka Doncic",
+        "Giannis Antetokounmpo",
+        "Victor Wembanyama",
+        "San Antonio Spurs",
+        "Boston Celtics",
+        "Oklahoma City Thunder",
+        "Minnesota Timberwolves",
+        "Houston Rockets",
+        "Philadelphia 76ers",
+        "Los Angeles Lakers",
+        "Jayson Tatum",
+        "Golden State Warriors",
+        "Doug Greenberg"
+      ]
+    },
+    {
+      "id": "50922635",
+      "title": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+      "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
+      "url": "https://www.espn.com/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns",
+      "publishedAt": "2026-12-30T21:12:28+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "news",
+        "NBA",
+        "Philadelphia 76ers",
+        "LeBron James",
+        "Joel Embiid",
+        "Jaylen Brown",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50913007",
+      "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
+      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
+      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
+      "publishedAt": "2026-12-30T19:10:28+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1230/261230_nba_power_rankings_new_16x9_576x324.jpg",
+      "author": "NBA Insiders",
+      "categories": [
+        "NBA",
+        "Atlanta Hawks",
+        "Boston Celtics",
+        "Miami Heat",
+        "Philadelphia 76ers",
+        "Detroit Pistons",
+        "Orlando Magic",
+        "New York Knicks",
+        "Cleveland Cavaliers",
+        "Toronto Raptors",
+        "Chicago Bulls",
+        "Indiana Pacers",
+        "Brooklyn Nets",
+        "Washington Wizards",
+        "Charlotte Hornets",
+        "Milwaukee Bucks",
+        "San Antonio Spurs",
+        "Los Angeles Lakers",
+        "Houston Rockets",
+        "Minnesota Timberwolves",
+        "Memphis Grizzlies",
+        "Dallas Mavericks",
+        "Portland Trail Blazers",
+        "Denver Nuggets",
+        "Oklahoma City Thunder",
+        "Golden State Warriors",
+        "Phoenix Suns",
+        "New Orleans Pelicans",
+        "Utah Jazz",
+        "LA Clippers",
+        "Sacramento Kings",
+        "NBA Insiders"
+      ]
+    },
+    {
+      "id": "49959975",
+      "title": "Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+      "summary": "Updated fantasy basketball rankings for H2H category and roto leagues following the latest NBA moves.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season",
+      "publishedAt": "2026-12-30T18:47:44+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765708_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "news - fantasy",
+        "Fantasy NBA",
+        "NBA",
+        "Andre Snellings"
+      ]
+    },
     {
       "id": "50920333",
       "title": "Malik Beasley sued for $1.7 million over unpaid debt",
       "summary": "Former NBA player Malik Beasley, who is awaiting sentencing next year after pleading guilty to wire fraud conspiracy, has been sued by a sports finance company over an unpaid debt.",
       "url": "https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt",
-      "publishedAt": "2026-12-30T16:37:40+00:00",
+      "publishedAt": "2026-12-30T18:27:44+00:00",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765637_1296x729_16-9.jpg",
       "author": "David Purdum",
       "categories": [
@@ -17,6 +154,58 @@
         "news – sports betting",
         "news",
         "David Purdum"
+      ]
+    },
+    {
+      "id": "49960162",
+      "title": "Fantasy hoops points league rankings: Where Anthony Davis lands after the trade",
+      "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/49960162/fantasy-basketball-points-league-rankings-2026-27-nba-season",
+      "publishedAt": "2026-12-30T18:14:15+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765682_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "news - fantasy",
+        "news - fantasy basketball",
+        "Fantasy NBA",
+        "Anthony Davis",
+        "Andre Snellings",
+        "NBA"
+      ]
+    },
+    {
+      "id": "50920834",
+      "title": "Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch",
+      "summary": "The Kings will issue correctly spelled merch of the giveaway to fans.",
+      "url": "https://www.espn.com/nba/story/_/id/50920834/sacramento-kings-spongebob-squarepants-spongebo",
+      "publishedAt": "2026-12-30T18:02:13+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765681_608x342_16-9.jpg",
+      "author": "Kalan Hooks",
+      "categories": [
+        "NBA",
+        "Sacramento Kings",
+        "Kalan Hooks"
+      ]
+    },
+    {
+      "id": "50920615",
+      "title": "Fantasy adds, NBA bets to make for Wednesday: Sarr, Williams set up for success on Wednesday",
+      "summary": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50920615/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-30T17:32:01+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765652_1296x729_16-9.jpg",
+      "author": "Andre Snellings",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Isaiah Joe",
+        "Brandon Williams",
+        "Neemias Queta",
+        "Jakob Poeltl",
+        "Andre Snellings"
       ]
     },
     {
@@ -90,49 +279,6 @@
         "nba highlight",
         "Fantasy NBA",
         "ESPN Get Up"
-      ]
-    },
-    {
-      "id": "50913007",
-      "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
-      "publishedAt": "2026-12-30T13:55:08+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1228/261230_nba_power_cr_16x9_576x324.jpg",
-      "author": "NBA Insiders",
-      "categories": [
-        "NBA",
-        "Atlanta Hawks",
-        "Boston Celtics",
-        "Miami Heat",
-        "Philadelphia 76ers",
-        "Detroit Pistons",
-        "Orlando Magic",
-        "New York Knicks",
-        "Cleveland Cavaliers",
-        "Toronto Raptors",
-        "Chicago Bulls",
-        "Indiana Pacers",
-        "Brooklyn Nets",
-        "Washington Wizards",
-        "Charlotte Hornets",
-        "Milwaukee Bucks",
-        "San Antonio Spurs",
-        "Los Angeles Lakers",
-        "Houston Rockets",
-        "Minnesota Timberwolves",
-        "Memphis Grizzlies",
-        "Dallas Mavericks",
-        "Portland Trail Blazers",
-        "Denver Nuggets",
-        "Oklahoma City Thunder",
-        "Golden State Warriors",
-        "Phoenix Suns",
-        "New Orleans Pelicans",
-        "Utah Jazz",
-        "LA Clippers",
-        "Sacramento Kings",
-        "NBA Insiders"
       ]
     },
     {
@@ -211,21 +357,6 @@
         "Luka Doncic",
         "news",
         "Dave McMenamin"
-      ]
-    },
-    {
-      "id": "50912452",
-      "title": "Hornets PG White to miss at least 2 weeks with groin strain",
-      "summary": "Hornets point guard Coby White will miss at least two weeks with a left groin strain that occurred in last week's game against Orlando.",
-      "url": "https://www.espn.com/nba/story/_/id/50912452/hornets-pg-white-miss-least-2-weeks-groin-strain",
-      "publishedAt": "2026-12-30T12:37:44+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0615/r1673749_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Charlotte Hornets",
-        "Coby White",
-        "news"
       ]
     },
     {
@@ -351,24 +482,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Philadelphia 76ers @ Sacramento Kings"
-      ]
-    },
-    {
-      "id": "50913274",
-      "title": "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
-      "summary": "Jaylen Brown is out for the 76ers' win on Tuesday in Sacramento for left hamstring management. Philadelphia plays again Wednesday in Phoenix.",
-      "url": "https://www.espn.com/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings",
-      "publishedAt": "2026-12-30T05:30:40+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765392_1296x729_16-9.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "NBA",
-        "Philadelphia 76ers",
-        "news",
-        "Jaylen Brown",
-        "LeBron James",
-        "Joel Embiid",
-        "Kris Rhim"
       ]
     },
     {
@@ -507,26 +620,6 @@
       ]
     },
     {
-      "id": "50911589",
-      "title": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions",
-      "summary": "Anthony Davis is headed to Golden State, and Draymond Green is headed to Washington. Are the Warriors much improved? Our experts weigh in.",
-      "url": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
-      "publishedAt": "2026-12-30T02:49:03+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765320_608x342_16-9.jpg",
-      "author": "NBA Insiders",
-      "categories": [
-        "NBA",
-        "Golden State Warriors",
-        "Washington Wizards",
-        "Draymond Green",
-        "Anthony Davis",
-        "Moses Moody",
-        "Jimmy Butler III",
-        "Stephen Curry",
-        "NBA Insiders"
-      ]
-    },
-    {
       "id": "50915826",
       "title": "Chicago Bulls vs. Atlanta Hawks: Game Highlights",
       "summary": "Chicago Bulls vs. Atlanta Hawks: Game Highlights",
@@ -574,120 +667,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Orlando Magic @ Charlotte Hornets"
-      ]
-    },
-    {
-      "id": "50914629",
-      "title": "Feds: Damon Jones sought to replace Chauncey Billups as 'face' of poker scheme",
-      "summary": "Damon Jones offered to replace Chauncey Billups as the celebrity \"face\" to lure wealthy players to rigged poker games, according to a federal sentencing memo.",
-      "url": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
-      "publishedAt": "2026-12-30T01:30:15+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760564_600x400_3-2.jpg",
-      "author": "David Purdum",
-      "categories": [
-        "NBA",
-        "news",
-        "David Purdum"
-      ]
-    },
-    {
-      "id": "50911857",
-      "title": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
-      "summary": "The NBA wasn't done delivering surprises in 2026, and its latest blockbuster trade had athletes buzzing.",
-      "url": "https://www.espn.com/nba/story/_/id/50911857/anthony-davis-draymond-green-warriors-wizards-reaction",
-      "publishedAt": "2026-12-30T00:22:36+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756603_1296x729_16-9.jpg",
-      "author": "Kalan Hooks",
-      "categories": [
-        "NBA",
-        "Golden State Warriors",
-        "Draymond Green",
-        "Washington Wizards",
-        "Anthony Davis",
-        "Kalan Hooks"
-      ]
-    },
-    {
-      "id": "50913113",
-      "title": "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
-      "summary": "The Spurs' Victor Wembanyama is the early vote leader for the NBA All-Star Game in the Western Conference, while Miami's Giannis Antetokounmpo tops the East.",
-      "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote",
-      "publishedAt": "2026-12-29T22:57:23+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755792_1296x729_16-9.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Victor Wembanyama",
-        "Giannis Antetokounmpo",
-        "San Antonio Spurs",
-        "Miami Heat",
-        "Luka Doncic",
-        "Los Angeles Lakers",
-        "Stephen Curry",
-        "Golden State Warriors",
-        "Cooper Flagg",
-        "Dallas Mavericks",
-        "Shai Gilgeous-Alexander",
-        "Oklahoma City Thunder",
-        "Jayson Tatum",
-        "Boston Celtics",
-        "Scottie Barnes",
-        "Toronto Raptors",
-        "Jalen Brunson",
-        "New York Knicks",
-        "LeBron James",
-        "Philadelphia 76ers",
-        "news"
-      ]
-    },
-    {
-      "id": "50912385",
-      "title": "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?",
-      "summary": "Andre Snellings breaks down the many ways Anthony Davis' trade to Golden State will impact fantasy hoops.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50912385/fantasy-basketball-anthony-davis-trade-reaction",
-      "publishedAt": "2026-12-29T21:26:19+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765357_1296x729_16-9.jpg",
-      "author": "Andre Snellings",
-      "categories": [
-        "Fantasy NBA",
-        "NBA",
-        "news - fantasy",
-        "news - fantasy basketball",
-        "news - nba",
-        "Anthony Davis",
-        "Yaxel Lendeborg",
-        "Andre Snellings"
-      ]
-    },
-    {
-      "id": "50423627",
-      "title": "2026-27 NBA trade grades: Anthony Davis, Aaron Gordon and more",
-      "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn.",
-      "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-      "publishedAt": "2026-12-29T21:04:17+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761048_608x342_16-9.jpg",
-      "author": "Zach Kram",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "Oklahoma City Thunder",
-        "Sacramento Kings",
-        "New Orleans Pelicans",
-        "Phoenix Suns",
-        "Denver Nuggets",
-        "LA Clippers",
-        "Rui Hachimura",
-        "Derrick Jones Jr",
-        "Kris Dunn",
-        "Jalen Green",
-        "Dejounte Murray",
-        "Golden State Warriors",
-        "Washington Wizards",
-        "Draymond Green",
-        "Anthony Davis",
-        "Moses Moody",
-        "Kristaps Porzingis",
-        "Zach Kram"
       ]
     }
   ]
