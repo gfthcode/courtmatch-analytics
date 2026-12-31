@@ -1,30 +1,68 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-30T23:37:52.452136+00:00",
+  "updatedAt": "2026-12-31T06:20:27.395905+00:00",
   "articles": [
     {
-      "id": "50923822",
-      "title": "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-      "summary": "Pistons center Jalen Duren will make his return Wednesday night against the New Orleans Pelicans following six games on the bench with a right hamstring injury.",
-      "url": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans",
-      "publishedAt": "2026-12-30T23:22:28+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0227/r1620886_600x400_3-2.jpg",
-      "author": "Vincent Goodwill",
+      "id": "50927438",
+      "title": "Knicks coach Mike Brown ejected, felt 'disrespected' after ref turned his back",
+      "summary": "Knicks coach Mike Brown was ejected with 6:55 left in the third quarter of New York's 115-111 victory over the Jazz on Wednesday night after arguing a non-call.",
+      "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
+      "publishedAt": "2026-12-31T06:18:01+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765974_600x400_3-2.jpg",
+      "author": "",
       "categories": [
-        "news",
         "NBA",
-        "Detroit Pistons",
-        "Jalen Duren",
-        "Vincent Goodwill"
+        "New York Knicks",
+        "news"
+      ]
+    },
+    {
+      "id": "50927071",
+      "title": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+      "summary": "The Warriors expect Anthony Davis to debut Saturday against the Nets, team sources told ESPN, and Stephen Curry could also return from a knee injury.",
+      "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets",
+      "publishedAt": "2026-12-31T05:55:25+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765307_600x400_3-2.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "Anthony Davis",
+        "Stephen Curry",
+        "news",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50927331",
+      "title": "Houston Rockets vs. Golden State Warriors: Game Highlights",
+      "summary": "Houston Rockets vs. Golden State Warriors: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50927331/game-highlights",
+      "publishedAt": "2026-12-31T05:43:41+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/0b9923a0-2850-475d-a583-d1e8f76bd5b9/0b9923a0-2850-475d-a583-d1e8f76bd5b9.jpg",
+      "author": "",
+      "categories": [
+        "Jabari Smith Jr",
+        "Houston Rockets",
+        "SC4U - Full Highlight",
+        "Golden State Warriors",
+        "Brandon Williams",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Houston Rockets @ Golden State Warriors"
       ]
     },
     {
       "id": "50923142",
-      "title": "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.",
+      "title": "Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors",
+      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) didn't play in Wednesday's loss to the Warriors.",
       "url": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors",
-      "publishedAt": "2026-12-30T21:59:24+00:00",
+      "publishedAt": "2026-12-31T05:33:20+00:00",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763853_1296x729_16-9.jpg",
       "author": "Michael C. Wright",
       "categories": [
@@ -34,6 +72,164 @@
         "Kevin Durant",
         "Fred VanVleet",
         "Michael C. Wright"
+      ]
+    },
+    {
+      "id": "50922635",
+      "title": "76ers rule out LeBron James, Joel Embiid ahead of loss to Suns",
+      "summary": "The 76ers were without LeBron James and Joel Embiid for Wednesday's 123-117 loss at the Suns as the team continues to manage the two former MVPs' health this season.",
+      "url": "https://www.espn.com/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns",
+      "publishedAt": "2026-12-31T05:31:52+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "news",
+        "NBA",
+        "Philadelphia 76ers",
+        "LeBron James",
+        "Joel Embiid",
+        "Jaylen Brown",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50927135",
+      "title": "New York Knicks vs. Utah Jazz: Game Highlights",
+      "summary": "New York Knicks vs. Utah Jazz: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50927135/game-highlights",
+      "publishedAt": "2026-12-31T05:16:13+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.jpg",
+      "author": "",
+      "categories": [
+        "OG Anunoby",
+        "Ace Bailey",
+        "Lauri Markkanen",
+        "Utah Jazz",
+        "New York Knicks",
+        "SC4U - Full Highlight",
+        "NBA",
+        "James Wiseman",
+        "SC4U  - Eligible",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "New York Knicks @ Utah Jazz"
+      ]
+    },
+    {
+      "id": "50927055",
+      "title": "Philadelphia 76ers vs. Phoenix Suns: Game Highlights",
+      "summary": "Philadelphia 76ers vs. Phoenix Suns: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50927055/game-highlights",
+      "publishedAt": "2026-12-31T04:57:36+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/4dadece9-7184-49e0-85a6-b37e547ae2c1/4dadece9-7184-49e0-85a6-b37e547ae2c1.jpg",
+      "author": "",
+      "categories": [
+        "Collin Gillespie",
+        "Philadelphia 76ers",
+        "Miles Bridges",
+        "Phoenix Suns",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "Tyrese Maxey",
+        "Devin Booker",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Philadelphia 76ers @ Phoenix Suns"
+      ]
+    },
+    {
+      "id": "50926295",
+      "title": "Boston Celtics vs. Chicago Bulls: Game Highlights",
+      "summary": "Boston Celtics vs. Chicago Bulls: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50926295/game-highlights",
+      "publishedAt": "2026-12-31T03:32:57+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.jpg",
+      "author": "",
+      "categories": [
+        "Jayson Tatum",
+        "Boston Celtics",
+        "SC4U - Full Highlight",
+        "Chicago Bulls",
+        "NBA",
+        "Matas Buzelis",
+        "SC4U  - Eligible",
+        "Norman Powell",
+        "Neemias Queta",
+        "Derrick White",
+        "Payton Pritchard",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Boston Celtics @ Chicago Bulls"
+      ]
+    },
+    {
+      "id": "50926153",
+      "title": "Washington Wizards vs. Toronto Raptors: Game Highlights",
+      "summary": "Washington Wizards vs. Toronto Raptors: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50926153/game-highlights",
+      "publishedAt": "2026-12-31T03:28:42+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.jpg",
+      "author": "",
+      "categories": [
+        "Washington Wizards",
+        "Toronto Raptors",
+        "RJ Barrett",
+        "Alex Sarr",
+        "SC4U - Full Highlight",
+        "NBA",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Washington Wizards @ Toronto Raptors"
+      ]
+    },
+    {
+      "id": "50925843",
+      "title": "New Orleans Pelicans vs. Detroit Pistons: Game Highlights",
+      "summary": "New Orleans Pelicans vs. Detroit Pistons: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50925843/game-highlights",
+      "publishedAt": "2026-12-31T02:47:57+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/77dfc597-324b-48f9-b6fa-bb7250faddef/77dfc597-324b-48f9-b6fa-bb7250faddef.jpg",
+      "author": "",
+      "categories": [
+        "Jalen Green",
+        "Detroit Pistons",
+        "Isaiah Joe",
+        "Ronald Holland II",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "New Orleans Pelicans",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "New Orleans Pelicans @ Detroit Pistons"
+      ]
+    },
+    {
+      "id": "50923822",
+      "title": "Pistons center Jalen Duren returns from injury vs. Pelicans",
+      "summary": "Pistons center Jalen Duren returned from a six-game absence to play 16 minutes in Wednesday night's 115-97 win over the New Orleans Pelicans.",
+      "url": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans",
+      "publishedAt": "2026-12-31T02:41:53+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0227/r1620886_600x400_3-2.jpg",
+      "author": "Vincent Goodwill",
+      "categories": [
+        "news",
+        "NBA",
+        "Detroit Pistons",
+        "Jalen Duren",
+        "Vincent Goodwill"
       ]
     },
     {
@@ -62,24 +258,6 @@
         "Jayson Tatum",
         "Golden State Warriors",
         "Doug Greenberg"
-      ]
-    },
-    {
-      "id": "50922635",
-      "title": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
-      "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
-      "url": "https://www.espn.com/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns",
-      "publishedAt": "2026-12-30T21:12:28+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "news",
-        "NBA",
-        "Philadelphia 76ers",
-        "LeBron James",
-        "Joel Embiid",
-        "Jaylen Brown",
-        "Kris Rhim"
       ]
     },
     {
@@ -375,22 +553,6 @@
       ]
     },
     {
-      "id": "50916901",
-      "title": "Cooper Flagg hurts arm, caps 39-point triple-double in Mavs' win over Heat",
-      "summary": "Cooper Flagg drew postgame raves from Heat coach Erik Spoelstra after using his injured right arm to set up a 3-pointer and complete a 39-point triple-double in the Mavericks' win.",
-      "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-      "publishedAt": "2026-12-30T12:31:10+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765515_600x400_3-2.jpg",
-      "author": "Tim MacMahon",
-      "categories": [
-        "NBA",
-        "Dallas Mavericks",
-        "Cooper Flagg",
-        "news",
-        "Tim MacMahon"
-      ]
-    },
-    {
       "id": "50903752",
       "title": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
       "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
@@ -482,191 +644,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Philadelphia 76ers @ Sacramento Kings"
-      ]
-    },
-    {
-      "id": "47987750",
-      "title": "Which NBA players have the most triple-doubles of all time?",
-      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
-      "publishedAt": "2026-12-30T05:03:23+00:00",
-      "image": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
-      "author": "Keith Jenkins",
-      "categories": [
-        "NBA",
-        "Nikola Jokic",
-        "Luka Doncic",
-        "LeBron James",
-        "James Harden",
-        "Giannis Antetokounmpo",
-        "Draymond Green",
-        "seo explainer"
-      ]
-    },
-    {
-      "id": "50916417",
-      "title": "San Antonio Spurs vs. Memphis Grizzlies: Game Highlights",
-      "summary": "San Antonio Spurs vs. Memphis Grizzlies: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50916417/game-highlights",
-      "publishedAt": "2026-12-30T04:10:18+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/ba21dd1b-6e65-43ab-9268-13fa214a5e82/ba21dd1b-6e65-43ab-9268-13fa214a5e82.jpg",
-      "author": "",
-      "categories": [
-        "Dylan Harper",
-        "San Antonio Spurs",
-        "Victor Wembanyama",
-        "Cedric Coward",
-        "SC4U - Full Highlight",
-        "Memphis Grizzlies",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Julian Champagnie",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "San Antonio Spurs @ Memphis Grizzlies"
-      ]
-    },
-    {
-      "id": "50916601",
-      "title": "Miami Heat vs. Dallas Mavericks: Game Highlights",
-      "summary": "Miami Heat vs. Dallas Mavericks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50916601/game-highlights",
-      "publishedAt": "2026-12-30T04:01:57+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/5d553125-29da-4d79-b7eb-c1ab02701b20/5d553125-29da-4d79-b7eb-c1ab02701b20.jpg",
-      "author": "",
-      "categories": [
-        "Santi Aldama",
-        "Miami Heat",
-        "Dallas Mavericks",
-        "Klay Thompson",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Cooper Flagg",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Miami Heat @ Dallas Mavericks"
-      ]
-    },
-    {
-      "id": "50916280",
-      "title": "Milwaukee Bucks vs. Oklahoma City Thunder: Game Highlights",
-      "summary": "Milwaukee Bucks vs. Oklahoma City Thunder: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50916280/game-highlights",
-      "publishedAt": "2026-12-30T03:34:39+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/2e6572e6-04b1-4e46-a2dd-1e9d3b948f55/2e6572e6-04b1-4e46-a2dd-1e9d3b948f55.jpg",
-      "author": "",
-      "categories": [
-        "Tyler Herro",
-        "Jared McCain",
-        "Oklahoma City Thunder",
-        "Isaiah Hartenstein",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Brayden Burries",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Aday Mara",
-        "Shai Gilgeous-Alexander",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Milwaukee Bucks @ Oklahoma City Thunder"
-      ]
-    },
-    {
-      "id": "50915895",
-      "title": "LA Clippers vs. Indiana Pacers: Game Highlights",
-      "summary": "LA Clippers vs. Indiana Pacers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50915895/game-highlights",
-      "publishedAt": "2026-12-30T03:34:14+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/b494d81d-294c-41e5-9c42-038676f2894a/b494d81d-294c-41e5-9c42-038676f2894a.jpg",
-      "author": "",
-      "categories": [
-        "Aaron Gordon",
-        "Pascal Siakam",
-        "Keaton Wagler",
-        "Brandon Ingram",
-        "Indiana Pacers",
-        "SC4U - Full Highlight",
-        "NBA",
-        "Kelly Oubre Jr",
-        "SC4U  - Eligible",
-        "LA Clippers",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "LA Clippers @ Indiana Pacers"
-      ]
-    },
-    {
-      "id": "50916270",
-      "title": "Giddey and Daniels explode in Aussie showdown",
-      "summary": "Dyson Daniels and Josh Giddey go off in their battle in Atlanta, with Daniels posting 18 points and 15 rebounds up against Giddey's 15-11-12 triple-double.",
-      "url": "https://www.espn.com/video/clip/_/id/50916270/giddey-daniels-explode-aussie-showdown",
-      "publishedAt": "2026-12-30T03:32:08+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/dm_261229_NBA_Highlight__Giddey_and_Daniels_explode_in_Aussie_showdown___20263012_PACRIM/dm_261229_NBA_Highlight__Giddey_and_Daniels_explode_in_Aussie_showdown___20263012_PACRIM.jpg",
-      "author": "",
-      "categories": [
-        "Atlanta Hawks",
-        "Chicago Bulls",
-        "NBA",
-        "Chicago Bulls @ Atlanta Hawks"
-      ]
-    },
-    {
-      "id": "50915826",
-      "title": "Chicago Bulls vs. Atlanta Hawks: Game Highlights",
-      "summary": "Chicago Bulls vs. Atlanta Hawks: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50915826/game-highlights",
-      "publishedAt": "2026-12-30T02:48:44+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/47638c28-126b-44b3-acf4-e0a22890eafe/47638c28-126b-44b3-acf4-e0a22890eafe.jpg",
-      "author": "",
-      "categories": [
-        "Nickeil Alexander-Walker",
-        "Atlanta Hawks",
-        "SC4U - Full Highlight",
-        "Chicago Bulls",
-        "NBA",
-        "SC4U  - Eligible",
-        "Zuby Ejiofor",
-        "Norman Powell",
-        "4 Star Rating",
-        "Kingston Flemings",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Chicago Bulls @ Atlanta Hawks"
-      ]
-    },
-    {
-      "id": "50915772",
-      "title": "Orlando Magic vs. Charlotte Hornets: Game Highlights",
-      "summary": "Orlando Magic vs. Charlotte Hornets: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50915772/game-highlights",
-      "publishedAt": "2026-12-30T02:48:27+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/a2bd17aa-8b06-4397-9135-ea45545b8c7a/a2bd17aa-8b06-4397-9135-ea45545b8c7a.jpg",
-      "author": "",
-      "categories": [
-        "Orlando Magic",
-        "Kevin Porter Jr",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Naz Reid",
-        "Charlotte Hornets",
-        "Brandon Miller",
-        "Grayson Allen",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Orlando Magic @ Charlotte Hornets"
       ]
     }
   ]
