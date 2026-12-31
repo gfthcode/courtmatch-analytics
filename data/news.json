@@ -1,20 +1,159 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-31T06:20:27.395905+00:00",
+  "updatedAt": "2026-12-31T17:11:44.878061+00:00",
   "articles": [
     {
-      "id": "50927438",
-      "title": "Knicks coach Mike Brown ejected, felt 'disrespected' after ref turned his back",
-      "summary": "Knicks coach Mike Brown was ejected with 6:55 left in the third quarter of New York's 115-111 victory over the Jazz on Wednesday night after arguing a non-call.",
-      "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
-      "publishedAt": "2026-12-31T06:18:01+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765974_600x400_3-2.jpg",
+      "id": "50929463",
+      "title": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+      "summary": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today",
+      "publishedAt": "2026-12-31T15:53:10+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766018_1296x729_16-9.jpg",
+      "author": "Eric Moody",
+      "categories": [
+        "Fantasy NBA",
+        "NBA",
+        "news - fantasy",
+        "news - fantasy basketball",
+        "news - nba",
+        "Sam Merrill",
+        "Tristan da Silva",
+        "Mikel Brown Jr",
+        "Brayden Burries",
+        "Kevin Porter Jr",
+        "Nikola Vucevic"
+      ]
+    },
+    {
+      "id": "50921183",
+      "title": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+      "summary": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+      "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
+      "publishedAt": "2026-12-31T14:14:25+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+      "author": "ESPN Staff",
+      "categories": [
+        "NFL",
+        "Travis Kelce",
+        "LeBron James",
+        "Kansas City Chiefs",
+        "Patrick Mahomes",
+        "LSU Tigers",
+        "Louisiana State University",
+        "Ole Miss Rebels",
+        "University of Mississippi",
+        "Soccer",
+        "Belgium",
+        "Folarin Balogun",
+        "NBA",
+        "LA Clippers",
+        "Indiana Pacers",
+        "Donovan Mitchell",
+        "Bam Adebayo",
+        "Miami Heat",
+        "A'ja Wilson",
+        "WNBA",
+        "Las Vegas Aces",
+        "Micah Parsons",
+        "Philadelphia 76ers",
+        "MLB",
+        "New York Knicks",
+        "Jack Hughes",
+        "Olympics",
+        "Olympics - Ice Hockey",
+        "New England Patriots",
+        "Ceyair Wright",
+        "Russell Wilson",
+        "Banana Ball",
+        "Bananas",
+        "Anthony Davis",
+        "Washington Commanders",
+        "Minnesota Timberwolves",
+        "ESPN Staff Profile"
+      ]
+    },
+    {
+      "id": "50923168",
+      "title": "The biggest sports moments of 2026",
+      "summary": "The biggest sports moments of 2026",
+      "url": "https://www.espn.com/video/clip/_/id/50923168/the-biggest-sports-moments-2026",
+      "publishedAt": "2026-12-31T14:14:18+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_164542096_3811120/ss_20261230_164542096_3811120.jpg",
       "author": "",
       "categories": [
+        "NCAA Football",
         "NBA",
-        "New York Knicks",
-        "news"
+        "NFL",
+        "NCAA Men's Basketball",
+        "NCAA Women's Basketball",
+        "NCAA Women's Volleyball",
+        "NHL",
+        "MLB",
+        "PGA Tour",
+        "Tennis",
+        "WWE",
+        "WNBA"
+      ]
+    },
+    {
+      "id": "50849986",
+      "title": "The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
+      "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
+      "url": "https://www.espn.com/nba/story/_/id/50849986/nba-biggest-trends-trade-deadline-new-year",
+      "publishedAt": "2026-12-31T12:03:57+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1230/nba_trade_16x9.jpg",
+      "author": "Zach Kram",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "LeBron James",
+        "Chicago Bulls",
+        "Tre Jones",
+        "Kevin Durant",
+        "Houston Rockets",
+        "Boston Celtics",
+        "Mitchell Robinson",
+        "Paul George",
+        "Day'Ron Sharpe",
+        "nba trade deadline",
+        "news - analytics",
+        "Zach Kram"
+      ]
+    },
+    {
+      "id": "50907446",
+      "title": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
+      "summary": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
+      "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom",
+      "publishedAt": "2026-12-31T09:34:24+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
+      "author": "Colin Udoh",
+      "categories": [
+        "Soccer",
+        "Nigeria",
+        "Moses Usor",
+        "Charles Bassey",
+        "NBA",
+        "Olympics"
+      ]
+    },
+    {
+      "id": "50927691",
+      "title": "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+      "summary": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
+      "url": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe",
+      "publishedAt": "2026-12-31T08:16:43+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765976_600x400_3-2.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "VJ Edgecombe",
+        "Devin Booker",
+        "Phoenix Suns",
+        "news",
+        "Kris Rhim"
       ]
     },
     {
@@ -22,7 +161,7 @@
       "title": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
       "summary": "The Warriors expect Anthony Davis to debut Saturday against the Nets, team sources told ESPN, and Stephen Curry could also return from a knee injury.",
       "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets",
-      "publishedAt": "2026-12-31T05:55:25+00:00",
+      "publishedAt": "2026-12-31T06:58:51+00:00",
       "image": "https://a.espncdn.com/photo/2026/1229/r1765307_600x400_3-2.jpg",
       "author": "Anthony Slater",
       "categories": [
@@ -32,6 +171,36 @@
         "Stephen Curry",
         "news",
         "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50927537",
+      "title": "Celtics cap perfect December with victory over Bulls",
+      "summary": "The Celtics capped a perfect December (12-0) by defeating the Bulls 115-100 on Wednesday night.",
+      "url": "https://www.espn.com/nba/story/_/id/50927537/celtics-cap-perfect-december-victory-bulls",
+      "publishedAt": "2026-12-31T06:43:21+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765973_600x600_1-1.jpg",
+      "author": "Jamal Collier",
+      "categories": [
+        "NBA",
+        "Boston Celtics",
+        "Jayson Tatum",
+        "news",
+        "Jamal Collier"
+      ]
+    },
+    {
+      "id": "50927438",
+      "title": "Knicks coach Mike Brown ejected, felt 'disrespected' after ref turned his back",
+      "summary": "Knicks coach Mike Brown was ejected with 6:55 left in the third quarter of New York's 115-111 victory over the Jazz on Wednesday night after arguing a non-call.",
+      "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
+      "publishedAt": "2026-12-31T06:33:37+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765974_600x400_3-2.jpg",
+      "author": "ESPN News Services",
+      "categories": [
+        "NBA",
+        "New York Knicks",
+        "news"
       ]
     },
     {
@@ -538,21 +707,6 @@
       ]
     },
     {
-      "id": "50917713",
-      "title": "Damian Lillard scores 24 after missing time due to calf, blood clot concern",
-      "summary": "Damian Lillard scored 24 points in 26 minutes to lead the Trail Blazers to a 132-118 win over the Nets on Tuesday night after missing the last 14 games.",
-      "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-      "publishedAt": "2026-12-30T12:37:01+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765533_600x400_3-2.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Portland Trail Blazers",
-        "news",
-        "Damian Lillard"
-      ]
-    },
-    {
       "id": "50903752",
       "title": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
       "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
@@ -571,79 +725,6 @@
         "Soccer",
         "Doug Greenberg",
         "David Purdum"
-      ]
-    },
-    {
-      "id": "50917800",
-      "title": "Houston Rockets vs. Los Angeles Lakers: Game Highlights",
-      "summary": "Houston Rockets vs. Los Angeles Lakers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50917800/game-highlights",
-      "publishedAt": "2026-12-30T06:21:39+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/043d5088-c3a9-4bb8-80f5-2090ede55cd9/043d5088-c3a9-4bb8-80f5-2090ede55cd9.jpg",
-      "author": "",
-      "categories": [
-        "Luka Doncic",
-        "Houston Rockets",
-        "Los Angeles Lakers",
-        "SC4U - Full Highlight",
-        "NBA",
-        "SC4U  - Eligible",
-        "Alperen Sengun",
-        "Jake LaRavia",
-        "4 Star Rating",
-        "Quentin Grimes",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Houston Rockets @ Los Angeles Lakers"
-      ]
-    },
-    {
-      "id": "50917430",
-      "title": "Brooklyn Nets vs. Portland Trail Blazers: Game Highlights",
-      "summary": "Brooklyn Nets vs. Portland Trail Blazers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50917430/game-highlights",
-      "publishedAt": "2026-12-30T05:46:51+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/395035ed-88c1-4de3-b877-7599c8e5d7e9/395035ed-88c1-4de3-b877-7599c8e5d7e9.jpg",
-      "author": "",
-      "categories": [
-        "Deni Avdija",
-        "Portland Trail Blazers",
-        "Julius Randle",
-        "Robert Williams III",
-        "SC4U - Full Highlight",
-        "Sidy Cissoko",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Brooklyn Nets @ Portland Trail Blazers"
-      ]
-    },
-    {
-      "id": "50917429",
-      "title": "Philadelphia 76ers vs. Sacramento Kings: Game Highlights",
-      "summary": "Philadelphia 76ers vs. Sacramento Kings: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50917429/game-highlights",
-      "publishedAt": "2026-12-30T05:46:25+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/5a8c2c95-6884-415b-8fb0-0097839a8a9d/5a8c2c95-6884-415b-8fb0-0097839a8a9d.jpg",
-      "author": "",
-      "categories": [
-        "Philadelphia 76ers",
-        "SC4U - Full Highlight",
-        "Daeqwon Plowden",
-        "NBA",
-        "LeBron James",
-        "Malik Monk",
-        "SC4U  - Eligible",
-        "Dominick Barlow",
-        "4 Star Rating",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Philadelphia 76ers @ Sacramento Kings"
       ]
     }
   ]
