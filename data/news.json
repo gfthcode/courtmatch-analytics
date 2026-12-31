@@ -1,8 +1,159 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2026-12-31T17:11:44.878061+00:00",
+  "updatedAt": "2026-12-31T23:36:23.197008+00:00",
   "articles": [
+    {
+      "id": "50930925",
+      "title": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+      "summary": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+      "publishedAt": "2026-12-31T23:28:15+00:00",
+      "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+      "author": "Ramona Shelburne",
+      "categories": [
+        "Los Angeles Lakers",
+        "NBA",
+        "news",
+        "Ramona Shelburne"
+      ]
+    },
+    {
+      "id": "50932637",
+      "title": "Milwaukee Bucks vs. Atlanta Hawks: Game Highlights",
+      "summary": "Milwaukee Bucks vs. Atlanta Hawks: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50932637/game-highlights",
+      "publishedAt": "2026-12-31T22:56:10+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/208f4159-8c6a-41a6-b612-ff1a9e00d333/208f4159-8c6a-41a6-b612-ff1a9e00d333.jpg",
+      "author": "",
+      "categories": [
+        "Nickeil Alexander-Walker",
+        "Onyeka Okongwu",
+        "Atlanta Hawks",
+        "SC4U - Full Highlight",
+        "NBA",
+        "Kel'el Ware",
+        "3 Star Rating",
+        "CJ McCollum",
+        "SC4U  - Eligible",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Milwaukee Bucks @ Atlanta Hawks"
+      ]
+    },
+    {
+      "id": "50932726",
+      "title": "LA Clippers vs. Cleveland Cavaliers: Game Highlights",
+      "summary": "LA Clippers vs. Cleveland Cavaliers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50932726/game-highlights",
+      "publishedAt": "2026-12-31T22:39:22+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/5c86fe10-24f6-475e-ad0d-721bfe57ef2d/5c86fe10-24f6-475e-ad0d-721bfe57ef2d.jpg",
+      "author": "",
+      "categories": [
+        "Kobe Sanders",
+        "Donovan Mitchell",
+        "Evan Mobley",
+        "SC4U - Full Highlight",
+        "Cleveland Cavaliers",
+        "Darius Garland",
+        "NBA",
+        "Brook Lopez",
+        "3 Star Rating",
+        "SC4U  - Eligible",
+        "LA Clippers",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "LA Clippers @ Cleveland Cavaliers"
+      ]
+    },
+    {
+      "id": "50932737",
+      "title": "Orlando Magic vs. Indiana Pacers: Game Highlights",
+      "summary": "Orlando Magic vs. Indiana Pacers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50932737/game-highlights",
+      "publishedAt": "2026-12-31T22:38:08+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/760061ef-36a4-455a-b521-ef2f0117f6db/760061ef-36a4-455a-b521-ef2f0117f6db.jpg",
+      "author": "",
+      "categories": [
+        "Jamal Cain",
+        "Orlando Magic",
+        "Indiana Pacers",
+        "SC4U - Full Highlight",
+        "NBA",
+        "Kelly Oubre Jr",
+        "SC4U  - Eligible",
+        "Jalen Slawson",
+        "Anthony Black",
+        "Aaron Nesmith",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "Orlando Magic @ Indiana Pacers"
+      ]
+    },
+    {
+      "id": "50932377",
+      "title": "Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
+      "summary": "The Golden State Warriors will be without starting guard Brandin Podziemski for at least two weeks because of an oblique strain, league sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain",
+      "publishedAt": "2026-12-31T22:30:38+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1112/r1744690_1296x729_16-9.jpg",
+      "author": "Anthony Slater",
+      "categories": [
+        "NBA",
+        "Golden State Warriors",
+        "Brandin Podziemski",
+        "news",
+        "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50931878",
+      "title": "Sixers' Tyrese Maxey defends response to Devin Booker foul",
+      "summary": "Sixers guard Tyrese Maxey took to social media to defend himself after receiving criticism for a lack of response to Devin Booker's flagrant foul on VJ Edgecombe.",
+      "url": "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul",
+      "publishedAt": "2026-12-31T21:14:43+00:00",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763867_1296x729_16-9.jpg",
+      "author": "Kris Rhim",
+      "categories": [
+        "Tyrese Maxey",
+        "VJ Edgecombe",
+        "Devin Booker",
+        "Philadelphia 76ers",
+        "Phoenix Suns",
+        "NBA",
+        "news",
+        "Kris Rhim"
+      ]
+    },
+    {
+      "id": "50931864",
+      "title": "Spurs defeat the Hornets on the road",
+      "summary": "Spurs defeat the Hornets on the road",
+      "url": "https://www.espn.com/video/clip/_/id/50931864/spurs-defeat-hornets-road",
+      "publishedAt": "2026-12-31T20:53:06+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/f2b5b416982c497fbcc4207e7e460e8b952/f2b5b416982c497fbcc4207e7e460e8b952.jpg",
+      "author": "",
+      "categories": [
+        "San Antonio Spurs",
+        "Victor Wembanyama",
+        "SC4U - Full Highlight",
+        "NBA",
+        "SC4U  - Eligible",
+        "Naz Reid",
+        "Stephon Castle",
+        "Charlotte Hornets",
+        "Julian Champagnie",
+        "4 Star Rating",
+        "fantasy",
+        "nba highlight",
+        "Fantasy NBA",
+        "San Antonio Spurs @ Charlotte Hornets"
+      ]
+    },
     {
       "id": "50929463",
       "title": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
@@ -556,24 +707,6 @@
       ]
     },
     {
-      "id": "50918248",
-      "title": "LeBron defers to Sixers' front office, touts Draymond Green's value to contenders",
-      "summary": "LeBron James deferred to the 76ers' front office when asked about the possibility of Draymond Green joining Philadelphia if the Wizards waive him.",
-      "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
-      "publishedAt": "2026-12-30T16:23:02+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765536_600x400_3-2.jpg",
-      "author": "Kris Rhim",
-      "categories": [
-        "NBA",
-        "Philadelphia 76ers",
-        "LeBron James",
-        "Draymond Green",
-        "Washington Wizards",
-        "news",
-        "Kris Rhim"
-      ]
-    },
-    {
       "id": "50920175",
       "title": "Why Mad Dog thinks getting AD is 'excellent' for Warriors",
       "summary": "Why Mad Dog thinks getting AD is 'excellent' for Warriors",
@@ -644,87 +777,6 @@
         "Get Up!",
         "Draymond Green",
         "Golden State Warriors"
-      ]
-    },
-    {
-      "id": "50910184",
-      "title": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "summary": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
-      "publishedAt": "2026-12-30T13:19:30+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765283_608x342_16-9.jpg",
-      "author": "NBA Insiders",
-      "categories": [
-        "NBA",
-        "nba trade deadline",
-        "Atlanta Hawks",
-        "Boston Celtics",
-        "Philadelphia 76ers",
-        "Miami Heat",
-        "Detroit Pistons",
-        "Orlando Magic",
-        "New York Knicks",
-        "Cleveland Cavaliers",
-        "Indiana Pacers",
-        "Charlotte Hornets",
-        "Toronto Raptors",
-        "Chicago Bulls",
-        "Brooklyn Nets",
-        "Washington Wizards",
-        "Milwaukee Bucks",
-        "San Antonio Spurs",
-        "Los Angeles Lakers",
-        "Houston Rockets",
-        "Minnesota Timberwolves",
-        "Memphis Grizzlies",
-        "Dallas Mavericks",
-        "Denver Nuggets",
-        "Oklahoma City Thunder",
-        "Portland Trail Blazers",
-        "Phoenix Suns",
-        "Golden State Warriors",
-        "Utah Jazz",
-        "New Orleans Pelicans",
-        "LA Clippers",
-        "Sacramento Kings",
-        "NBA Insiders"
-      ]
-    },
-    {
-      "id": "50918357",
-      "title": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
-      "summary": "Luka Doncic, who said he \"didn't move for four days\" while sidelined, returned with 40 points and 10 assists in the Lakers' 131-113 win over the Rockets.",
-      "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
-      "publishedAt": "2026-12-30T13:00:49+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765537_3_600x400_3-2.jpg",
-      "author": "Dave McMenamin",
-      "categories": [
-        "NBA",
-        "Los Angeles Lakers",
-        "Luka Doncic",
-        "news",
-        "Dave McMenamin"
-      ]
-    },
-    {
-      "id": "50903752",
-      "title": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
-      "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
-      "publishedAt": "2026-12-30T12:24:49+00:00",
-      "image": "https://a.espncdn.com/photo/2026/1229/espn_wildest-bets_16x9.jpg",
-      "author": "Doug Greenberg and David Purdum",
-      "categories": [
-        "NFL",
-        "MLB",
-        "NBA",
-        "Sports Betting",
-        "news – sports betting",
-        "Tennis",
-        "Golf",
-        "Soccer",
-        "Doug Greenberg",
-        "David Purdum"
       ]
     }
   ]
