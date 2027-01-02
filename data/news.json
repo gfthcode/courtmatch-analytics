@@ -1,22 +1,37 @@
 {
   "source": "ESPN NBA News API",
   "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50",
-  "updatedAt": "2027-01-02T06:12:27.941144+00:00",
+  "updatedAt": "2027-01-02T13:44:02.691585+00:00",
   "articles": [
     {
-      "id": "50943121",
-      "title": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory",
-      "summary": "Veteran Paul George scored 33 points and kept the Celtics surging, as Boston, playing without star forward Jayson Tatum, defeated the Utah Jazz 121-107 on Friday night at the Delta Center to run their winning streak to 14 games.",
-      "url": "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight",
-      "publishedAt": "2027-01-02T06:09:46+00:00",
-      "image": "https://a.espncdn.com/photo/2027/0102/r1766399_600x600_1-1.jpg",
-      "author": "",
+      "id": "50943205",
+      "title": "Rockets have fallen 'way below' standard, Durant says, as skid reaches four",
+      "summary": "After Houston dropped a 114-104 decision to depleted Dallas, Kevin Durant described the Rockets' next outing as their most important game of the season.",
+      "url": "https://www.espn.com/nba/story/_/id/50943205/durant-stresses-urgency-next-game-rockets-skid-hits-4",
+      "publishedAt": "2027-01-02T13:36:50+00:00",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766401_600x600_1-1.jpg",
+      "author": "Michael C. Wright",
       "categories": [
         "news",
         "NBA",
-        "Boston Celtics",
-        "Utah Jazz",
-        "Paul George"
+        "Houston Rockets",
+        "Kevin Durant",
+        "Michael C. Wright"
+      ]
+    },
+    {
+      "id": "50944636",
+      "title": "KD sounds off on Rockets after 4-game losing streak",
+      "summary": "KD sounds off on Rockets after 4-game losing streak",
+      "url": "https://www.espn.com/video/clip/_/id/50944636/kd-sounds-rockets-4-game-losing-streak",
+      "publishedAt": "2027-01-02T13:35:57+00:00",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0102/dm_270102_KD_presser/dm_270102_KD_presser.jpg",
+      "author": "",
+      "categories": [
+        "Houston Rockets",
+        "Kevin Durant",
+        "NBA",
+        "Dallas Mavericks @ Houston Rockets"
       ]
     },
     {
@@ -24,7 +39,7 @@
       "title": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
       "summary": "Steph Curry and coach Steve Kerr both made it clear Friday evening that they were not part of the decision to trade Draymond Green for Anthony Davis.",
       "url": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green",
-      "publishedAt": "2027-01-02T05:33:13+00:00",
+      "publishedAt": "2027-01-02T06:35:24+00:00",
       "image": "https://a.espncdn.com/photo/2026/0418/r1645697_600x400_3-2.jpg",
       "author": "Anthony Slater",
       "categories": [
@@ -35,6 +50,37 @@
         "Stephen Curry",
         "Draymond Green",
         "Anthony Slater"
+      ]
+    },
+    {
+      "id": "50942817",
+      "title": "76ers' LeBron James, two days after turning 42, bags second triple-double in row",
+      "summary": "LeBron James, in his first game as a 42-year-old, broke his own record as the oldest player with a triple-double.",
+      "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double",
+      "publishedAt": "2027-01-02T06:29:21+00:00",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766396_600x600_1-1.jpg",
+      "author": "",
+      "categories": [
+        "NBA",
+        "Philadelphia 76ers",
+        "LeBron James",
+        "news"
+      ]
+    },
+    {
+      "id": "50943121",
+      "title": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory",
+      "summary": "Veteran Paul George scored 33 points and kept the Celtics surging, as Boston, playing without star forward Jayson Tatum, defeated the Utah Jazz 121-107 on Friday night at the Delta Center to run their winning streak to 14 games.",
+      "url": "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight",
+      "publishedAt": "2027-01-02T06:21:37+00:00",
+      "image": "https://a.espncdn.com/photo/2027/0102/r1766399_600x600_1-1.jpg",
+      "author": "",
+      "categories": [
+        "news",
+        "NBA",
+        "Boston Celtics",
+        "Utah Jazz",
+        "Paul George"
       ]
     },
     {
@@ -80,21 +126,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Boston Celtics @ Utah Jazz"
-      ]
-    },
-    {
-      "id": "50942817",
-      "title": "76ers' LeBron James, two days after turning 42, bags second triple-double in row",
-      "summary": "LeBron James, in his first game as a 42-year-old, broke his own record as the oldest player with a triple-double.",
-      "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double",
-      "publishedAt": "2027-01-02T04:50:13+00:00",
-      "image": "https://a.espncdn.com/photo/2027/0102/r1766396_600x600_1-1.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Philadelphia 76ers",
-        "LeBron James",
-        "news"
       ]
     },
     {
@@ -419,23 +450,6 @@
       ]
     },
     {
-      "id": "50933236",
-      "title": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
-      "summary": "The Warriors will retire Draymond Green's No. 23 jersey, with majority owner Joe Lacob saying he's \"forever grateful for his contributions\" and Stephen Curry calling Green a Golden State \"immortal.\"",
-      "url": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey",
-      "publishedAt": "2027-01-01T14:39:11+00:00",
-      "image": "https://a.espncdn.com/photo/2023/0316/r1145234_600x600_1-1.jpg",
-      "author": "Anthony Slater",
-      "categories": [
-        "NBA",
-        "Golden State Warriors",
-        "Draymond Green",
-        "news",
-        "Stephen Curry",
-        "Anthony Slater"
-      ]
-    },
-    {
       "id": "50935493",
       "title": "New York Knicks vs. Phoenix Suns: Game Highlights",
       "summary": "New York Knicks vs. Phoenix Suns: Game Highlights",
@@ -484,92 +498,6 @@
         "nba highlight",
         "Fantasy NBA",
         "Los Angeles Lakers @ New Orleans Pelicans"
-      ]
-    },
-    {
-      "id": "50935179",
-      "title": "Miami Heat vs. Oklahoma City Thunder: Game Highlights",
-      "summary": "Miami Heat vs. Oklahoma City Thunder: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50935179/game-highlights",
-      "publishedAt": "2027-01-01T03:50:04+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0101/e2428192-24eb-432e-997d-fe27b276077a/e2428192-24eb-432e-997d-fe27b276077a.jpg",
-      "author": "",
-      "categories": [
-        "Miami Heat",
-        "Giannis Antetokounmpo",
-        "Jared McCain",
-        "Oklahoma City Thunder",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "Shai Gilgeous-Alexander",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Miami Heat @ Oklahoma City Thunder"
-      ]
-    },
-    {
-      "id": "50933999",
-      "title": "Brooklyn Nets vs. Sacramento Kings: Game Highlights",
-      "summary": "Brooklyn Nets vs. Sacramento Kings: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50933999/game-highlights",
-      "publishedAt": "2027-01-01T01:33:30+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0101/9447a252-c98b-40a7-8c43-59122ffcc3b4/9447a252-c98b-40a7-8c43-59122ffcc3b4.jpg",
-      "author": "",
-      "categories": [
-        "Zach LaVine",
-        "Alex Karaban",
-        "Egor Demin",
-        "SC4U - Full Highlight",
-        "Daeqwon Plowden",
-        "NBA",
-        "SC4U  - Eligible",
-        "4 Star Rating",
-        "Trey Murphy III",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Brooklyn Nets @ Sacramento Kings"
-      ]
-    },
-    {
-      "id": "50933850",
-      "title": "'LeBron LeBron LeBron' performed by Otto Tunes",
-      "summary": "'LeBron LeBron LeBron' performed by Otto Tunes",
-      "url": "https://www.espn.com/video/clip/_/id/50933850/lebron-lebron-lebron-performed-otto-tunes",
-      "publishedAt": "2027-01-01T01:17:01+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_LeBron_james_Song1215/dm_261231_LeBron_james_Song1215.jpg",
-      "author": "",
-      "categories": [
-        "NBA",
-        "Verts - Exclude Content"
-      ]
-    },
-    {
-      "id": "50933291",
-      "title": "Denver Nuggets vs. Minnesota Timberwolves: Game Highlights",
-      "summary": "Denver Nuggets vs. Minnesota Timberwolves: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50933291/game-highlights",
-      "publishedAt": "2026-12-31T23:48:35+00:00",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/1e796e55c1374781be1ffa4f3fd82f101127/1e796e55c1374781be1ffa4f3fd82f101127.jpg",
-      "author": "",
-      "categories": [
-        "Jamal Murray",
-        "Cameron Johnson",
-        "Minnesota Timberwolves",
-        "LaMelo Ball",
-        "Denver Nuggets",
-        "Christian Braun",
-        "SC4U - Full Highlight",
-        "NBA",
-        "3 Star Rating",
-        "SC4U  - Eligible",
-        "fantasy",
-        "nba highlight",
-        "Fantasy NBA",
-        "Denver Nuggets @ Minnesota Timberwolves"
       ]
     }
   ]
